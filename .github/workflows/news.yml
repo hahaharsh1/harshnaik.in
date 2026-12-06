@@ -1,0 +1,32 @@
+name: Update news
+
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 7:00 AM IST
+    - cron: "30 5 * * *"   # 11:00 AM IST, after the US night's NBA games end
+    - cron: "30 9 * * *"   # 3:00 PM IST
+    - cron: "30 14 * * *"  # 8:00 PM IST
+  workflow_dispatch: {}     # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch feeds and write news.json
+        run: python scripts/update_news.py
+
+      - name: Commit news.json if it changed
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add news.json
+          git diff --cached --quiet || (git commit -m "News update" && git push)

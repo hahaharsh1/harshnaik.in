@@ -1,6 +1,6 @@
 {
  "updated": "8 Dec 2026",
- "updated_iso": "2026-12-08T17:00:18.410881+00:00",
+ "updated_iso": "2026-12-08T21:29:50.649994+00:00",
  "sports": {
   "nba": [
    [
@@ -71,6 +71,22 @@
   "cricket": [
    [
     "HOWZAT",
+    "Carse in contention for Test return in South Africa",
+    "England fast bowler Brydon Carse is in contention for a recall to the Test squad for the series against South Africa, says head coach Stephen Fleming.",
+    "BBC Sport · 8 Dec",
+    "https://www.bbc.co.uk/sport/cricket/articles/c3pw4pzz787jo?at_medium=RSS&at_campaign=rss",
+    "2026-12-08T20:23:12+00:00"
+   ],
+   [
+    "SIX",
+    "Ex-England captain Stokes signs new Durham deal",
+    "Former England captain Ben Stokes signs a \"flexible\" deal with Durham for the 2027 season.",
+    "BBC Sport · 8 Dec",
+    "https://www.bbc.co.uk/sport/cricket/articles/cmkg5p8wp0r5o?at_medium=RSS&at_campaign=rss",
+    "2026-12-08T17:16:27+00:00"
+   ],
+   [
+    "FOUR",
     "When is England's tour of Bangladesh this winter?",
     "BBC Sport's Ask Me Anything team looks into England's upcoming two-Test series in Bangladesh",
     "BBC Sport · 8 Dec",
@@ -78,7 +94,7 @@
     "2026-12-08T13:48:53+00:00"
    ],
    [
-    "SIX",
+    "OUT",
     "Australia's civil war rumbles on - could they really get booed?",
     "Australian cricket continues to wrestle with the ghosts of sandpapergate as the team braces itself to be booed by their own fans, writes Henry Moeran.",
     "BBC Sport · 8 Dec",
@@ -86,7 +102,7 @@
     "2026-12-08T11:25:25+00:00"
    ],
    [
-    "FOUR",
+    "HOWZAT",
     "Sandpapergate may never be resolved - Cummins",
     "Australia captain Pat Cummins believes the parties linked to the 2018 ball-tampering scandal might need to \"respectfully agree to disagree\" and \"move on\" following a month of renewed scrutiny.",
     "BBC Sport · 8 Dec",
@@ -94,7 +110,7 @@
     "2026-12-08T09:17:03+00:00"
    ],
    [
-    "OUT",
+    "SIX",
     "West Indies legend Walsh appointed Zimbabwe coach",
     "Zimbabwe appoint West Indies legend Courtney Walsh as head coach of their men's national team.",
     "BBC Sport · 7 Dec",
@@ -102,7 +118,7 @@
     "2026-12-07T22:21:01+00:00"
    ],
    [
-    "HOWZAT",
+    "FOUR",
     "Former England captain Knight retires from cricket",
     "Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.",
     "BBC Sport · 7 Dec",
@@ -110,33 +126,33 @@
     "2026-12-07T22:09:33+00:00"
    ],
    [
-    "SIX",
+    "OUT",
     "Filer's need for speed - being the fastest female bowler in England",
     "England's fastest female bowler on speed in the women's game, bowling fast, technique and those who threaten her crown.",
     "BBC Sport · 7 Dec",
     "https://www.bbc.co.uk/sport/cricket/articles/c804w1ze2945o?at_medium=RSS&at_campaign=rss",
     "2026-12-07T10:01:04+00:00"
-   ],
-   [
-    "WIN",
-    "Brennan guides Jersey to first win in World Cup qualifiers",
-    "Charlie Brennan's knock of 78 helps Jersey recover to beat Kuwait by six wickets and get their first win in the ICC Cricket World Cup Qualifier play-offs.",
-    "BBC Sport · 7 Dec",
-    "https://www.bbc.co.uk/sport/cricket/articles/ckzd97jglry2o?at_medium=RSS&at_campaign=rss",
-    "2026-12-07T09:46:25+00:00"
-   ],
-   [
-    "WIN",
-    "South Africa beat Bangladesh to sweep ODI series - scorecard",
-    "Latest scorecard from the third one-day international between South Africa and Bangladesh at Cape Town.",
-    "BBC Sport · 7 Dec",
-    "https://www.bbc.co.uk/sport/cricket/scorecard/e-237004?at_medium=RSS&at_campaign=rss",
-    "2026-12-07T00:00:00+00:00"
    ]
   ],
   "f1": [
    [
-    "VROOM",
+    "7",
+    "McLaren seek to overturn Norris penalty which cost team £7.7m",
+    "McLaren have launched an official attempt to overturn the penalty imposed on Lando Norris in Sunday's Abu Dhabi Grand Prix.",
+    "BBC Sport · 8 Dec",
+    "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
+    "2026-12-08T20:53:55+00:00"
+   ],
+   [
+    "DRS",
+    "McLaren launches bid to overturn F1 Abu Dhabi GP result",
+    "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third place in the Formula 1 constructors'…",
+    "Autosport · 8 Dec",
+    "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+    "2026-12-08T20:18:25+00:00"
+   ],
+   [
+    "PIT",
     "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
     "Although the 2026 Formula 1 season officially ended on Sunday night, teams had one additional day of track action at the Yas Marina Circuit: Isack Hadjar set the fastest time on Tuesday with a 1m24.870s, ahead of Lando…",
     "Autosport · 8 Dec",
@@ -144,7 +160,7 @@
     "2026-12-08T14:36:48+00:00"
    ],
    [
-    "DRS",
+    "GRID",
     "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
     "As Formula 1's calendar balloons to 24 events, standing out from the crowd has become a huge priority for promoters. That's especially relevant for the Miami Grand Prix, which became the second US round alongside…",
     "Autosport · 8 Dec",
@@ -168,7 +184,7 @@
     "2026-12-08T12:23:10+00:00"
    ],
    [
-    "VROOM",
+    "PIT",
     "Ferrari \"paid the price\" for prioritising chassis development in F1 2026",
     "The end of the Formula 1 season is the time to take stock. Fred Vasseur waited until now to delve into some of the decisions that shaped Ferrari's 2026 project – decisions made long before the car even took to the…",
     "Autosport · 8 Dec",
@@ -176,28 +192,12 @@
     "2026-12-08T12:11:55+00:00"
    ],
    [
-    "DRS",
+    "GRID",
     "McLaren pivots away from F2 in junior programme overhaul for 2027",
     "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers further down the FIA's single-seater ladder. The Woking organisation has been largely successful in snapping up and guiding…",
     "Autosport · 8 Dec",
     "https://www.autosport.com/f1/news/mclaren-overhauls-f1-junior-programme/10881498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
     "2026-12-08T11:26:51+00:00"
-   ],
-   [
-    "PIT",
-    "Could McLaren have resisted the 'Max factor'? - F1 Q&A",
-    "BBC F1 correspondent Andrew Benson answers your latest questions after the season-closing Abu Dhabi Grand Prix.",
-    "BBC Sport · 8 Dec",
-    "https://www.bbc.co.uk/sport/formula1/articles/c63dglvg12e5o?at_medium=RSS&at_campaign=rss",
-    "2026-12-08T07:37:54+00:00"
-   ],
-   [
-    "GRID",
-    "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
-    "Mattia Binotto has revealed that Audi is working on building a new engine for the 2028 Formula 1 season as it aims to be a championship contender by 2030. The German marque made its F1 debut this year and finished in…",
-    "Autosport · 7 Dec",
-    "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-    "2026-12-07T15:00:47+00:00"
    ]
   ]
  },
@@ -2314,678 +2314,186 @@
  ],
  "cricket_games": [
   {
-   "id": "1564399",
-   "t": "2026-12-08T03:30:00Z",
+   "id": "1545361",
+   "t": "2026-12-09T04:15:00Z",
    "state": "post",
-   "status": "ENG-A Women won by 44 runs",
+   "status": "Postponed",
    "note": "",
-   "lg": "England A Women in India 2026/27",
-   "fmt": "ODI",
-   "title": "1st unofficial ODI",
+   "lg": "India A in Nepal 2026/27",
+   "fmt": "T20",
+   "title": "1st Match",
    "teams": [
     {
-     "ab": "EN-AW",
-     "name": "England A Women",
-     "score": "260",
-     "win": true
+     "ab": "NEP",
+     "name": "Nepal",
+     "score": "",
+     "win": false
     },
     {
-     "ab": "IN-AW",
-     "name": "India A Women",
-     "score": "216 (42/50 ov, target 261)",
+     "ab": "IND-A",
+     "name": "India A",
+     "score": "",
      "win": false
     }
    ],
-   "top": {
-    "name": "TS Hasabnis",
-    "runs": 77,
-    "balls": "80",
-    "ab": "IN-AW",
-    "no": false
-   },
-   "inns": [
-    {
-     "ab": "EN-AW",
-     "tot": "260 (48 ov)",
-     "bat": [
-      [
-       "GJ Thompson",
-       "c",
-       "22",
-       "43",
-       "2",
-       "0",
-       "51.16"
-      ],
-      [
-       "GE Scrivens",
-       "c",
-       "21",
-       "31",
-       "3",
-       "0",
-       "67.74"
-      ],
-      [
-       "KL George",
-       "run out",
-       "67",
-       "85",
-       "8",
-       "0",
-       "78.82"
-      ],
-      [
-       "KM Chathli",
-       "out",
-       "41",
-       "42",
-       "2",
-       "1",
-       "97.61"
-      ],
-      [
-       "MK Villiers",
-       "out",
-       "35",
-       "32",
-       "2",
-       "1",
-       "109.37"
-      ],
-      [
-       "C Pavely",
-       "c",
-       "10",
-       "10",
-       "1",
-       "0",
-       "100"
-      ],
-      [
-       "EWS Jones",
-       "not out",
-       "44",
-       "27",
-       "5",
-       "1",
-       "162.96"
-      ],
-      [
-       "HL Baker",
-       "lbw",
-       "4",
-       "3",
-       "1",
-       "0",
-       "133.33"
-      ],
-      [
-       "G Potts",
-       "out",
-       "0",
-       "1",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "MR Corteen-Coleman",
-       "out",
-       "4",
-       "9",
-       "0",
-       "0",
-       "44.44"
-      ],
-      [
-       "L Filer",
-       "c",
-       "1",
-       "5",
-       "0",
-       "0",
-       "20"
-      ]
-     ],
-     "bowl": [
-      [
-       "SZ Thakor",
-       "7",
-       "0",
-       "32",
-       "1",
-       "4.57"
-      ],
-      [
-       "Shabnam Shakil",
-       "7",
-       "0",
-       "41",
-       "1",
-       "5.85"
-      ],
-      [
-       "SR Patil",
-       "9",
-       "0",
-       "40",
-       "2",
-       "4.44"
-      ],
-      [
-       "A Bhagat",
-       "7",
-       "0",
-       "25",
-       "1",
-       "3.57"
-      ],
-      [
-       "BS Amisha",
-       "10",
-       "0",
-       "67",
-       "3",
-       "6.7"
-      ],
-      [
-       "NS Prasad",
-       "8",
-       "0",
-       "49",
-       "1",
-       "6.12"
-      ]
-     ]
-    },
-    {
-     "ab": "IN-AW",
-     "tot": "216 (42 ov)",
-     "bat": [
-      [
-       "Tanisha Singh",
-       "c",
-       "0",
-       "1",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "D Vrinda",
-       "c",
-       "14",
-       "14",
-       "2",
-       "0",
-       "100"
-      ],
-      [
-       "AB Sharma",
-       "c",
-       "1",
-       "7",
-       "0",
-       "0",
-       "14.28"
-      ],
-      [
-       "TS Hasabnis",
-       "c",
-       "77",
-       "80",
-       "11",
-       "0",
-       "96.25"
-      ],
-      [
-       "G Kamalini",
-       "c",
-       "10",
-       "13",
-       "2",
-       "0",
-       "76.92"
-      ],
-      [
-       "NS Prasad",
-       "out",
-       "0",
-       "3",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "SR Patil",
-       "out",
-       "29",
-       "23",
-       "3",
-       "0",
-       "126.08"
-      ],
-      [
-       "A Bhagat",
-       "c",
-       "45",
-       "57",
-       "7",
-       "0",
-       "78.94"
-      ],
-      [
-       "SZ Thakor",
-       "c",
-       "26",
-       "36",
-       "3",
-       "0",
-       "72.22"
-      ],
-      [
-       "Shabnam Shakil",
-       "not out",
-       "9",
-       "15",
-       "1",
-       "0",
-       "60"
-      ],
-      [
-       "BS Amisha",
-       "out",
-       "0",
-       "3",
-       "0",
-       "0",
-       "0"
-      ]
-     ],
-     "bowl": [
-      [
-       "L Filer",
-       "9",
-       "0",
-       "31",
-       "3",
-       "3.44"
-      ],
-      [
-       "G Potts",
-       "7",
-       "1",
-       "36",
-       "2",
-       "5.14"
-      ],
-      [
-       "MK Villiers",
-       "8",
-       "0",
-       "47",
-       "1",
-       "5.87"
-      ],
-      [
-       "MR Corteen-Coleman",
-       "8",
-       "0",
-       "52",
-       "0",
-       "6.5"
-      ],
-      [
-       "HL Baker",
-       "7",
-       "0",
-       "35",
-       "2",
-       "5"
-      ],
-      [
-       "GE Scrivens",
-       "2",
-       "0",
-       "13",
-       "0",
-       "6.5"
-      ],
-      [
-       "C Pavely",
-       "1",
-       "0",
-       "1",
-       "2",
-       "1"
-      ]
-     ]
-    }
-   ]
+   "top": null,
+   "inns": []
   },
   {
-   "id": "1565448",
-   "t": "2026-12-08T07:30:00Z",
-   "state": "post",
-   "status": "Bhutan won by 26 runs (DLS)",
+   "id": "1564828",
+   "t": "2026-12-09T10:00:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "Uzbekistan in Singapore 2026/27",
+   "fmt": "T20",
+   "title": "1st T20I (D/N)",
+   "teams": [
+    {
+     "ab": "SGP",
+     "name": "Singapore",
+     "score": "",
+     "win": false
+    },
+    {
+     "ab": "UZB",
+     "name": "Uzbekistan",
+     "score": "",
+     "win": false
+    }
+   ],
+   "top": null,
+   "inns": []
+  },
+  {
+   "id": "1564326",
+   "t": "2026-12-09T04:30:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "England Under-19s in Pakistan 2026/27",
+   "fmt": "ODI",
+   "title": "3rd Youth ODI",
+   "teams": [
+    {
+     "ab": "PAK19",
+     "name": "Pakistan Under-19s",
+     "score": "",
+     "win": false
+    },
+    {
+     "ab": "ENG19",
+     "name": "England Under-19s",
+     "score": "",
+     "win": false
+    }
+   ],
+   "top": null,
+   "inns": []
+  },
+  {
+   "id": "1565449",
+   "t": "2026-12-09T03:30:00Z",
+   "state": "pre",
+   "status": "Scheduled",
    "note": "",
    "lg": "Gelephu Men's T20I Series",
    "fmt": "T20",
-   "title": "8th Match",
+   "title": "9th Match",
    "teams": [
     {
-     "ab": "BHU",
-     "name": "Bhutan",
-     "score": "181/7 (16/16 ov)",
-     "win": true
+     "ab": "BHR",
+     "name": "Bahrain",
+     "score": "",
+     "win": false
     },
     {
-     "ab": "MDV",
-     "name": "Maldives",
-     "score": "143/8 (15 ov, target 170)",
+     "ab": "THA",
+     "name": "Thailand",
+     "score": "",
      "win": false
     }
    ],
-   "top": {
-    "name": "RM Dorji",
-    "runs": 53,
-    "balls": "28",
-    "ab": "BHU",
-    "no": false
-   },
-   "inns": [
+   "top": null,
+   "inns": []
+  },
+  {
+   "id": "1561108",
+   "t": "2026-12-09T03:15:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "CWC Qualifier Play-off",
+   "fmt": "ODI",
+   "title": "9th Match",
+   "teams": [
     {
-     "ab": "BHU",
-     "tot": "181/7 (16 ov)",
-     "bat": [
-      [
-       "Namgay Thinley",
-       "c",
-       "1",
-       "3",
-       "0",
-       "0",
-       "33.33"
-      ],
-      [
-       "S Chophel",
-       "c",
-       "21",
-       "10",
-       "2",
-       "1",
-       "210"
-      ],
-      [
-       "RM Dorji",
-       "st",
-       "53",
-       "28",
-       "4",
-       "3",
-       "189.28"
-      ],
-      [
-       "Tenjin Rabgey",
-       "lbw",
-       "21",
-       "21",
-       "2",
-       "0",
-       "100"
-      ],
-      [
-       "T Jamtsho",
-       "out",
-       "19",
-       "10",
-       "2",
-       "1",
-       "190"
-      ],
-      [
-       "GK Ghalley",
-       "out",
-       "1",
-       "2",
-       "0",
-       "0",
-       "50"
-      ],
-      [
-       "Tashi Phuntsho",
-       "not out",
-       "7",
-       "6",
-       "0",
-       "0",
-       "116.66"
-      ],
-      [
-       "Tashi Dorji",
-       "out",
-       "47",
-       "16",
-       "2",
-       "5",
-       "293.75"
-      ]
-     ],
-     "bowl": [
-      [
-       "L Shafeeg",
-       "3",
-       "0",
-       "37",
-       "1",
-       "12.33"
-      ],
-      [
-       "Nifraz Nazme",
-       "1",
-       "0",
-       "18",
-       "0",
-       "18"
-      ],
-      [
-       "P Gunathilake",
-       "4",
-       "0",
-       "27",
-       "2",
-       "6.75"
-      ],
-      [
-       "WJ Malinda",
-       "3",
-       "0",
-       "44",
-       "1",
-       "14.66"
-      ],
-      [
-       "Ibrahim Rizan",
-       "3",
-       "0",
-       "19",
-       "3",
-       "6.33"
-      ],
-      [
-       "Ameel Mauroof",
-       "1",
-       "0",
-       "23",
-       "0",
-       "23"
-      ],
-      [
-       "Umar Adam",
-       "1",
-       "0",
-       "13",
-       "0",
-       "13"
-      ]
-     ]
+     "ab": "CAN",
+     "name": "Canada",
+     "score": "",
+     "win": false
     },
     {
-     "ab": "MDV",
-     "tot": "143/8 (15 ov)",
-     "bat": [
-      [
-       "Ismail Ali",
-       "c",
-       "2",
-       "3",
-       "0",
-       "0",
-       "66.66"
-      ],
-      [
-       "O Theekshana",
-       "c",
-       "0",
-       "1",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "S Dinesh",
-       "out",
-       "12",
-       "9",
-       "2",
-       "0",
-       "133.33"
-      ],
-      [
-       "Shaof Hassan",
-       "out",
-       "12",
-       "16",
-       "0",
-       "1",
-       "75"
-      ],
-      [
-       "Ibrahim Rizan",
-       "c",
-       "14",
-       "17",
-       "1",
-       "1",
-       "82.35"
-      ],
-      [
-       "Umar Adam",
-       "c",
-       "38",
-       "11",
-       "3",
-       "4",
-       "345.45"
-      ],
-      [
-       "Nifraz Nazme",
-       "c",
-       "31",
-       "13",
-       "2",
-       "3",
-       "238.46"
-      ],
-      [
-       "L Shafeeg",
-       "out",
-       "10",
-       "7",
-       "1",
-       "0",
-       "142.85"
-      ],
-      [
-       "P Gunathilake",
-       "not out",
-       "11",
-       "9",
-       "1",
-       "0",
-       "122.22"
-      ],
-      [
-       "Ameel Mauroof",
-       "not out",
-       "6",
-       "4",
-       "1",
-       "0",
-       "150"
-      ]
-     ],
-     "bowl": [
-      [
-       "Karma Dorji",
-       "4",
-       "0",
-       "23",
-       "2",
-       "5.75"
-      ],
-      [
-       "Tashi Phuntsho",
-       "3",
-       "0",
-       "15",
-       "2",
-       "5"
-      ],
-      [
-       "S Yeshey",
-       "2",
-       "0",
-       "30",
-       "1",
-       "15"
-      ],
-      [
-       "Tashi Dorji",
-       "1",
-       "0",
-       "12",
-       "0",
-       "12"
-      ],
-      [
-       "Namgay Thinley",
-       "1",
-       "0",
-       "17",
-       "1",
-       "17"
-      ],
-      [
-       "T Jamtsho",
-       "3",
-       "0",
-       "28",
-       "2",
-       "9.33"
-      ],
-      [
-       "RM Dorji",
-       "1",
-       "0",
-       "17",
-       "0",
-       "17"
-      ]
-     ]
+     "ab": "ITA",
+     "name": "Italy",
+     "score": "",
+     "win": false
     }
-   ]
+   ],
+   "top": null,
+   "inns": []
+  },
+  {
+   "id": "1561109",
+   "t": "2026-12-09T03:15:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "CWC Qualifier Play-off",
+   "fmt": "ODI",
+   "title": "10th Match",
+   "teams": [
+    {
+     "ab": "JER",
+     "name": "Jersey",
+     "score": "",
+     "win": false
+    },
+    {
+     "ab": "UGA",
+     "name": "Uganda",
+     "score": "",
+     "win": false
+    }
+   ],
+   "top": null,
+   "inns": []
+  },
+  {
+   "id": "1528711",
+   "t": "2026-12-09T02:20:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "New Zealand in Australia 2026/27",
+   "fmt": "Test",
+   "title": "1st Test",
+   "teams": [
+    {
+     "ab": "AUS",
+     "name": "Australia",
+     "score": "",
+     "win": false
+    },
+    {
+     "ab": "NZ",
+     "name": "New Zealand",
+     "score": "",
+     "win": false
+    }
+   ],
+   "top": null,
+   "inns": []
   },
   {
    "id": "1564608",
@@ -3012,266 +2520,6 @@
    ],
    "top": null,
    "inns": []
-  },
-  {
-   "id": "1557465",
-   "t": "2026-12-08T14:30:00Z",
-   "state": "in",
-   "status": "Live",
-   "note": "Warriorz require 82 runs",
-   "lg": "ILT20",
-   "fmt": "T20",
-   "title": "23rd Match (D/N)",
-   "teams": [
-    {
-     "ab": "DBC",
-     "name": "Dubai Capitals",
-     "score": "160/8",
-     "win": false
-    },
-    {
-     "ab": "SW",
-     "name": "Sharjah Warriorz",
-     "score": "79/0 (7.2/20 ov, target 161)",
-     "win": false
-    }
-   ],
-   "top": {
-    "name": "Hassan Khan",
-    "runs": 61,
-    "balls": "28",
-    "ab": "DBC",
-    "no": true
-   },
-   "inns": [
-    {
-     "ab": "DBC",
-     "tot": "160/8 (20 ov)",
-     "bat": [
-      [
-       "PD Salt",
-       "c",
-       "27",
-       "29",
-       "3",
-       "0",
-       "93.1"
-      ],
-      [
-       "F du Plessis",
-       "c",
-       "3",
-       "8",
-       "0",
-       "0",
-       "37.5"
-      ],
-      [
-       "Sediqullah Atal",
-       "lbw",
-       "2",
-       "7",
-       "0",
-       "0",
-       "28.57"
-      ],
-      [
-       "MP Stoinis",
-       "c",
-       "10",
-       "4",
-       "1",
-       "1",
-       "250"
-      ],
-      [
-       "SW Billings",
-       "lbw",
-       "12",
-       "12",
-       "2",
-       "0",
-       "100"
-      ],
-      [
-       "R Powell",
-       "c",
-       "2",
-       "5",
-       "0",
-       "0",
-       "40"
-      ],
-      [
-       "Hassan Khan",
-       "not out",
-       "61",
-       "28",
-       "4",
-       "5",
-       "217.85"
-      ],
-      [
-       "TJ Moores",
-       "c",
-       "28",
-       "24",
-       "2",
-       "1",
-       "116.66"
-      ],
-      [
-       "MR Adair",
-       "run out",
-       "2",
-       "3",
-       "0",
-       "0",
-       "66.66"
-      ]
-     ],
-     "bowl": [
-      [
-       "Farhan Khan",
-       "3",
-       "0",
-       "15",
-       "1",
-       "5"
-      ],
-      [
-       "GF Linde",
-       "2",
-       "0",
-       "19",
-       "1",
-       "9.5"
-      ],
-      [
-       "Sikandar Raza",
-       "4",
-       "0",
-       "11",
-       "2",
-       "2.75"
-      ],
-      [
-       "Waqar Salamkheil",
-       "3",
-       "0",
-       "32",
-       "1",
-       "10.66"
-      ],
-      [
-       "AU Rashid",
-       "4",
-       "0",
-       "33",
-       "2",
-       "8.25"
-      ],
-      [
-       "Mohammad Nabi",
-       "2",
-       "0",
-       "21",
-       "0",
-       "10.5"
-      ],
-      [
-       "PI Walter",
-       "1",
-       "0",
-       "11",
-       "0",
-       "11"
-      ],
-      [
-       "LV van Beek",
-       "1",
-       "0",
-       "15",
-       "0",
-       "15"
-      ]
-     ]
-    },
-    {
-     "ab": "SW",
-     "tot": "79/1 (7.3 ov)",
-     "bat": [
-      [
-       "TL Seifert",
-       "c",
-       "35",
-       "20",
-       "1",
-       "3",
-       "175"
-      ],
-      [
-       "PI Walter",
-       "not out",
-       "42",
-       "26",
-       "4",
-       "2",
-       "161.53"
-      ]
-     ],
-     "bowl": [
-      [
-       "MR Adair",
-       "2",
-       "0",
-       "29",
-       "0",
-       "14.5"
-      ],
-      [
-       "Hassan Khan",
-       "1",
-       "0",
-       "18",
-       "0",
-       "18"
-      ],
-      [
-       "Noor Ahmad",
-       "2",
-       "0",
-       "13",
-       "0",
-       "6.5"
-      ],
-      [
-       "Muhammad Arfan",
-       "1",
-       "0",
-       "7",
-       "0",
-       "7"
-      ],
-      [
-       "MP Stoinis",
-       "1",
-       "0",
-       "10",
-       "0",
-       "10"
-      ],
-      [
-       "Zuhaib Zubair",
-       "0.3",
-       "0",
-       "2",
-       "1",
-       "4"
-      ]
-     ]
-    }
-   ]
   }
  ],
  "f1": {
@@ -3544,150 +2792,150 @@
  "headlines": {
   "india": [
    [
-    "Kerala HC directs TDB, police to restrict Sabarimala pilgrims to 90,000 per day on pilgrimage route",
+    "Kalyan Banerjee meets Rahul Gandhi, lauds his fight against BJP",
     "The Hindu",
-    "https://www.thehindu.com/news/national/kerala/kerala-hc-directs-tdb-police-to-restrict-sabarimala-pilgrims-to-90000-per-day-on-pilgrimage-route/article71792273.ece",
-    "2026-12-08T16:25:58+00:00"
+    "https://www.thehindu.com/news/national/kalyan-banerjee-meets-rahul-gandhi-lauds-his-fight-against-bjp/article71792528.ece",
+    "2026-12-08T21:20:52+00:00"
    ],
    [
-    "The dirt track to Parliament: Grassroots women leaders of Maharashtra",
+    "Actor Imran Khan should be directed to ‘leave India’, apology not enough: BJP leader",
     "The Hindu",
-    "https://www.thehindu.com/news/national/maharashtra/the-dirt-track-to-parliament-grassroots-women-leaders-of-maharashtra/article71776696.ece",
-    "2026-12-08T16:25:21+00:00"
+    "https://www.thehindu.com/news/national/maharashtra/actor-imran-khan-should-be-directed-to-leave-india-apology-not-enough-bjp-leader/article71790203.ece",
+    "2026-12-08T21:03:08+00:00"
    ],
    [
-    "Why should country pay for BJP’s legislator-shopping, asks Congress",
+    "Maharashtra govt to issue joint SOP to protect revenue and police personnel facing attacks from illegal sand smugglers",
     "The Hindu",
-    "https://www.thehindu.com/news/national/why-should-country-pay-for-bjps-legislator-shopping-asks-congress/article71792594.ece",
-    "2026-12-08T16:23:46+00:00"
+    "https://www.thehindu.com/news/national/maharashtra/maharashtra-govt-to-issue-joint-sop-to-protect-revenue-and-police-personnel-facing-attacks-from-illegal-sand-smugglers/article71792702.ece",
+    "2026-12-08T20:45:54+00:00"
    ],
    [
-    "Bandi Sanjay Kumar orders enhanced Nipah surveillance, strict monitoring of private hospitals in Karimnagar",
+    "Two Bills pertaining to innovation authority and AI university passed in Karnataka Legislative Council",
     "The Hindu",
-    "https://www.thehindu.com/news/national/telangana/bandi-sanjay-kumar-orders-enhanced-nipah-surveillance-strict-monitoring-of-private-hospitals-in-karimnagar/article71792647.ece",
-    "2026-12-08T16:23:07+00:00"
+    "https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece",
+    "2026-12-08T20:33:58+00:00"
    ],
    [
-    "Anti-tobacco awareness rally held at Nelliampathy",
+    "Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for supporting Delimitation Bill",
     "The Hindu",
-    "https://www.thehindu.com/news/national/kerala/anti-tobacco-awareness-rally-held-at-nelliampathy/article71791918.ece",
-    "2026-12-08T16:22:35+00:00"
+    "https://www.thehindu.com/news/national/rahul-gandhi-meets-youth-congress-protestors-who-targeted-opposition-mps-for-supporting-delimitation-bill/article71792459.ece",
+    "2026-12-08T20:18:32+00:00"
    ],
    [
-    "Palaniswami seeks T.N. Assembly session to ratify Constitution (132nd Amendment) Bill",
+    "Two CPOs suspended over bribery charges in Keralam’s Kochi",
     "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-seeks-tn-assembly-session-to-ratify-constitution-132nd-amendment-bill/article71791893.ece",
-    "2026-12-08T16:22:30+00:00"
+    "https://www.thehindu.com/news/national/kerala/two-cpos-suspended-over-bribery-charges-in-keralams-kochi/article71790743.ece",
+    "2026-12-08T20:14:07+00:00"
    ],
    [
-    "Two Nipah deaths confirmed in Jagtial district, surveillance stepped up",
+    "When a black panther was shot dead by police in Chennai",
     "The Hindu",
-    "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
-    "2026-12-08T16:22:25+00:00"
-   ],
-   [
-    "Recruitment exams: KEA to issue personalised OMR sheets with pre-printed details",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/karnataka/recruitment-exams-kea-to-issue-personalised-omr-sheets-with-pre-printed-details/article71792244.ece",
-    "2026-12-08T16:19:47+00:00"
-   ],
-   [
-    "Beginners’ Japanese courses to begin in mid-December",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/beginners-japanese-courses-to-begin-in-mid-december/article71792795.ece",
-    "2026-12-08T16:19:11+00:00"
-   ],
-   [
-    "Krishnapatnam Port handles LNG-powered Capesize vessel for first time",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/andhra-pradesh/krishnapatnam-port-handles-lng-powered-capesize-vessel-for-first-time/article71791859.ece",
-    "2026-12-08T16:16:08+00:00"
+    "https://www.thehindu.com/news/national/tamil-nadu/when-a-black-panther-was-shot-dead-by-police-in-chennai/article71793062.ece",
+    "2026-12-08T20:06:32+00:00"
    ],
    [
     "Karnataka legislature Winter Session: Case against BJP MLA leads to heated exchange of words in Assembly again",
     "The Hindu",
     "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-winter-session-case-against-bjp-mla-leads-to-heated-exchange-of-words-in-assembly-again/article71792106.ece",
-    "2026-12-08T16:16:03+00:00"
+    "2026-12-08T20:03:17+00:00"
    ],
    [
-    "L-G visits Nettapakkam police station, compliments staff for achievement",
+    "Kochi police register case over alleged forgery of medical certificates",
     "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/l-g-visits-nettapakkam-police-station-compliments-staff-for-achievement/article71792659.ece",
-    "2026-12-08T16:15:03+00:00"
+    "https://www.thehindu.com/news/national/kerala/kochi-police-register-case-over-alleged-forgery-of-medical-certificates/article71791468.ece",
+    "2026-12-08T19:30:34+00:00"
+   ],
+   [
+    "Can evening courts solve pendency?",
+    "The Hindu",
+    "https://www.thehindu.com/opinion/op-ed/can-evening-courts-solve-pendency/article71793029.ece",
+    "2026-12-08T19:23:23+00:00"
+   ],
+   [
+    "Talks over proposed Defence Park turn violent in Assam",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/assam/talks-over-proposed-defence-park-turn-violent-in-assam/article71792375.ece",
+    "2026-12-08T19:23:18+00:00"
+   ],
+   [
+    "Eight-year-old girl raped, killed in Indore; accused injured in police encounter",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/madhya-pradesh/eight-year-old-girl-raped-killed-in-indore-accused-injured-in-police-encounter/article71791932.ece",
+    "2026-12-08T19:23:01+00:00"
    ]
   ],
   "world": [
    [
-    "Far right takes power in German state for first time since World War Two",
-    "BBC",
-    "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-    "2026-12-08T16:56:50+00:00"
-   ],
-   [
-    "Ethiopian athlete Frehiwot Gesese found killed at home",
-    "BBC",
-    "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-    "2026-12-08T16:42:33+00:00"
-   ],
-   [
-    "Alexandria Ocasio-Cortez Senate run welcomed by fellow progressive Abdul El-Sayed: ‘cannot wait’ – US politics live",
+    "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
     "The Guardian",
     "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-    "2026-12-08T16:42:12+00:00"
+    "2026-12-08T21:13:18+00:00"
    ],
    [
-    "Rome opens ancient gladiator training school to the public after €3.5m restoration",
+    "Steven Cheung stepping down as Trump’s White House communications director",
     "The Guardian",
-    "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
-    "2026-12-08T16:39:53+00:00"
+    "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
+    "2026-12-08T21:08:57+00:00"
    ],
    [
-    "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
+    "NYPD sends 100 additional officers to patrol city’s subways after killing of chef",
+    "The Guardian",
+    "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
+    "2026-12-08T20:30:12+00:00"
+   ],
+   [
+    "Trump assistant Natalie Harp faces scrutiny over cancer claims in new report",
+    "The Guardian",
+    "https://www.theguardian.com/us-news/2026/dec/08/trump-assistant-natalie-harp-medical-history-claims",
+    "2026-12-08T20:28:57+00:00"
+   ],
+   [
+    "CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’",
+    "The Guardian",
+    "https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths",
+    "2026-12-08T20:25:40+00:00"
+   ],
+   [
+    "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+    "The Guardian",
+    "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+    "2026-12-08T20:24:44+00:00"
+   ],
+   [
+    "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+    "The Guardian",
+    "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+    "2026-12-08T20:05:39+00:00"
+   ],
+   [
+    "After years of fires, leaks, power cuts and mice, Westminster still awaits its revamp",
+    "The Guardian",
+    "https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp",
+    "2026-12-08T20:03:56+00:00"
+   ],
+   [
+    "Scathing Casey report into adult social care in England will put families first",
+    "The Guardian",
+    "https://www.theguardian.com/society/2026/dec/08/louise-casey-report-adult-social-care-england-families-first",
+    "2026-12-08T20:00:47+00:00"
+   ],
+   [
+    "PM’s plan for care overhaul in England will not fix system, official review to say",
+    "The Guardian",
+    "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
+    "2026-12-08T20:00:47+00:00"
+   ],
+   [
+    "Accessory to crime law is ‘catalyst for injustice’, parliamentary inquiry finds",
+    "The Guardian",
+    "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice",
+    "2026-12-08T20:00:47+00:00"
+   ],
+   [
+    "MPs approve £3bn plan to begin restoration of Houses of Parliament – UK politics live",
     "The Guardian",
     "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-    "2026-12-08T16:39:42+00:00"
-   ],
-   [
-    "‘Is every girl getting one?’: why Southport survivor given medal for courage hates the word ‘hero’",
-    "The Guardian",
-    "https://www.theguardian.com/uk-news/2026/dec/08/southport-attack-survivors-honoured-king-singled-out",
-    "2026-12-08T16:39:11+00:00"
-   ],
-   [
-    "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
-    "The Guardian",
-    "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
-    "2026-12-08T16:37:27+00:00"
-   ],
-   [
-    "Scotland’s biggest music festival TRNSMT axed, organisers announce",
-    "The Guardian",
-    "https://www.theguardian.com/uk-news/2026/dec/08/scotland-biggest-music-festival-trnsmt-axed-organisers-announce",
-    "2026-12-08T16:34:41+00:00"
-   ],
-   [
-    "Yet another press conference for bored Kemi – the politician who can’t say ‘sorry’ | John Crace",
-    "The Guardian",
-    "https://www.theguardian.com/politics/2026/dec/08/yet-another-press-conference-for-bored-kemi-the-politician-who-cant-say-sorry",
-    "2026-12-08T16:29:31+00:00"
-   ],
-   [
-    "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – Europe live",
-    "The Guardian",
-    "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-    "2026-12-08T16:27:37+00:00"
-   ],
-   [
-    "German migrant organisations call for protection as far-right premier elected",
-    "The Guardian",
-    "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
-    "2026-12-08T16:25:30+00:00"
-   ],
-   [
-    "Thousands of people using online networks to organise sexual crimes, UK operation finds",
-    "The Guardian",
-    "https://www.theguardian.com/society/2026/dec/08/thousands-of-people-using-online-networks-to-organise-sexual-crimes-uk-operation-finds",
-    "2026-12-08T16:13:50+00:00"
+    "2026-12-08T19:56:15+00:00"
    ]
   ]
  }

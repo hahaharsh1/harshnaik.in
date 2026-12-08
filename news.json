@@ -1,6 +1,6 @@
 {
  "updated": "8 Dec 2026",
- "updated_iso": "2026-12-08T12:00:07.675509+00:00",
+ "updated_iso": "2026-12-08T17:00:18.410881+00:00",
  "sports": {
   "nba": [
    [
@@ -71,6 +71,14 @@
   "cricket": [
    [
     "HOWZAT",
+    "When is England's tour of Bangladesh this winter?",
+    "BBC Sport's Ask Me Anything team looks into England's upcoming two-Test series in Bangladesh",
+    "BBC Sport · 8 Dec",
+    "https://www.bbc.co.uk/sport/cricket/articles/cq0k03edrmm6o?at_medium=RSS&at_campaign=rss",
+    "2026-12-08T13:48:53+00:00"
+   ],
+   [
+    "SIX",
     "Australia's civil war rumbles on - could they really get booed?",
     "Australian cricket continues to wrestle with the ghosts of sandpapergate as the team braces itself to be booed by their own fans, writes Henry Moeran.",
     "BBC Sport · 8 Dec",
@@ -78,7 +86,7 @@
     "2026-12-08T11:25:25+00:00"
    ],
    [
-    "SIX",
+    "FOUR",
     "Sandpapergate may never be resolved - Cummins",
     "Australia captain Pat Cummins believes the parties linked to the 2018 ball-tampering scandal might need to \"respectfully agree to disagree\" and \"move on\" following a month of renewed scrutiny.",
     "BBC Sport · 8 Dec",
@@ -86,7 +94,7 @@
     "2026-12-08T09:17:03+00:00"
    ],
    [
-    "FOUR",
+    "OUT",
     "West Indies legend Walsh appointed Zimbabwe coach",
     "Zimbabwe appoint West Indies legend Courtney Walsh as head coach of their men's national team.",
     "BBC Sport · 7 Dec",
@@ -94,7 +102,7 @@
     "2026-12-07T22:21:01+00:00"
    ],
    [
-    "OUT",
+    "HOWZAT",
     "Former England captain Knight retires from cricket",
     "Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.",
     "BBC Sport · 7 Dec",
@@ -102,7 +110,7 @@
     "2026-12-07T22:09:33+00:00"
    ],
    [
-    "HOWZAT",
+    "SIX",
     "Filer's need for speed - being the fastest female bowler in England",
     "England's fastest female bowler on speed in the women's game, bowling fast, technique and those who threaten her crown.",
     "BBC Sport · 7 Dec",
@@ -124,19 +132,51 @@
     "BBC Sport · 7 Dec",
     "https://www.bbc.co.uk/sport/cricket/scorecard/e-237004?at_medium=RSS&at_campaign=rss",
     "2026-12-07T00:00:00+00:00"
-   ],
-   [
-    "OUT",
-    "Tongue ruled out of South Africa tour",
-    "England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.",
-    "BBC Sport · 6 Dec",
-    "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
-    "2026-12-06T10:00:36+00:00"
    ]
   ],
   "f1": [
    [
     "VROOM",
+    "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
+    "Although the 2026 Formula 1 season officially ended on Sunday night, teams had one additional day of track action at the Yas Marina Circuit: Isack Hadjar set the fastest time on Tuesday with a 1m24.870s, ahead of Lando…",
+    "Autosport · 8 Dec",
+    "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+    "2026-12-08T14:36:48+00:00"
+   ],
+   [
+    "DRS",
+    "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
+    "As Formula 1's calendar balloons to 24 events, standing out from the crowd has become a huge priority for promoters. That's especially relevant for the Miami Grand Prix, which became the second US round alongside…",
+    "Autosport · 8 Dec",
+    "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+    "2026-12-08T14:15:28+00:00"
+   ],
+   [
+    "75",
+    "F1 75 to be replicated with Milan season launch event for 2027",
+    "Formula 1 will launch its 2027 season with a ceremonial event in Milan on 18 February, as part of a wider programme of fan-focused activities planned in the Italian city. This will be the second such launch event…",
+    "Autosport · 8 Dec",
+    "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+    "2026-12-08T13:05:22+00:00"
+   ],
+   [
+    "16",
+    "F1 prospect, 16, signals change in McLaren focus",
+    "McLaren are focusing on younger driving talent and view 16-year-old Dries van Langendonck as their next likely candidate for a Formula 1 seat.",
+    "BBC Sport · 8 Dec",
+    "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
+    "2026-12-08T12:23:10+00:00"
+   ],
+   [
+    "VROOM",
+    "Ferrari \"paid the price\" for prioritising chassis development in F1 2026",
+    "The end of the Formula 1 season is the time to take stock. Fred Vasseur waited until now to delve into some of the decisions that shaped Ferrari's 2026 project – decisions made long before the car even took to the…",
+    "Autosport · 8 Dec",
+    "https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+    "2026-12-08T12:11:55+00:00"
+   ],
+   [
+    "DRS",
     "McLaren pivots away from F2 in junior programme overhaul for 2027",
     "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers further down the FIA's single-seater ladder. The Woking organisation has been largely successful in snapping up and guiding…",
     "Autosport · 8 Dec",
@@ -144,7 +184,7 @@
     "2026-12-08T11:26:51+00:00"
    ],
    [
-    "DRS",
+    "PIT",
     "Could McLaren have resisted the 'Max factor'? - F1 Q&A",
     "BBC F1 correspondent Andrew Benson answers your latest questions after the season-closing Abu Dhabi Grand Prix.",
     "BBC Sport · 8 Dec",
@@ -152,52 +192,12 @@
     "2026-12-08T07:37:54+00:00"
    ],
    [
-    "PIT",
+    "GRID",
     "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
     "Mattia Binotto has revealed that Audi is working on building a new engine for the 2028 Formula 1 season as it aims to be a championship contender by 2030. The German marque made its F1 debut this year and finished in…",
     "Autosport · 7 Dec",
     "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
     "2026-12-07T15:00:47+00:00"
-   ],
-   [
-    "GRID",
-    "Ex-team principal Krack to leave Aston Martin",
-    "Aston Martin's chief trackside officer Mike Krack is leaving the team after nearly five years in leadership positions.",
-    "BBC Sport · 7 Dec",
-    "https://www.bbc.co.uk/sport/formula1/articles/cwvg23rdemr1o?at_medium=RSS&at_campaign=rss",
-    "2026-12-07T11:54:05+00:00"
-   ],
-   [
-    "VROOM",
-    "Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
-    "It had been on the cards for some time, but has now been officially confirmed following the final race of the 2026 Formula 1 season: Mike Krack is leaving Aston Martin. The Luxembourger was brought in as team principal…",
-    "Autosport · 7 Dec",
-    "https://www.autosport.com/f1/news/krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881245/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-    "2026-12-07T11:31:18+00:00"
-   ],
-   [
-    "DRS",
-    "Ferrari need 'reset' following 'anonymous' end to season",
-    "Chequered Flag's Rosanna Tennant, Harry Benjamin and Alice Powell feel following an \"anonymous\" second half of the F1 season that Ferrari need a \"reset\" if they are to achieve greater things in 2027.",
-    "BBC Sport · 7 Dec",
-    "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
-    "2026-12-07T11:13:41+00:00"
-   ],
-   [
-    "PIT",
-    "Hamilton, Leclerc and the question that hangs over Ferrari",
-    "No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?",
-    "BBC Sport · 7 Dec",
-    "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
-    "2026-12-07T10:00:24+00:00"
-   ],
-   [
-    "GRID",
-    "Red Bull and McLaren \"have a plan\" for Lambiase switch",
-    "McLaren CEO Zak Brown says he and Red Bull have agreed a provisional plan for the transfer of Max Verstappen's now-former race engineer Gianpiero Liambiase, who will join McLaren as chief racing officer. In April,…",
-    "Autosport · 7 Dec",
-    "https://www.autosport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-    "2026-12-07T09:26:12+00:00"
    ]
   ]
  },
@@ -208,7 +208,7 @@
     "Build AI-Native Bank",
     100.0,
     "Undisclosed",
-    "Goodwater Capital",
+    "Undisclosed",
     "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/"
    ],
    [
@@ -350,6 +350,14 @@
     "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
    ],
    [
+    "A crypto wunderkind",
+    "Formal, founded by Mokhtar Bacha, has wowed investors by clamping…",
+    35.0,
+    "Undisclosed",
+    "Undisclosed",
+    "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/"
+   ],
+   [
     "Pure",
     "Build a modern market for precious metals",
     12.5,
@@ -364,6 +372,14 @@
     "Undisclosed",
     "Undisclosed",
     "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+   ],
+   [
+    "Bites",
+    "Bites is focused on disrupting the online food ordering and delivery…",
+    6.0,
+    "Undisclosed",
+    "Undisclosed",
+    "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
    ]
   ]
  },
@@ -374,7 +390,7 @@
     "what": "Build AI-Native Bank",
     "amt": 100.0,
     "round": "Undisclosed",
-    "lead": "Goodwater Capital",
+    "lead": "Undisclosed",
     "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/",
     "t": "2026-12-08T10:52:15+00:00"
    },
@@ -534,6 +550,15 @@
     "t": "2026-12-01T19:38:52+00:00"
    },
    {
+    "name": "A crypto wunderkind",
+    "what": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping…",
+    "amt": 35.0,
+    "round": "Undisclosed",
+    "lead": "Undisclosed",
+    "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+    "t": "2026-12-08T16:41:00+00:00"
+   },
+   {
     "name": "Pure",
     "what": "Build a modern market for precious metals",
     "amt": 12.5,
@@ -550,6 +575,15 @@
     "lead": "Undisclosed",
     "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
     "t": "2026-12-01T14:00:00+00:00"
+   },
+   {
+    "name": "Bites",
+    "what": "Bites is focused on disrupting the online food ordering and delivery…",
+    "amt": 6.0,
+    "round": "Undisclosed",
+    "lead": "Undisclosed",
+    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "t": "2026-12-08T14:00:00+00:00"
    }
   ]
  },
@@ -2978,6 +3012,266 @@
    ],
    "top": null,
    "inns": []
+  },
+  {
+   "id": "1557465",
+   "t": "2026-12-08T14:30:00Z",
+   "state": "in",
+   "status": "Live",
+   "note": "Warriorz require 82 runs",
+   "lg": "ILT20",
+   "fmt": "T20",
+   "title": "23rd Match (D/N)",
+   "teams": [
+    {
+     "ab": "DBC",
+     "name": "Dubai Capitals",
+     "score": "160/8",
+     "win": false
+    },
+    {
+     "ab": "SW",
+     "name": "Sharjah Warriorz",
+     "score": "79/0 (7.2/20 ov, target 161)",
+     "win": false
+    }
+   ],
+   "top": {
+    "name": "Hassan Khan",
+    "runs": 61,
+    "balls": "28",
+    "ab": "DBC",
+    "no": true
+   },
+   "inns": [
+    {
+     "ab": "DBC",
+     "tot": "160/8 (20 ov)",
+     "bat": [
+      [
+       "PD Salt",
+       "c",
+       "27",
+       "29",
+       "3",
+       "0",
+       "93.1"
+      ],
+      [
+       "F du Plessis",
+       "c",
+       "3",
+       "8",
+       "0",
+       "0",
+       "37.5"
+      ],
+      [
+       "Sediqullah Atal",
+       "lbw",
+       "2",
+       "7",
+       "0",
+       "0",
+       "28.57"
+      ],
+      [
+       "MP Stoinis",
+       "c",
+       "10",
+       "4",
+       "1",
+       "1",
+       "250"
+      ],
+      [
+       "SW Billings",
+       "lbw",
+       "12",
+       "12",
+       "2",
+       "0",
+       "100"
+      ],
+      [
+       "R Powell",
+       "c",
+       "2",
+       "5",
+       "0",
+       "0",
+       "40"
+      ],
+      [
+       "Hassan Khan",
+       "not out",
+       "61",
+       "28",
+       "4",
+       "5",
+       "217.85"
+      ],
+      [
+       "TJ Moores",
+       "c",
+       "28",
+       "24",
+       "2",
+       "1",
+       "116.66"
+      ],
+      [
+       "MR Adair",
+       "run out",
+       "2",
+       "3",
+       "0",
+       "0",
+       "66.66"
+      ]
+     ],
+     "bowl": [
+      [
+       "Farhan Khan",
+       "3",
+       "0",
+       "15",
+       "1",
+       "5"
+      ],
+      [
+       "GF Linde",
+       "2",
+       "0",
+       "19",
+       "1",
+       "9.5"
+      ],
+      [
+       "Sikandar Raza",
+       "4",
+       "0",
+       "11",
+       "2",
+       "2.75"
+      ],
+      [
+       "Waqar Salamkheil",
+       "3",
+       "0",
+       "32",
+       "1",
+       "10.66"
+      ],
+      [
+       "AU Rashid",
+       "4",
+       "0",
+       "33",
+       "2",
+       "8.25"
+      ],
+      [
+       "Mohammad Nabi",
+       "2",
+       "0",
+       "21",
+       "0",
+       "10.5"
+      ],
+      [
+       "PI Walter",
+       "1",
+       "0",
+       "11",
+       "0",
+       "11"
+      ],
+      [
+       "LV van Beek",
+       "1",
+       "0",
+       "15",
+       "0",
+       "15"
+      ]
+     ]
+    },
+    {
+     "ab": "SW",
+     "tot": "79/1 (7.3 ov)",
+     "bat": [
+      [
+       "TL Seifert",
+       "c",
+       "35",
+       "20",
+       "1",
+       "3",
+       "175"
+      ],
+      [
+       "PI Walter",
+       "not out",
+       "42",
+       "26",
+       "4",
+       "2",
+       "161.53"
+      ]
+     ],
+     "bowl": [
+      [
+       "MR Adair",
+       "2",
+       "0",
+       "29",
+       "0",
+       "14.5"
+      ],
+      [
+       "Hassan Khan",
+       "1",
+       "0",
+       "18",
+       "0",
+       "18"
+      ],
+      [
+       "Noor Ahmad",
+       "2",
+       "0",
+       "13",
+       "0",
+       "6.5"
+      ],
+      [
+       "Muhammad Arfan",
+       "1",
+       "0",
+       "7",
+       "0",
+       "7"
+      ],
+      [
+       "MP Stoinis",
+       "1",
+       "0",
+       "10",
+       "0",
+       "10"
+      ],
+      [
+       "Zuhaib Zubair",
+       "0.3",
+       "0",
+       "2",
+       "1",
+       "4"
+      ]
+     ]
+    }
+   ]
   }
  ],
  "f1": {
@@ -3250,76 +3544,76 @@
  "headlines": {
   "india": [
    [
-    "Thirupparankundram row: Nainar Nagenthran accuses TVK government of inaction over ‘death threats’",
+    "Kerala HC directs TDB, police to restrict Sabarimala pilgrims to 90,000 per day on pilgrimage route",
     "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-row-nainar-nagenthran-accuses-tvk-government-of-inaction-over-death-threats/article71790883.ece",
-    "2026-12-08T11:52:56+00:00"
+    "https://www.thehindu.com/news/national/kerala/kerala-hc-directs-tdb-police-to-restrict-sabarimala-pilgrims-to-90000-per-day-on-pilgrimage-route/article71792273.ece",
+    "2026-12-08T16:25:58+00:00"
    ],
    [
-    "Thuraiyur resident moves HC seeking against Deputy Speaker",
+    "The dirt track to Parliament: Grassroots women leaders of Maharashtra",
     "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/thuraiyur-resident-moves-hc-seeking-against-deputy-speaker/article71751540.ece",
-    "2026-12-08T11:52:47+00:00"
+    "https://www.thehindu.com/news/national/maharashtra/the-dirt-track-to-parliament-grassroots-women-leaders-of-maharashtra/article71776696.ece",
+    "2026-12-08T16:25:21+00:00"
    ],
    [
-    "Prime suspect in Palakkad jewellery robbery arrested from Karnataka",
+    "Why should country pay for BJP’s legislator-shopping, asks Congress",
     "The Hindu",
-    "https://www.thehindu.com/news/national/kerala/prime-suspect-in-palakkad-jewellery-robbery-arrested-from-karnataka/article71791068.ece",
-    "2026-12-08T11:49:09+00:00"
+    "https://www.thehindu.com/news/national/why-should-country-pay-for-bjps-legislator-shopping-asks-congress/article71792594.ece",
+    "2026-12-08T16:23:46+00:00"
    ],
    [
-    "Three BJP MLAs, three controversies, and a stormy session in Karnataka",
+    "Bandi Sanjay Kumar orders enhanced Nipah surveillance, strict monitoring of private hospitals in Karimnagar",
     "The Hindu",
-    "https://www.thehindu.com/news/national/karnataka/three-bjp-mlas-three-controversies-and-a-stormy-session-in-karnataka/article71790426.ece",
-    "2026-12-08T11:48:37+00:00"
+    "https://www.thehindu.com/news/national/telangana/bandi-sanjay-kumar-orders-enhanced-nipah-surveillance-strict-monitoring-of-private-hospitals-in-karimnagar/article71792647.ece",
+    "2026-12-08T16:23:07+00:00"
    ],
    [
-    "AAP, Congress conspired to deny women’s quota, trapped Punjab’s youth in drugs: Modi",
+    "Anti-tobacco awareness rally held at Nelliampathy",
     "The Hindu",
-    "https://www.thehindu.com/news/national/punjab/pm-modi-moga-rally-bjp-sad-2027-polls-alliance/article71790909.ece",
-    "2026-12-08T11:47:27+00:00"
+    "https://www.thehindu.com/news/national/kerala/anti-tobacco-awareness-rally-held-at-nelliampathy/article71791918.ece",
+    "2026-12-08T16:22:35+00:00"
    ],
    [
-    "Inside Delhi’s ₹1,500-crore secret drug factory: how cartel hid MDMA inside metal pistons to smuggle it to New Zealand",
+    "Palaniswami seeks T.N. Assembly session to ratify Constitution (132nd Amendment) Bill",
     "The Hindu",
-    "https://www.thehindu.com/news/national/inside-delhis-1500-crore-secret-drug-factory-how-cartel-hid-mdma-inside-metal-pistons-to-smuggle-it-to-nz/article71790926.ece",
-    "2026-12-08T11:45:19+00:00"
+    "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-seeks-tn-assembly-session-to-ratify-constitution-132nd-amendment-bill/article71791893.ece",
+    "2026-12-08T16:22:30+00:00"
    ],
    [
-    "Two-day traffic advisory issued for Fred Again’s concerts at Mahalaxmi Racecourse",
+    "Two Nipah deaths confirmed in Jagtial district, surveillance stepped up",
     "The Hindu",
-    "https://www.thehindu.com/news/cities/mumbai/two-day-traffic-advisory-issued-for-fred-agains-concerts-at-mahalaxmi-racecourse/article71790603.ece",
-    "2026-12-08T11:44:08+00:00"
+    "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
+    "2026-12-08T16:22:25+00:00"
    ],
    [
-    "₹1,500 cr worth RUB/ROBs on track in Malkajgiri: MP Eatala Rajender",
+    "Recruitment exams: KEA to issue personalised OMR sheets with pre-printed details",
     "The Hindu",
-    "https://www.thehindu.com/news/cities/Hyderabad/1500-cr-worth-rubrobs-on-track-in-malkajgiri-mp-eatala-rajender/article71791009.ece",
-    "2026-12-08T11:43:08+00:00"
+    "https://www.thehindu.com/news/national/karnataka/recruitment-exams-kea-to-issue-personalised-omr-sheets-with-pre-printed-details/article71792244.ece",
+    "2026-12-08T16:19:47+00:00"
    ],
    [
-    "APPSC recruitment 2026: Apply online for DIET, SCERT lecturer posts by December 31",
+    "Beginners’ Japanese courses to begin in mid-December",
     "The Hindu",
-    "https://www.thehindu.com/news/national/andhra-pradesh/appsc-recruitment-2026-apply-online-for-diet-scert-lecturer-posts-by-december-31/article71789975.ece",
-    "2026-12-08T11:41:36+00:00"
+    "https://www.thehindu.com/news/national/tamil-nadu/beginners-japanese-courses-to-begin-in-mid-december/article71792795.ece",
+    "2026-12-08T16:19:11+00:00"
    ],
    [
-    "Kanaka Mahalakshmi temple in Visakhapatnam earns FSSAI Eat Right certification for prasadam",
+    "Krishnapatnam Port handles LNG-powered Capesize vessel for first time",
     "The Hindu",
-    "https://www.thehindu.com/news/cities/Visakhapatnam/kanaka-mahalakshmi-temple-in-visakhapatnam-earns-fssai-eat-right-certification-for-prasadam/article71790995.ece",
-    "2026-12-08T11:39:20+00:00"
+    "https://www.thehindu.com/news/national/andhra-pradesh/krishnapatnam-port-handles-lng-powered-capesize-vessel-for-first-time/article71791859.ece",
+    "2026-12-08T16:16:08+00:00"
    ],
    [
-    "Andhra Pradesh to protect tribal deity Gandipochamma’s temple from Polavaram submergence",
+    "Karnataka legislature Winter Session: Case against BJP MLA leads to heated exchange of words in Assembly again",
     "The Hindu",
-    "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-to-protect-tribal-deity-gandipochammas-temple-from-polavaram-submergence/article71790420.ece",
-    "2026-12-08T11:34:45+00:00"
+    "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-winter-session-case-against-bjp-mla-leads-to-heated-exchange-of-words-in-assembly-again/article71792106.ece",
+    "2026-12-08T16:16:03+00:00"
    ],
    [
-    "National Herald case: Subramanian Swamy withdraws plea in Delhi HC against Sonia, Rahul",
+    "L-G visits Nettapakkam police station, compliments staff for achievement",
     "The Hindu",
-    "https://www.thehindu.com/news/national/national-herald-case-subramanian-swamy-withdraws-plea-in-delhi-hc-against-sonia-rahul/article71791050.ece",
-    "2026-12-08T11:27:42+00:00"
+    "https://www.thehindu.com/news/national/tamil-nadu/l-g-visits-nettapakkam-police-station-compliments-staff-for-achievement/article71792659.ece",
+    "2026-12-08T16:15:03+00:00"
    ]
   ],
   "world": [
@@ -3327,73 +3621,73 @@
     "Far right takes power in German state for first time since World War Two",
     "BBC",
     "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-    "2026-12-08T11:53:43+00:00"
-   ],
-   [
-    "​Germany’s far-right AfD candidate elected state premier of Saxony-Anhalt – Europe live",
-    "The Guardian",
-    "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-    "2026-12-08T11:47:31+00:00"
-   ],
-   [
-    "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
-    "The Guardian",
-    "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-    "2026-12-08T11:42:01+00:00"
-   ],
-   [
-    "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
-    "The Guardian",
-    "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
-    "2026-12-08T11:38:35+00:00"
-   ],
-   [
-    "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a women says no’ consent joke about Labour MPs – UK politics live",
-    "The Guardian",
-    "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-    "2026-12-08T11:37:18+00:00"
-   ],
-   [
-    "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-    "BBC",
-    "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-    "2026-12-08T11:35:44+00:00"
-   ],
-   [
-    "Supreme court to weigh Republican-backed Arizona voter restrictions – US politics live",
-    "The Guardian",
-    "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-    "2026-12-08T11:18:11+00:00"
+    "2026-12-08T16:56:50+00:00"
    ],
    [
     "Ethiopian athlete Frehiwot Gesese found killed at home",
     "BBC",
     "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-    "2026-12-08T11:15:45+00:00"
+    "2026-12-08T16:42:33+00:00"
    ],
    [
-    "New York Times sues Elon Musk’s AI company for copyright infringement",
+    "Alexandria Ocasio-Cortez Senate run welcomed by fellow progressive Abdul El-Sayed: ‘cannot wait’ – US politics live",
     "The Guardian",
-    "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-    "2026-12-08T11:01:22+00:00"
+    "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+    "2026-12-08T16:42:12+00:00"
    ],
    [
-    "Americans across party lines hope new Congress will address affordability – poll",
+    "Rome opens ancient gladiator training school to the public after €3.5m restoration",
     "The Guardian",
-    "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life",
-    "2026-12-08T11:00:48+00:00"
+    "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
+    "2026-12-08T16:39:53+00:00"
    ],
    [
-    "US supreme court to weigh last-minute voter purges of suspected non-citizens",
+    "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
     "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
-    "2026-12-08T11:00:47+00:00"
+    "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+    "2026-12-08T16:39:42+00:00"
    ],
    [
-    "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
+    "‘Is every girl getting one?’: why Southport survivor given medal for courage hates the word ‘hero’",
     "The Guardian",
-    "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-    "2026-12-08T10:24:55+00:00"
+    "https://www.theguardian.com/uk-news/2026/dec/08/southport-attack-survivors-honoured-king-singled-out",
+    "2026-12-08T16:39:11+00:00"
+   ],
+   [
+    "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
+    "The Guardian",
+    "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
+    "2026-12-08T16:37:27+00:00"
+   ],
+   [
+    "Scotland’s biggest music festival TRNSMT axed, organisers announce",
+    "The Guardian",
+    "https://www.theguardian.com/uk-news/2026/dec/08/scotland-biggest-music-festival-trnsmt-axed-organisers-announce",
+    "2026-12-08T16:34:41+00:00"
+   ],
+   [
+    "Yet another press conference for bored Kemi – the politician who can’t say ‘sorry’ | John Crace",
+    "The Guardian",
+    "https://www.theguardian.com/politics/2026/dec/08/yet-another-press-conference-for-bored-kemi-the-politician-who-cant-say-sorry",
+    "2026-12-08T16:29:31+00:00"
+   ],
+   [
+    "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – Europe live",
+    "The Guardian",
+    "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+    "2026-12-08T16:27:37+00:00"
+   ],
+   [
+    "German migrant organisations call for protection as far-right premier elected",
+    "The Guardian",
+    "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
+    "2026-12-08T16:25:30+00:00"
+   ],
+   [
+    "Thousands of people using online networks to organise sexual crimes, UK operation finds",
+    "The Guardian",
+    "https://www.theguardian.com/society/2026/dec/08/thousands-of-people-using-online-networks-to-organise-sexual-crimes-uk-operation-finds",
+    "2026-12-08T16:13:50+00:00"
    ]
   ]
  }

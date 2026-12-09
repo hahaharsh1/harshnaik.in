@@ -1,6 +1,6 @@
 {
- "updated": "8 Dec 2026",
- "updated_iso": "2026-12-08T21:29:50.649994+00:00",
+ "updated": "9 Dec 2026",
+ "updated_iso": "2026-12-09T00:55:38.905282+00:00",
  "sports": {
   "nba": [
    [
@@ -136,6 +136,14 @@
   ],
   "f1": [
    [
+    "VROOM",
+    "Hamilton to keep speaking up despite Musk's 'hypocrite' comment",
+    "Lewis Hamilton says he will continue to speak up about wealth inequality and injustice after Elon Musk brands him a 'hypocrite'.",
+    "BBC Sport · 8 Dec",
+    "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss",
+    "2026-12-08T23:31:09+00:00"
+   ],
+   [
     "7",
     "McLaren seek to overturn Norris penalty which cost team £7.7m",
     "McLaren have launched an official attempt to overturn the penalty imposed on Lando Norris in Sunday's Abu Dhabi Grand Prix.",
@@ -144,7 +152,7 @@
     "2026-12-08T20:53:55+00:00"
    ],
    [
-    "DRS",
+    "PIT",
     "McLaren launches bid to overturn F1 Abu Dhabi GP result",
     "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third place in the Formula 1 constructors'…",
     "Autosport · 8 Dec",
@@ -152,7 +160,7 @@
     "2026-12-08T20:18:25+00:00"
    ],
    [
-    "PIT",
+    "GRID",
     "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
     "Although the 2026 Formula 1 season officially ended on Sunday night, teams had one additional day of track action at the Yas Marina Circuit: Isack Hadjar set the fastest time on Tuesday with a 1m24.870s, ahead of Lando…",
     "Autosport · 8 Dec",
@@ -160,7 +168,7 @@
     "2026-12-08T14:36:48+00:00"
    ],
    [
-    "GRID",
+    "VROOM",
     "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
     "As Formula 1's calendar balloons to 24 events, standing out from the crowd has become a huge priority for promoters. That's especially relevant for the Miami Grand Prix, which became the second US round alongside…",
     "Autosport · 8 Dec",
@@ -184,20 +192,12 @@
     "2026-12-08T12:23:10+00:00"
    ],
    [
-    "PIT",
+    "GRID",
     "Ferrari \"paid the price\" for prioritising chassis development in F1 2026",
     "The end of the Formula 1 season is the time to take stock. Fred Vasseur waited until now to delve into some of the decisions that shaped Ferrari's 2026 project – decisions made long before the car even took to the…",
     "Autosport · 8 Dec",
     "https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
     "2026-12-08T12:11:55+00:00"
-   ],
-   [
-    "GRID",
-    "McLaren pivots away from F2 in junior programme overhaul for 2027",
-    "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers further down the FIA's single-seater ladder. The Woking organisation has been largely successful in snapping up and guiding…",
-    "Autosport · 8 Dec",
-    "https://www.autosport.com/f1/news/mclaren-overhauls-f1-junior-programme/10881498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-    "2026-12-08T11:26:51+00:00"
    ]
   ]
  },
@@ -348,6 +348,14 @@
     "Undisclosed",
     "Undisclosed",
     "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+   ],
+   [
+    "Mecka",
+    "Mecka, which sells data to AI labs that helps them better design…",
+    126.0,
+    "Undisclosed",
+    "Undisclosed",
+    "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
    ],
    [
     "A crypto wunderkind",
@@ -550,6 +558,15 @@
     "t": "2026-12-01T19:38:52+00:00"
    },
    {
+    "name": "Mecka",
+    "what": "Mecka, which sells data to AI labs that helps them better design…",
+    "amt": 126.0,
+    "round": "Undisclosed",
+    "lead": "Undisclosed",
+    "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "t": "2026-12-08T22:54:27+00:00"
+   },
+   {
     "name": "A crypto wunderkind",
     "what": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping…",
     "amt": 35.0,
@@ -594,14 +611,14 @@
     {
      "id": "401937079",
      "t": "2026-12-09T00:00Z",
-     "state": "pre",
-     "status": "12/8 - 7:00 PM EST",
+     "state": "in",
+     "status": "7:17 - 2nd",
      "teams": [
       {
        "ab": "BOS",
        "name": "Celtics",
        "color": "#008348",
-       "score": "0",
+       "score": "41",
        "win": false,
        "rec": "15-8"
       },
@@ -609,12 +626,324 @@
        "ab": "ATL",
        "name": "Hawks",
        "color": "#c8102e",
-       "score": "0",
+       "score": "31",
        "win": false,
        "rec": "14-8"
       }
      ],
-     "top": null
+     "top": {
+      "name": "C. Kispert",
+      "pts": 9,
+      "ab": "ATL"
+     },
+     "box": [
+      {
+       "ab": "BOS",
+       "rows": [
+        [
+         "P. George",
+         1,
+         "11",
+         "3",
+         "1",
+         "2",
+         "1-7",
+         "1-5",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "+7"
+        ],
+        [
+         "J. Tatum",
+         1,
+         "12",
+         "7",
+         "4",
+         "2",
+         "2-5",
+         "1-2",
+         "2-3",
+         "1",
+         "0",
+         "1",
+         "+9"
+        ],
+        [
+         "N. Queta",
+         1,
+         "9",
+         "7",
+         "6",
+         "0",
+         "3-3",
+         "1-1",
+         "0-0",
+         "0",
+         "1",
+         "1",
+         "-3"
+        ],
+        [
+         "D. White",
+         1,
+         "10",
+         "4",
+         "1",
+         "1",
+         "1-4",
+         "1-3",
+         "1-2",
+         "0",
+         "0",
+         "0",
+         "+6"
+        ],
+        [
+         "J. Walsh",
+         1,
+         "7",
+         "2",
+         "0",
+         "0",
+         "1-2",
+         "0-1",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "+6"
+        ],
+        [
+         "S. Hauser",
+         0,
+         "5",
+         "0",
+         "1",
+         "1",
+         "0-0",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "+3"
+        ],
+        [
+         "M. Robinson",
+         0,
+         "7",
+         "3",
+         "4",
+         "0",
+         "1-1",
+         "0-0",
+         "1-2",
+         "0",
+         "0",
+         "0",
+         "+13"
+        ],
+        [
+         "P. Pritchard",
+         0,
+         "11",
+         "7",
+         "1",
+         "3",
+         "3-7",
+         "1-3",
+         "0-0",
+         "1",
+         "0",
+         "0",
+         "+5"
+        ],
+        [
+         "B. Scheierman",
+         0,
+         "5",
+         "2",
+         "0",
+         "0",
+         "1-1",
+         "0-0",
+         "0-0",
+         "1",
+         "0",
+         "1",
+         "+3"
+        ],
+        [
+         "H. Gonzalez",
+         0,
+         "5",
+         "6",
+         "0",
+         "0",
+         "1-1",
+         "1-1",
+         "3-4",
+         "0",
+         "0",
+         "0",
+         "+1"
+        ]
+       ],
+       "tot": [
+        "",
+        "41",
+        "18",
+        "9",
+        "14-31",
+        "6-16",
+        "7-11",
+        "3",
+        "1",
+        "3",
+        ""
+       ]
+      },
+      {
+       "ab": "ATL",
+       "rows": [
+        [
+         "O. Okongwu",
+         1,
+         "10",
+         "2",
+         "3",
+         "2",
+         "1-2",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "1",
+         "-10"
+        ],
+        [
+         "J. Johnson",
+         1,
+         "10",
+         "2",
+         "2",
+         "0",
+         "1-3",
+         "0-2",
+         "0-0",
+         "0",
+         "0",
+         "2",
+         "-9"
+        ],
+        [
+         "N. Alexander-Walker",
+         1,
+         "11",
+         "6",
+         "3",
+         "3",
+         "1-5",
+         "0-1",
+         "4-4",
+         "0",
+         "0",
+         "0",
+         "-6"
+        ],
+        [
+         "D. Daniels",
+         1,
+         "12",
+         "4",
+         "3",
+         "2",
+         "2-5",
+         "0-1",
+         "0-0",
+         "0",
+         "0",
+         "2",
+         "-5"
+        ],
+        [
+         "K. Flemings",
+         1,
+         "12",
+         "3",
+         "0",
+         "1",
+         "1-2",
+         "1-2",
+         "0-0",
+         "1",
+         "0",
+         "0",
+         "-11"
+        ],
+        [
+         "C. Kispert",
+         0,
+         "10",
+         "9",
+         "5",
+         "0",
+         "4-6",
+         "1-2",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "-4"
+        ],
+        [
+         "Z. Ejiofor",
+         0,
+         "7",
+         "0",
+         "0",
+         "0",
+         "0-1",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "A. Wiggins",
+         0,
+         "12",
+         "5",
+         "0",
+         "0",
+         "2-6",
+         "1-4",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "-5"
+        ]
+       ],
+       "tot": [
+        "",
+        "31",
+        "16",
+        "8",
+        "12-30",
+        "3-12",
+        "4-4",
+        "1",
+        "0",
+        "5",
+        ""
+       ]
+      }
+     ]
     },
     {
      "id": "401937080",
@@ -2340,6 +2669,286 @@
    "inns": []
   },
   {
+   "id": "1543896",
+   "t": "2026-12-09T08:00:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "India Women in South Africa 2026/27",
+   "fmt": "Test",
+   "title": "Only Test",
+   "teams": [
+    {
+     "ab": "SA-W",
+     "name": "South Africa Women",
+     "score": "",
+     "win": false
+    },
+    {
+     "ab": "IND-W",
+     "name": "India Women",
+     "score": "",
+     "win": false
+    }
+   ],
+   "top": null,
+   "inns": []
+  },
+  {
+   "id": "1564608",
+   "t": "2026-12-08T22:30:00Z",
+   "state": "in",
+   "status": "Live",
+   "note": "WI Women require 91 runs",
+   "lg": "Pakistan Women in West Indies 2026/27",
+   "fmt": "T20",
+   "title": "1st T20I (D/N)",
+   "teams": [
+    {
+     "ab": "PAK-W",
+     "name": "Pakistan Women",
+     "score": "135/7",
+     "win": false
+    },
+    {
+     "ab": "WI-W",
+     "name": "West Indies Women",
+     "score": "45/2 (7/20 ov, target 136)",
+     "win": false
+    }
+   ],
+   "top": {
+    "name": "Shawaal Zulfiqar",
+    "runs": 42,
+    "balls": "32",
+    "ab": "PAK-W",
+    "no": false
+   },
+   "inns": [
+    {
+     "ab": "PAK-W",
+     "tot": "135/7 (20 ov)",
+     "bat": [
+      [
+       "Sadaf Shamas",
+       "c",
+       "5",
+       "9",
+       "1",
+       "0",
+       "55.55"
+      ],
+      [
+       "Shawaal Zulfiqar",
+       "out",
+       "42",
+       "32",
+       "5",
+       "1",
+       "131.25"
+      ],
+      [
+       "Sidra Amin",
+       "out",
+       "35",
+       "36",
+       "4",
+       "0",
+       "97.22"
+      ],
+      [
+       "Ayesha Zafar",
+       "c",
+       "5",
+       "10",
+       "0",
+       "0",
+       "50"
+      ],
+      [
+       "Fatima Sana",
+       "not out",
+       "26",
+       "19",
+       "3",
+       "0",
+       "136.84"
+      ],
+      [
+       "Muneeba Ali",
+       "c",
+       "2",
+       "4",
+       "0",
+       "0",
+       "50"
+      ],
+      [
+       "Najiha Alvi",
+       "out",
+       "0",
+       "2",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Tuba Hassan",
+       "c",
+       "12",
+       "7",
+       "2",
+       "0",
+       "171.42"
+      ],
+      [
+       "Tasmia Rubab",
+       "not out",
+       "1",
+       "1",
+       "0",
+       "0",
+       "100"
+      ]
+     ],
+     "bowl": [
+      [
+       "CA Henry",
+       "3",
+       "0",
+       "15",
+       "2",
+       "5"
+      ],
+      [
+       "K Ramharack",
+       "2",
+       "0",
+       "19",
+       "0",
+       "9.5"
+      ],
+      [
+       "AA Alleyne",
+       "4",
+       "0",
+       "21",
+       "2",
+       "5.25"
+      ],
+      [
+       "DJS Dottin",
+       "4",
+       "0",
+       "22",
+       "3",
+       "5.5"
+      ],
+      [
+       "ASS Fletcher",
+       "2",
+       "0",
+       "19",
+       "0",
+       "9.5"
+      ],
+      [
+       "SR Taylor",
+       "1",
+       "0",
+       "7",
+       "0",
+       "7"
+      ],
+      [
+       "JKC Claxton",
+       "4",
+       "0",
+       "31",
+       "0",
+       "7.75"
+      ]
+     ]
+    },
+    {
+     "ab": "WI-W",
+     "tot": "45/2 (7 ov)",
+     "bat": [
+      [
+       "E Brathwaite",
+       "out",
+       "16",
+       "14",
+       "3",
+       "0",
+       "114.28"
+      ],
+      [
+       "JKC Claxton",
+       "not out",
+       "21",
+       "18",
+       "4",
+       "0",
+       "116.66"
+      ],
+      [
+       "RMAU Grimmond",
+       "c",
+       "0",
+       "3",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "SA Campbelle",
+       "not out",
+       "3",
+       "7",
+       "0",
+       "0",
+       "42.85"
+      ]
+     ],
+     "bowl": [
+      [
+       "Fatima Sana",
+       "2",
+       "0",
+       "16",
+       "0",
+       "8"
+      ],
+      [
+       "Ayesha Zafar",
+       "1",
+       "0",
+       "12",
+       "0",
+       "12"
+      ],
+      [
+       "Tasmia Rubab",
+       "2",
+       "0",
+       "11",
+       "0",
+       "5.5"
+      ],
+      [
+       "Umm-e-Hani",
+       "2",
+       "1",
+       "3",
+       "2",
+       "1.5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "id": "1564828",
    "t": "2026-12-09T10:00:00Z",
    "state": "pre",
@@ -2462,58 +3071,6 @@
     {
      "ab": "UGA",
      "name": "Uganda",
-     "score": "",
-     "win": false
-    }
-   ],
-   "top": null,
-   "inns": []
-  },
-  {
-   "id": "1528711",
-   "t": "2026-12-09T02:20:00Z",
-   "state": "pre",
-   "status": "Scheduled",
-   "note": "",
-   "lg": "New Zealand in Australia 2026/27",
-   "fmt": "Test",
-   "title": "1st Test",
-   "teams": [
-    {
-     "ab": "AUS",
-     "name": "Australia",
-     "score": "",
-     "win": false
-    },
-    {
-     "ab": "NZ",
-     "name": "New Zealand",
-     "score": "",
-     "win": false
-    }
-   ],
-   "top": null,
-   "inns": []
-  },
-  {
-   "id": "1564608",
-   "t": "2026-12-08T22:30:00Z",
-   "state": "pre",
-   "status": "Scheduled",
-   "note": "",
-   "lg": "Pakistan Women in West Indies 2026/27",
-   "fmt": "T20",
-   "title": "1st T20I (D/N)",
-   "teams": [
-    {
-     "ab": "WI-W",
-     "name": "West Indies Women",
-     "score": "",
-     "win": false
-    },
-    {
-     "ab": "PAK-W",
-     "name": "Pakistan Women",
      "score": "",
      "win": false
     }
@@ -2792,6 +3349,18 @@
  "headlines": {
   "india": [
    [
+    "Centre working to ensure mine operated entirely by women, says Union Minister Kishan Reddy",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/centre-working-to-ensure-mine-operated-entirely-by-women-says-union-minister-kishan-reddy/article71790691.ece",
+    "2026-12-08T23:33:06+00:00"
+   ],
+   [
+    "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
+    "2026-12-08T21:27:05+00:00"
+   ],
+   [
     "Kalyan Banerjee meets Rahul Gandhi, lauds his fight against BJP",
     "The Hindu",
     "https://www.thehindu.com/news/national/kalyan-banerjee-meets-rahul-gandhi-lauds-his-fight-against-bjp/article71792528.ece",
@@ -2840,28 +3409,16 @@
     "2026-12-08T20:03:17+00:00"
    ],
    [
+    "Chief Executive Councillors of six new LAHDCs to become Ladakh L-G’s Advisory Council members",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/ladakh/chief-executive-councillors-of-six-new-lahdcs-to-become-ladakh-l-gs-advisory-council-members/article71792630.ece",
+    "2026-12-08T20:00:13+00:00"
+   ],
+   [
     "Kochi police register case over alleged forgery of medical certificates",
     "The Hindu",
     "https://www.thehindu.com/news/national/kerala/kochi-police-register-case-over-alleged-forgery-of-medical-certificates/article71791468.ece",
     "2026-12-08T19:30:34+00:00"
-   ],
-   [
-    "Can evening courts solve pendency?",
-    "The Hindu",
-    "https://www.thehindu.com/opinion/op-ed/can-evening-courts-solve-pendency/article71793029.ece",
-    "2026-12-08T19:23:23+00:00"
-   ],
-   [
-    "Talks over proposed Defence Park turn violent in Assam",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/assam/talks-over-proposed-defence-park-turn-violent-in-assam/article71792375.ece",
-    "2026-12-08T19:23:18+00:00"
-   ],
-   [
-    "Eight-year-old girl raped, killed in Indore; accused injured in police encounter",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/madhya-pradesh/eight-year-old-girl-raped-killed-in-indore-accused-injured-in-police-encounter/article71791932.ece",
-    "2026-12-08T19:23:01+00:00"
    ]
   ],
   "world": [
@@ -2869,73 +3426,73 @@
     "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
     "The Guardian",
     "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-    "2026-12-08T21:13:18+00:00"
+    "2026-12-09T00:48:30+00:00"
    ],
    [
-    "Steven Cheung stepping down as Trump’s White House communications director",
+    "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
     "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
-    "2026-12-08T21:08:57+00:00"
+    "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+    "2026-12-09T00:37:21+00:00"
    ],
    [
-    "NYPD sends 100 additional officers to patrol city’s subways after killing of chef",
+    "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
     "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
-    "2026-12-08T20:30:12+00:00"
+    "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
+    "2026-12-09T00:32:15+00:00"
    ],
    [
-    "Trump assistant Natalie Harp faces scrutiny over cancer claims in new report",
+    "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
     "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/08/trump-assistant-natalie-harp-medical-history-claims",
-    "2026-12-08T20:28:57+00:00"
+    "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+    "2026-12-09T00:07:34+00:00"
    ],
    [
-    "CDC urged to use state tallies in measles death count: ‘Progress is going in the wrong direction’",
+    "Christmas retail jobs in UK ‘could be at risk from employment reforms’",
     "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/08/cdc-measles-deaths",
-    "2026-12-08T20:25:40+00:00"
+    "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms",
+    "2026-12-09T00:01:52+00:00"
    ],
    [
-    "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+    "Up to 44,000 students are at universities facing closure, spending watchdog warns",
     "The Guardian",
-    "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-    "2026-12-08T20:24:44+00:00"
+    "https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog",
+    "2026-12-09T00:01:52+00:00"
    ],
    [
-    "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+    "Fourteen US sailors took their lives during Iran war, Pentagon confirms",
     "The Guardian",
-    "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-    "2026-12-08T20:05:39+00:00"
+    "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
+    "2026-12-08T23:32:00+00:00"
    ],
    [
-    "After years of fires, leaks, power cuts and mice, Westminster still awaits its revamp",
-    "The Guardian",
-    "https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp",
-    "2026-12-08T20:03:56+00:00"
+    "What we know about New York subway killing of chef Liang Jie Cai",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+    "2026-12-08T23:10:52+00:00"
    ],
    [
-    "Scathing Casey report into adult social care in England will put families first",
+    "Three teenage boys arrested on suspicion of murder after woman hit by brick thrown at Teesside bus",
     "The Guardian",
-    "https://www.theguardian.com/society/2026/dec/08/louise-casey-report-adult-social-care-england-families-first",
-    "2026-12-08T20:00:47+00:00"
+    "https://www.theguardian.com/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus",
+    "2026-12-08T23:03:39+00:00"
+   ],
+   [
+    "Anthropic bans using Claude chatbot to crack encryption systems",
+    "The Guardian",
+    "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+    "2026-12-08T22:37:46+00:00"
    ],
    [
     "PM’s plan for care overhaul in England will not fix system, official review to say",
     "The Guardian",
     "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
-    "2026-12-08T20:00:47+00:00"
+    "2026-12-08T22:27:50+00:00"
    ],
    [
-    "Accessory to crime law is ‘catalyst for injustice’, parliamentary inquiry finds",
+    "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
     "The Guardian",
-    "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice",
-    "2026-12-08T20:00:47+00:00"
-   ],
-   [
-    "MPs approve £3bn plan to begin restoration of Houses of Parliament – UK politics live",
-    "The Guardian",
-    "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-    "2026-12-08T19:56:15+00:00"
+    "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+    "2026-12-08T21:58:33+00:00"
    ]
   ]
  }

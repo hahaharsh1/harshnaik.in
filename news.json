@@ -1,6 +1,6 @@
 {
- "updated": "11 Dec 2026",
- "updated_iso": "2026-12-11T22:15:59.108771+00:00",
+ "updated": "12 Dec 2026",
+ "updated_iso": "2026-12-12T02:41:56.329018+00:00",
  "sports": {
   "nba": [
    [
@@ -679,14 +679,14 @@
     {
      "id": "401909456",
      "t": "2026-12-12T01:00Z",
-     "state": "pre",
-     "status": "12/11 - 8:00 PM EST",
+     "state": "in",
+     "status": "6:36 - 3rd",
      "teams": [
       {
        "ab": "SA",
        "name": "Spurs",
        "color": "#000000",
-       "score": "0",
+       "score": "48",
        "win": false,
        "rec": ""
       },
@@ -694,12 +694,324 @@
        "ab": "BOS",
        "name": "Celtics",
        "color": "#008348",
-       "score": "0",
+       "score": "59",
        "win": false,
        "rec": ""
       }
      ],
-     "top": null
+     "top": {
+      "name": "V. Wembanyama",
+      "pts": 18,
+      "ab": "SA"
+     },
+     "box": [
+      {
+       "ab": "SA",
+       "rows": [
+        [
+         "V. Wembanyama",
+         1,
+         "24",
+         "18",
+         "11",
+         "0",
+         "7-13",
+         "2-6",
+         "2-3",
+         "0",
+         "0",
+         "1",
+         "-2"
+        ],
+        [
+         "D. Fox",
+         1,
+         "20",
+         "3",
+         "5",
+         "5",
+         "1-8",
+         "1-2",
+         "0-0",
+         "0",
+         "0",
+         "2",
+         "-5"
+        ],
+        [
+         "D. Vassell",
+         1,
+         "21",
+         "7",
+         "5",
+         "3",
+         "2-6",
+         "1-3",
+         "2-3",
+         "0",
+         "0",
+         "1",
+         "-5"
+        ],
+        [
+         "S. Castle",
+         1,
+         "23",
+         "10",
+         "4",
+         "1",
+         "3-10",
+         "2-7",
+         "2-4",
+         "0",
+         "0",
+         "1",
+         "-6"
+        ],
+        [
+         "D. Harper",
+         1,
+         "19",
+         "2",
+         "1",
+         "4",
+         "1-6",
+         "0-1",
+         "0-0",
+         "0",
+         "0",
+         "1",
+         "-11"
+        ],
+        [
+         "H. Barnes",
+         0,
+         "6",
+         "0",
+         "0",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "-10"
+        ],
+        [
+         "J. Champagnie",
+         0,
+         "16",
+         "5",
+         "3",
+         "2",
+         "2-4",
+         "1-3",
+         "0-0",
+         "0",
+         "1",
+         "1",
+         "-3"
+        ],
+        [
+         "C. Bryant",
+         0,
+         "9",
+         "3",
+         "1",
+         "0",
+         "1-1",
+         "1-1",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "-4"
+        ],
+        [
+         "T. Reed Jr.",
+         0,
+         "5",
+         "0",
+         "1",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "1",
+         "-9"
+        ]
+       ],
+       "tot": [
+        "",
+        "48",
+        "31",
+        "15",
+        "17-48",
+        "8-23",
+        "6-10",
+        "0",
+        "1",
+        "8",
+        ""
+       ]
+      },
+      {
+       "ab": "BOS",
+       "rows": [
+        [
+         "P. George",
+         1,
+         "22",
+         "7",
+         "5",
+         "4",
+         "3-8",
+         "1-2",
+         "0-0",
+         "1",
+         "0",
+         "0",
+         "+7"
+        ],
+        [
+         "J. Tatum",
+         1,
+         "25",
+         "12",
+         "12",
+         "5",
+         "4-15",
+         "0-5",
+         "4-5",
+         "0",
+         "0",
+         "0",
+         "+8"
+        ],
+        [
+         "N. Queta",
+         1,
+         "14",
+         "3",
+         "2",
+         "0",
+         "1-5",
+         "1-1",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "+4"
+        ],
+        [
+         "D. White",
+         1,
+         "21",
+         "8",
+         "1",
+         "1",
+         "3-7",
+         "2-3",
+         "0-0",
+         "1",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "J. Walsh",
+         1,
+         "9",
+         "3",
+         "0",
+         "1",
+         "1-4",
+         "1-4",
+         "0-0",
+         "0",
+         "1",
+         "0",
+         "-2"
+        ],
+        [
+         "S. Hauser",
+         0,
+         "9",
+         "2",
+         "2",
+         "0",
+         "1-5",
+         "0-3",
+         "0-0",
+         "1",
+         "0",
+         "1",
+         "+9"
+        ],
+        [
+         "M. Robinson",
+         0,
+         "15",
+         "6",
+         "5",
+         "0",
+         "3-4",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "+7"
+        ],
+        [
+         "P. Pritchard",
+         0,
+         "13",
+         "7",
+         "0",
+         "1",
+         "3-7",
+         "1-5",
+         "0-0",
+         "1",
+         "1",
+         "1",
+         "+17"
+        ],
+        [
+         "B. Scheierman",
+         0,
+         "15",
+         "11",
+         "3",
+         "1",
+         "4-7",
+         "3-4",
+         "0-0",
+         "0",
+         "1",
+         "0",
+         "+5"
+        ]
+       ],
+       "tot": [
+        "",
+        "59",
+        "30",
+        "13",
+        "23-62",
+        "9-27",
+        "4-5",
+        "4",
+        "3",
+        "2",
+        ""
+       ]
+      }
+     ]
     }
    ]
   },
@@ -6331,11 +6643,247 @@
    ]
   },
   {
+   "id": "1539522",
+   "t": "2026-12-12T00:00:00Z",
+   "state": "in",
+   "status": "Live",
+   "note": "BAN Women require 124 runs",
+   "lg": "Bangladesh Women tour of New Zealand 2026/27",
+   "fmt": "T20",
+   "title": "2nd T20I",
+   "teams": [
+    {
+     "ab": "NZ-W",
+     "name": "New Zealand Women",
+     "score": "169/3",
+     "win": false
+    },
+    {
+     "ab": "BAN-W",
+     "name": "Bangladesh Women",
+     "score": "46/4 (10.3/20 ov, target 170)",
+     "win": false
+    }
+   ],
+   "top": {
+    "name": "ML Green",
+    "runs": 54,
+    "balls": "26",
+    "ab": "NZ-W",
+    "no": true
+   },
+   "inns": [
+    {
+     "ab": "NZ-W",
+     "tot": "169/3 (20 ov)",
+     "bat": [
+      [
+       "AC Kerr",
+       "c",
+       "35",
+       "27",
+       "6",
+       "0",
+       "129.62"
+      ],
+      [
+       "GE Plimmer",
+       "c",
+       "47",
+       "36",
+       "4",
+       "2",
+       "130.55"
+      ],
+      [
+       "IG Sharp",
+       "c",
+       "11",
+       "13",
+       "1",
+       "0",
+       "84.61"
+      ],
+      [
+       "ML Green",
+       "not out",
+       "54",
+       "26",
+       "5",
+       "2",
+       "207.69"
+      ],
+      [
+       "BM Halliday",
+       "not out",
+       "21",
+       "18",
+       "1",
+       "0",
+       "116.66"
+      ]
+     ],
+     "bowl": [
+      [
+       "Sanjida Akter Meghla",
+       "4",
+       "0",
+       "29",
+       "0",
+       "7.25"
+      ],
+      [
+       "Disha Biswas",
+       "2",
+       "0",
+       "21",
+       "0",
+       "10.5"
+      ],
+      [
+       "Rabeya Khan",
+       "3",
+       "0",
+       "34",
+       "1",
+       "11.33"
+      ],
+      [
+       "Ritu Moni",
+       "4",
+       "0",
+       "39",
+       "1",
+       "9.75"
+      ],
+      [
+       "Nahida Akter",
+       "4",
+       "0",
+       "28",
+       "0",
+       "7"
+      ],
+      [
+       "Afia Ashima",
+       "3",
+       "0",
+       "17",
+       "1",
+       "5.66"
+      ]
+     ]
+    },
+    {
+     "ab": "BAN-W",
+     "tot": "46/4 (10.3 ov)",
+     "bat": [
+      [
+       "Dilara Akter",
+       "c",
+       "8",
+       "8",
+       "2",
+       "0",
+       "100"
+      ],
+      [
+       "Juairiya Ferdous",
+       "c",
+       "0",
+       "4",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "S Rani",
+       "run out",
+       "8",
+       "21",
+       "0",
+       "0",
+       "38.09"
+      ],
+      [
+       "Nigar Sultana",
+       "lbw",
+       "22",
+       "24",
+       "2",
+       "0",
+       "91.66"
+      ],
+      [
+       "S Mostary",
+       "not out",
+       "3",
+       "4",
+       "0",
+       "0",
+       "75"
+      ],
+      [
+       "Afia Ashima",
+       "not out",
+       "4",
+       "2",
+       "1",
+       "0",
+       "200"
+      ]
+     ],
+     "bowl": [
+      [
+       "BG Illing",
+       "2",
+       "0",
+       "11",
+       "0",
+       "5.5"
+      ],
+      [
+       "JM Kerr",
+       "2",
+       "1",
+       "4",
+       "1",
+       "2"
+      ],
+      [
+       "NH Patel",
+       "3",
+       "0",
+       "14",
+       "1",
+       "4.66"
+      ],
+      [
+       "RA Mair",
+       "1.3",
+       "0",
+       "5",
+       "1",
+       "3.33"
+      ],
+      [
+       "AC Kerr",
+       "2",
+       "0",
+       "11",
+       "0",
+       "5.5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "id": "1528711",
    "t": "2026-12-09T02:20:00Z",
    "state": "in",
-   "status": "Stumps",
-   "note": "New Zealand lead by 4 runs",
+   "status": "Live",
+   "note": "New Zealand lead by 22 runs",
    "lg": "New Zealand in Australia 2026/27",
    "fmt": "Test",
    "title": "1st Test",
@@ -6349,7 +6897,7 @@
     {
      "ab": "NZ",
      "name": "New Zealand",
-     "score": "383/7 (144 ov)",
+     "score": "401/7 (148.5 ov)",
      "win": false
     }
    ],
@@ -6518,7 +7066,7 @@
     },
     {
      "ab": "NZ",
-     "tot": "383/7 (144 ov)",
+     "tot": "401/7 (148.5 ov)",
      "bat": [
       [
        "TWM Latham",
@@ -6577,11 +7125,11 @@
       [
        "TA Blundell",
        "not out",
-       "58",
-       "116",
-       "3",
+       "69",
+       "132",
+       "4",
        "1",
-       "50"
+       "52.27"
       ],
       [
        "GD Phillips",
@@ -6595,21 +7143,21 @@
       [
        "NG Smith",
        "not out",
+       "7",
+       "16",
        "0",
-       "3",
        "0",
-       "0",
-       "0"
+       "43.75"
       ]
      ],
      "bowl": [
       [
        "MA Starc",
-       "27",
+       "29.5",
        "7",
-       "56",
+       "67",
        "2",
-       "2.07"
+       "2.24"
       ],
       [
        "PJ Cummins",
@@ -6629,11 +7177,11 @@
       ],
       [
        "CJ Rocchiccioli",
-       "38",
+       "40",
        "4",
-       "108",
+       "115",
        "4",
-       "2.84"
+       "2.87"
       ],
       [
        "C Green",
@@ -6682,6 +7230,32 @@
     {
      "ab": "BAN",
      "name": "Bangladesh",
+     "score": "",
+     "win": false
+    }
+   ],
+   "top": null,
+   "inns": []
+  },
+  {
+   "id": "1563762",
+   "t": "2026-12-12T13:00:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "Mali in Gambia 2026/27",
+   "fmt": "T20",
+   "title": "1st T20I",
+   "teams": [
+    {
+     "ab": "GMB",
+     "name": "Gambia",
+     "score": "",
+     "win": false
+    },
+    {
+     "ab": "Mali",
+     "name": "Mali",
      "score": "",
      "win": false
     }
@@ -6740,337 +7314,6 @@
    ],
    "top": null,
    "inns": []
-  },
-  {
-   "id": "1539522",
-   "t": "2026-12-12T00:00:00Z",
-   "state": "pre",
-   "status": "Scheduled",
-   "note": "",
-   "lg": "Bangladesh Women tour of New Zealand 2026/27",
-   "fmt": "T20",
-   "title": "2nd T20I",
-   "teams": [
-    {
-     "ab": "NZ-W",
-     "name": "New Zealand Women",
-     "score": "",
-     "win": false
-    },
-    {
-     "ab": "BAN-W",
-     "name": "Bangladesh Women",
-     "score": "",
-     "win": false
-    }
-   ],
-   "top": null,
-   "inns": []
-  },
-  {
-   "id": "1557468",
-   "t": "2026-12-11T14:30:00Z",
-   "state": "post",
-   "status": "Warriorz won by 6 wkts (4b rem)",
-   "note": "",
-   "lg": "ILT20",
-   "fmt": "T20",
-   "title": "26th Match (D/N)",
-   "teams": [
-    {
-     "ab": "MIE",
-     "name": "MI Emirates",
-     "score": "166/8",
-     "win": false
-    },
-    {
-     "ab": "SW",
-     "name": "Sharjah Warriorz",
-     "score": "167/4 (19.2/20 ov, target 167)",
-     "win": true
-    }
-   ],
-   "top": {
-    "name": "TL Seifert",
-    "runs": 56,
-    "balls": "37",
-    "ab": "SW",
-    "no": false
-   },
-   "inns": [
-    {
-     "ab": "MIE",
-     "tot": "166/8 (20 ov)",
-     "bat": [
-      [
-       "MDKJ Perera",
-       "c",
-       "38",
-       "26",
-       "6",
-       "1",
-       "146.15"
-      ],
-      [
-       "Muhammad Waseem",
-       "c",
-       "49",
-       "37",
-       "6",
-       "2",
-       "132.43"
-      ],
-      [
-       "N Pooran",
-       "c",
-       "19",
-       "10",
-       "0",
-       "2",
-       "190"
-      ],
-      [
-       "KA Pollard",
-       "c",
-       "1",
-       "2",
-       "0",
-       "0",
-       "50"
-      ],
-      [
-       "SP Krishnamurthi",
-       "out",
-       "14",
-       "12",
-       "0",
-       "1",
-       "116.66"
-      ],
-      [
-       "SE Rutherford",
-       "c",
-       "2",
-       "5",
-       "0",
-       "0",
-       "40"
-      ],
-      [
-       "JA Thompson",
-       "c",
-       "16",
-       "13",
-       "2",
-       "0",
-       "123.07"
-      ],
-      [
-       "Rashid Khan",
-       "not out",
-       "15",
-       "9",
-       "2",
-       "0",
-       "166.66"
-      ],
-      [
-       "CJ Jordan",
-       "c",
-       "2",
-       "5",
-       "0",
-       "0",
-       "40"
-      ],
-      [
-       "G Motie",
-       "not out",
-       "2",
-       "2",
-       "0",
-       "0",
-       "100"
-      ]
-     ],
-     "bowl": [
-      [
-       "AF Milne",
-       "4",
-       "0",
-       "25",
-       "1",
-       "6.25"
-      ],
-      [
-       "Farhan Khan",
-       "3",
-       "0",
-       "34",
-       "0",
-       "11.33"
-      ],
-      [
-       "PI Walter",
-       "1",
-       "0",
-       "19",
-       "0",
-       "19"
-      ],
-      [
-       "Sikandar Raza",
-       "4",
-       "0",
-       "38",
-       "2",
-       "9.5"
-      ],
-      [
-       "Waqar Salamkheil",
-       "4",
-       "0",
-       "25",
-       "3",
-       "6.25"
-      ],
-      [
-       "AU Rashid",
-       "4",
-       "0",
-       "23",
-       "2",
-       "5.75"
-      ]
-     ]
-    },
-    {
-     "ab": "SW",
-     "tot": "167/4 (19.2 ov)",
-     "bat": [
-      [
-       "TL Seifert",
-       "c",
-       "56",
-       "37",
-       "2",
-       "4",
-       "151.35"
-      ],
-      [
-       "PI Walter",
-       "c",
-       "49",
-       "23",
-       "5",
-       "4",
-       "213.04"
-      ],
-      [
-       "JM Vince",
-       "lbw",
-       "16",
-       "18",
-       "2",
-       "0",
-       "88.88"
-      ],
-      [
-       "T Banton",
-       "not out",
-       "27",
-       "22",
-       "1",
-       "1",
-       "122.72"
-      ],
-      [
-       "Sikandar Raza",
-       "c",
-       "0",
-       "2",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "B McMullen",
-       "not out",
-       "16",
-       "15",
-       "0",
-       "1",
-       "106.66"
-      ]
-     ],
-     "bowl": [
-      [
-       "AM Ghazanfar",
-       "4",
-       "0",
-       "58",
-       "0",
-       "14.5"
-      ],
-      [
-       "JA Thompson",
-       "1",
-       "0",
-       "12",
-       "0",
-       "12"
-      ],
-      [
-       "CJ Jordan",
-       "1",
-       "0",
-       "18",
-       "0",
-       "18"
-      ],
-      [
-       "Rashid Khan",
-       "4",
-       "0",
-       "28",
-       "1",
-       "7"
-      ],
-      [
-       "Zahoor Khan",
-       "2",
-       "0",
-       "19",
-       "1",
-       "9.5"
-      ],
-      [
-       "G Motie",
-       "4",
-       "0",
-       "14",
-       "2",
-       "3.5"
-      ],
-      [
-       "SP Krishnamurthi",
-       "2",
-       "0",
-       "14",
-       "0",
-       "7"
-      ],
-      [
-       "SE Rutherford",
-       "1.2",
-       "0",
-       "4",
-       "0",
-       "3"
-      ]
-     ]
-    }
-   ]
   }
  ],
  "f1": {
@@ -7343,150 +7586,150 @@
  "headlines": {
   "india": [
    [
-    "Majhi calls for Odisha to become a $500-billion economy by 2036",
+    "Nigerian authorities confirm large-scale data breach of world leaders’ travel documents, including PM Modi’s",
     "The Hindu",
-    "https://www.thehindu.com/news/national/odisha/majhi-calls-for-odisha-to-become-a-500-billion-economy-by-2036/article71804867.ece",
-    "2026-12-11T21:48:58+00:00"
+    "https://www.thehindu.com/news/national/nigerian-authorities-confirm-large-scale-data-breach-of-world-leaders-travel-documents-including-pm-modis/article71803437.ece",
+    "2026-12-12T02:32:22+00:00"
    ],
    [
-    "Assam BJP chief blames Tablighi Jamaat for proposed Defence Park violence",
+    "In Bihar, everyone feels the pinch of inflation",
     "The Hindu",
-    "https://www.thehindu.com/news/national/assam/assam-bjp-chief-blames-tablighi-jamaat-for-proposed-defence-park-violence/article71804177.ece",
-    "2026-12-11T21:27:55+00:00"
+    "https://www.thehindu.com/news/national/bihar/in-bihar-everyone-feels-the-pinch-of-inflation/article71804574.ece",
+    "2026-12-12T02:29:10+00:00"
    ],
    [
-    "Bengal only State where ruling party and opposition have become one and the same: Abhishek Banerjee",
+    "What next after lapse of Ganga Water Treaty? | Explained",
     "The Hindu",
-    "https://www.thehindu.com/news/national/west-bengal/bengal-only-state-whereruling-party-and-opposition-have-become-one-and-the-same-abhishek-banerjee/article71804436.ece",
-    "2026-12-11T21:11:30+00:00"
+    "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece",
+    "2026-12-12T02:29:02+00:00"
    ],
    [
-    "NCP-SP cancels customary birthday ceremony of Sharad Pawar, to conduct public welfare initiatives",
+    "PM Modi four-nation tour LIVE: At Toronto rally, Modi credits Carney for 'new momentum' in India-Canada ties",
     "The Hindu",
-    "https://www.thehindu.com/news/national/maharashtra/ncp-sp-cancels-customary-birthday-ceremony-of-sharad-pawar-to-conduct-public-welfare-initiatives/article71804932.ece",
-    "2026-12-11T20:39:40+00:00"
-   ],
-   [
-    "Past history of Vandalur’s elusive tiger necessary to decide whether it should be killed, says expert",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/past-history-of-vandalurs-elusive-tiger-necessary-to-decide-whether-it-should-be-killed-says-expert/article71804657.ece",
-    "2026-12-11T20:04:58+00:00"
+    "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+    "2026-12-12T02:25:32+00:00"
    ],
    [
     "Haryana issues advisory on Nipah virus; death of three Sirsa residents under scrutiny",
     "The Hindu",
     "https://www.thehindu.com/news/national/haryana/haryana-issues-advisory-on-nipah-virus-death-of-sirsa-residents-under-scrutiny/article71805746.ece",
-    "2026-12-11T19:52:32+00:00"
+    "2026-12-12T02:07:13+00:00"
    ],
    [
-    "Nagenthran questions presence of certain individuals in Vijay’s Norway delegation",
+    "Vandalur tiger trail: Day-wise updates as massive search is on to capture the big cat near Chennai",
     "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/nagenthran-questions-presence-of-certain-individuals-in-vijays-norway-delegation/article71803663.ece",
-    "2026-12-11T19:45:23+00:00"
+    "https://www.thehindu.com/news/cities/chennai/vandalur-tiger-escaped-key-day-wise-updates-massive-search-gfd-22-chennai/article71794899.ece",
+    "2026-12-12T02:03:08+00:00"
    ],
    [
-    "Aadhaar-based biometric authentication for uniformed services recruitment examinations, says T.N. Minister",
+    "Vandalur tiger: Expression ‘hunt’ doesn’t necessarily mean shooting down, Madras High Court told",
     "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/aadhaar-based-biometric-authentication-for-uniformed-services-recruitment-examinations-says-tn-minister/article71805752.ece",
-    "2026-12-11T19:40:07+00:00"
+    "https://www.thehindu.com/news/national/tamil-nadu/vandalur-tiger-expression-hunt-doesnt-necessarily-mean-shooting-down-madras-high-court-told/article71805231.ece",
+    "2026-12-12T01:26:38+00:00"
    ],
    [
-    "Escaped Vandalur tiger darted; search temporarily halted as kumki elephants brought back to zoo",
+    "Keralam student held for selling stolen SBI customer data on dark web; 3,500 customers affected",
     "The Hindu",
-    "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-darted-kumki-elephants-deployed-to-track-it/article71802644.ece",
-    "2026-12-11T19:35:42+00:00"
+    "https://www.thehindu.com/news/cities/mumbai/kerala-student-held-for-selling-stolen-sbi-customer-data-on-dark-web-3500-customers-affected/article71804121.ece",
+    "2026-12-12T01:23:23+00:00"
    ],
    [
-    "KSRTC to introduce non-AC bus service from Bengaluru to Gadag",
+    "PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas",
     "The Hindu",
-    "https://www.thehindu.com/news/cities/bangalore/ksrtc-to-introduce-non-ac-bus-service-from-bengaluru-to-gadag/article71804719.ece",
-    "2026-12-11T19:27:06+00:00"
+    "https://www.thehindu.com/news/national/pm-mod-in-canada-bilateral-partnership-across-multiple-areas/article71805930.ece",
+    "2026-12-12T00:30:06+00:00"
    ],
    [
-    "Govt. revives fish farming scheme in Tirupattur",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/collector-launches-fish-farming-scheme-in-tirupattur/article71804114.ece",
-    "2026-12-11T19:15:29+00:00"
+    "How Canada's Carney and India's Modi are mending ruptured ties",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+    "2026-12-11T23:37:14+00:00"
    ],
    [
-    "Encroachments demolished on Krishnagiri-Ranipet High Road near Arcot",
+    "Mumbai school transport operators threaten December 18 strike; 2,000 vehicles likely to be affected",
     "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/encroachments-demolished-on-krishnagiri-ranipet-high-road-near-arcot/article71804106.ece",
-    "2026-12-11T19:13:14+00:00"
+    "https://www.thehindu.com/news/cities/mumbai/mumbai-school-transport-operators-threaten-december-18-strike-2000-vehicles-likely-to-be-affected/article71803574.ece",
+    "2026-12-11T22:55:34+00:00"
+   ],
+   [
+    "Deputy Chief Minister Eknath Shinde’s visit to religious leader sparks outrage",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/maharashtra/deputy-chief-minister-eknath-shindes-visit-to-religious-leader-sparks-outrage/article71804919.ece",
+    "2026-12-11T22:34:50+00:00"
    ]
   ],
   "world": [
    [
-    "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+    "Senate passes short-term spending bill to avert government shutdown – US politics live",
     "The Guardian",
     "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-    "2026-12-11T22:04:18+00:00"
+    "2026-12-12T02:39:08+00:00"
    ],
    [
-    "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
+    "US Senate passes short-term measure to avoid government shutdown",
+    "The Guardian",
+    "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+    "2026-12-12T02:00:15+00:00"
+   ],
+   [
+    "Robert Singleton, civil rights activist and Freedom Rider, dies aged 90",
+    "The Guardian",
+    "https://www.theguardian.com/us-news/2026/dec/11/robert-singleton-dies",
+    "2026-12-12T01:43:43+00:00"
+   ],
+   [
+    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "2026-12-12T01:25:30+00:00"
+   ],
+   [
+    "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
+    "The Guardian",
+    "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
+    "2026-12-12T01:03:36+00:00"
+   ],
+   [
+    "The key questions about Andy Burnham’s meetings with Manchester City officials",
+    "The Guardian",
+    "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
+    "2026-12-12T00:01:12+00:00"
+   ],
+   [
+    "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
     "The Guardian",
     "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
-    "2026-12-11T22:01:02+00:00"
-   ],
-   [
-    "A-level and GCSE exams could feature more multiple-choice questions",
-    "The Guardian",
-    "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
-    "2026-12-11T21:57:41+00:00"
-   ],
-   [
-    "Milwaukee Islamic center shooting latest updates: reports say one person killed and suspect also shot",
-    "The Guardian",
-    "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
-    "2026-12-11T21:57:17+00:00"
-   ],
-   [
-    "Israeli strikes kill 10 in Gaza on Eisenkot’s first day as PM",
-    "The Guardian",
-    "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
-    "2026-12-11T21:41:24+00:00"
-   ],
-   [
-    "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-    "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-    "2026-12-11T21:17:05+00:00"
-   ],
-   [
-    "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-    "BBC",
-    "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-    "2026-12-11T21:09:39+00:00"
+    "2026-12-11T23:37:02+00:00"
    ],
    [
     "Andy Burnham had 54 meetings with Manchester City officials, records show",
     "The Guardian",
     "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
-    "2026-12-11T20:58:21+00:00"
+    "2026-12-11T23:13:16+00:00"
    ],
    [
-    "No 10 publishes Man City dossier outlining Burnham’s meetings with club – as it happened",
-    "The Guardian",
-    "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
-    "2026-12-11T20:54:06+00:00"
+    "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "2026-12-11T22:21:56+00:00"
    ],
    [
-    "Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety",
-    "The Guardian",
-    "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
-    "2026-12-11T20:24:34+00:00"
+    "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+    "2026-12-11T22:08:16+00:00"
    ],
    [
-    "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
+    "A-level and GCSE exams could feature more multiple choice questions",
     "The Guardian",
-    "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
-    "2026-12-11T20:15:10+00:00"
+    "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
+    "2026-12-11T21:57:41+00:00"
    ],
    [
-    "Burnham promises ‘profound’ change for struggling families in 10-year plan",
+    "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
     "The Guardian",
-    "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
-    "2026-12-11T20:00:20+00:00"
+    "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+    "2026-12-11T21:41:24+00:00"
    ]
   ]
  }

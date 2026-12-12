@@ -1,6 +1,6 @@
 {
  "updated": "12 Dec 2026",
- "updated_iso": "2026-12-12T15:47:13.820861+00:00",
+ "updated_iso": "2026-12-12T20:57:04.336663+00:00",
  "sports": {
   "nba": [
    [
@@ -71,6 +71,14 @@
   "cricket": [
    [
     "HOWZAT",
+    "All-rounder Taylor signs new Worcestershire deal",
+    "Seam-bowling all-rounder Tom Taylor signs a new \"multi-year\" contract with Worcestershire through until 2029.",
+    "BBC Sport · 12 Dec",
+    "https://www.bbc.co.uk/sport/cricket/articles/cw3dg3zr1j8go?at_medium=RSS&at_campaign=rss",
+    "2026-12-12T19:10:35+00:00"
+   ],
+   [
+    "SIX",
     "Australia face battle to save first Test in Perth",
     "Australia face a battle to save the first Test against New Zealand after slipping to 185-4 - having conceded a 101-run first-innings lead on day four.",
     "BBC Sport · 12 Dec",
@@ -84,14 +92,6 @@
     "BBC Sport · 12 Dec",
     "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o?at_medium=RSS&at_campaign=rss",
     "2026-12-12T10:33:40+00:00"
-   ],
-   [
-    "FOUR",
-    "South Africa v Bangladesh - second T20 scorecard",
-    "Latest scorecard as South Africa face Bangladesh in the second T20 international at Benoni.",
-    "BBC Sport · 12 Dec",
-    "https://www.bbc.co.uk/sport/cricket/scorecard/e-237006?at_medium=RSS&at_campaign=rss",
-    "2026-12-12T00:00:00+00:00"
    ],
    [
     "WIN",
@@ -137,6 +137,14 @@
   "f1": [
    [
     "VROOM",
+    "Early race debut made for upside-down rear wing prototype on Haas F1 car",
+    "Oliver Bearman’s 10th-place finish in Abu Dhabi wrapped up Haas’s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' championship. What went largely unnoticed,…",
+    "Autosport · 12 Dec",
+    "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+    "2026-12-12T17:04:09+00:00"
+   ],
+   [
+    "DRS",
     "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
     "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of motorsport. Fernando Alonso will contest the…",
     "Autosport · 12 Dec",
@@ -144,7 +152,7 @@
     "2026-12-12T14:00:02+00:00"
    ],
    [
-    "DRS",
+    "PIT",
     "McLaren questions consistency in response to rejected right of review",
     "McLaren has acknowledged the FIA rejecting its right of review of Lando Norris's five-second penalty at the Formula 1 Abu Dhabi Grand Prix - but has raised two lingering questions on stewarding consistency. On Friday,…",
     "Autosport · 12 Dec",
@@ -152,7 +160,7 @@
     "2026-12-12T11:40:02+00:00"
    ],
    [
-    "PIT",
+    "GRID",
     "FIA rejects McLaren bid to overturn Norris penalty",
     "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
     "BBC Sport · 12 Dec",
@@ -160,7 +168,7 @@
     "2026-12-12T11:27:56+00:00"
    ],
    [
-    "GRID",
+    "VROOM",
     "Red Bull retains third in F1 standings as McLaren's right of review is rejected",
     "McLaren has lost its bid to overturn a five-second penalty for Lando Norris at the Abu Dhabi Grand Prix - so Red Bull has retained third in the 2026 Formula 1 constructors' championship. Norris finished fourth at Yas…",
     "Autosport · 12 Dec",
@@ -168,7 +176,7 @@
     "2026-12-12T09:03:53+00:00"
    ],
    [
-    "VROOM",
+    "DRS",
     "FIA orders Russia to close offices in occupied Ukraine",
     "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
     "BBC Sport · 11 Dec",
@@ -176,7 +184,7 @@
     "2026-12-11T15:31:48+00:00"
    ],
    [
-    "DRS",
+    "PIT",
     "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
     "McLaren Formula 1 CEO Zak Brown has expressed confidence his squad will keep its Mercedes engine for 2030 as the German marque is set to cut at least one customer team. On Thursday the FIA's World Motor Sport Council…",
     "Autosport · 11 Dec",
@@ -184,20 +192,12 @@
     "2026-12-11T09:31:08+00:00"
    ],
    [
-    "PIT",
+    "GRID",
     "Wheatley to become Aston Martin team principal",
     "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations.",
     "BBC Sport · 10 Dec",
     "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss",
     "2026-12-10T17:02:49+00:00"
-   ],
-   [
-    "GRID",
-    "Aston Martin confirms Wheatley as new F1 team principal",
-    "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal. Autosport revealed back in March that Adrian Newey…",
-    "Autosport · 10 Dec",
-    "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-    "2026-12-10T16:31:49+00:00"
    ]
   ]
  },
@@ -1283,637 +1283,217 @@
  ],
  "cricket_games": [
   {
-   "id": "1543896",
-   "t": "2026-12-09T08:00:00Z",
-   "state": "in",
-   "status": "Live",
-   "note": "IND Women require 90 runs",
-   "lg": "India Women in South Africa 2026/27",
-   "fmt": "Test",
-   "title": "Only Test",
-   "teams": [
-    {
-     "ab": "SA-W",
-     "name": "South Africa Women",
-     "score": "276 & 358/6d",
-     "win": false
-    },
-    {
-     "ab": "IND-W",
-     "name": "India Women",
-     "score": "457 & 88/6 (19.4 ov, target 178)",
-     "win": false
-    }
-   ],
-   "top": {
-    "name": "H Kaur",
-    "runs": 131,
-    "balls": "209",
-    "ab": "IND-W",
-    "no": false
-   },
-   "inns": [
-    {
-     "ab": "SA-W",
-     "tot": "276 (98.5 ov)",
-     "bat": [
-      [
-       "L Wolvaardt",
-       "c",
-       "23",
-       "32",
-       "5",
-       "0",
-       "71.87"
-      ],
-      [
-       "AC Candler",
-       "lbw",
-       "41",
-       "102",
-       "7",
-       "0",
-       "40.19"
-      ],
-      [
-       "N Shangase",
-       "c",
-       "0",
-       "2",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "S Luus",
-       "c",
-       "51",
-       "120",
-       "6",
-       "0",
-       "42.5"
-      ],
-      [
-       "M Kapp",
-       "c",
-       "60",
-       "133",
-       "7",
-       "1",
-       "45.11"
-      ],
-      [
-       "A Dercksen",
-       "lbw",
-       "29",
-       "90",
-       "2",
-       "1",
-       "32.22"
-      ],
-      [
-       "K Meso",
-       "out",
-       "10",
-       "24",
-       "2",
-       "0",
-       "41.66"
-      ],
-      [
-       "E Marx",
-       "c",
-       "1",
-       "12",
-       "0",
-       "0",
-       "8.33"
-      ],
-      [
-       "C Wyngaard",
-       "out",
-       "13",
-       "16",
-       "1",
-       "0",
-       "81.25"
-      ],
-      [
-       "O Siyo",
-       "not out",
-       "14",
-       "31",
-       "1",
-       "0",
-       "45.16"
-      ],
-      [
-       "N Mlaba",
-       "c",
-       "19",
-       "32",
-       "1",
-       "0",
-       "59.37"
-      ]
-     ],
-     "bowl": [
-      [
-       "SG Satghare",
-       "18",
-       "4",
-       "52",
-       "4",
-       "2.88"
-      ],
-      [
-       "K Gaud",
-       "19",
-       "3",
-       "53",
-       "0",
-       "2.78"
-      ],
-      [
-       "S Rana",
-       "29",
-       "6",
-       "75",
-       "3",
-       "2.58"
-      ],
-      [
-       "JN Kalita",
-       "14",
-       "3",
-       "36",
-       "1",
-       "2.57"
-      ],
-      [
-       "DB Sharma",
-       "17.5",
-       "5",
-       "46",
-       "2",
-       "2.57"
-      ],
-      [
-       "Shafali Verma",
-       "1",
-       "1",
-       "0",
-       "0",
-       "0"
-      ]
-     ]
-    },
-    {
-     "ab": "IND-W",
-     "tot": "457 (117 ov)",
-     "bat": [
-      [
-       "S Mandhana",
-       "out",
-       "95",
-       "145",
-       "15",
-       "0",
-       "65.51"
-      ],
-      [
-       "Shafali Verma",
-       "lbw",
-       "7",
-       "12",
-       "1",
-       "0",
-       "58.33"
-      ],
-      [
-       "YH Bhatia",
-       "lbw",
-       "46",
-       "80",
-       "7",
-       "0",
-       "57.5"
-      ],
-      [
-       "JI Rodrigues",
-       "c",
-       "1",
-       "12",
-       "0",
-       "0",
-       "8.33"
-      ],
-      [
-       "H Kaur",
-       "lbw",
-       "131",
-       "209",
-       "16",
-       "1",
-       "62.67"
-      ],
-      [
-       "DB Sharma",
-       "lbw",
-       "5",
-       "13",
-       "0",
-       "0",
-       "38.46"
-      ],
-      [
-       "RM Ghosh",
-       "c",
-       "88",
-       "110",
-       "15",
-       "0",
-       "80"
-      ],
-      [
-       "S Rana",
-       "lbw",
-       "3",
-       "13",
-       "0",
-       "0",
-       "23.07"
-      ],
-      [
-       "SG Satghare",
-       "not out",
-       "35",
-       "66",
-       "6",
-       "0",
-       "53.03"
-      ],
-      [
-       "JN Kalita",
-       "c",
-       "20",
-       "40",
-       "3",
-       "0",
-       "50"
-      ],
-      [
-       "K Gaud",
-       "st",
-       "2",
-       "5",
-       "0",
-       "0",
-       "40"
-      ]
-     ],
-     "bowl": [
-      [
-       "M Kapp",
-       "16",
-       "4",
-       "36",
-       "1",
-       "2.25"
-      ],
-      [
-       "E Marx",
-       "5.1",
-       "1",
-       "14",
-       "0",
-       "2.7"
-      ],
-      [
-       "C Wyngaard",
-       "25",
-       "7",
-       "77",
-       "5",
-       "3.08"
-      ],
-      [
-       "O Siyo",
-       "10.5",
-       "1",
-       "51",
-       "0",
-       "4.7"
-      ],
-      [
-       "N Mlaba",
-       "28",
-       "2",
-       "112",
-       "1",
-       "4"
-      ],
-      [
-       "A Dercksen",
-       "9",
-       "1",
-       "51",
-       "1",
-       "5.66"
-      ],
-      [
-       "AC Candler",
-       "7",
-       "1",
-       "31",
-       "0",
-       "4.42"
-      ],
-      [
-       "S Luus",
-       "11",
-       "0",
-       "45",
-       "2",
-       "4.09"
-      ],
-      [
-       "N Shangase",
-       "5",
-       "1",
-       "22",
-       "0",
-       "4.4"
-      ]
-     ]
-    },
-    {
-     "ab": "SA-W",
-     "tot": "358/6 (142 ov)",
-     "bat": [
-      [
-       "L Wolvaardt",
-       "c",
-       "70",
-       "140",
-       "13",
-       "0",
-       "50"
-      ],
-      [
-       "AC Candler",
-       "c",
-       "54",
-       "145",
-       "6",
-       "0",
-       "37.24"
-      ],
-      [
-       "N Shangase",
-       "lbw",
-       "37",
-       "121",
-       "5",
-       "0",
-       "30.57"
-      ],
-      [
-       "S Luus",
-       "lbw",
-       "71",
-       "167",
-       "9",
-       "0",
-       "42.51"
-      ],
-      [
-       "M Kapp",
-       "lbw",
-       "20",
-       "34",
-       "3",
-       "0",
-       "58.82"
-      ],
-      [
-       "A Dercksen",
-       "lbw",
-       "60",
-       "161",
-       "4",
-       "1",
-       "37.26"
-      ],
-      [
-       "K Meso",
-       "not out",
-       "34",
-       "75",
-       "5",
-       "0",
-       "45.33"
-      ],
-      [
-       "C Wyngaard",
-       "not out",
-       "2",
-       "11",
-       "0",
-       "0",
-       "18.18"
-      ]
-     ],
-     "bowl": [
-      [
-       "S Rana",
-       "45",
-       "9",
-       "112",
-       "1",
-       "2.48"
-      ],
-      [
-       "K Gaud",
-       "15",
-       "1",
-       "61",
-       "1",
-       "4.06"
-      ],
-      [
-       "SG Satghare",
-       "21",
-       "3",
-       "50",
-       "1",
-       "2.38"
-      ],
-      [
-       "JN Kalita",
-       "18",
-       "5",
-       "49",
-       "1",
-       "2.72"
-      ],
-      [
-       "DB Sharma",
-       "41",
-       "12",
-       "68",
-       "2",
-       "1.65"
-      ],
-      [
-       "Shafali Verma",
-       "2",
-       "0",
-       "11",
-       "0",
-       "5.5"
-      ]
-     ]
-    },
-    {
-     "ab": "IND-W",
-     "tot": "88/6 (19.4 ov)",
-     "bat": [
-      [
-       "S Mandhana",
-       "c",
-       "34",
-       "36",
-       "3",
-       "1",
-       "94.44"
-      ],
-      [
-       "Shafali Verma",
-       "c",
-       "8",
-       "7",
-       "0",
-       "0",
-       "114.28"
-      ],
-      [
-       "YH Bhatia",
-       "c",
-       "27",
-       "32",
-       "4",
-       "1",
-       "84.37"
-      ],
-      [
-       "RM Ghosh",
-       "c",
-       "10",
-       "9",
-       "2",
-       "0",
-       "111.11"
-      ],
-      [
-       "JI Rodrigues",
-       "c",
-       "1",
-       "2",
-       "0",
-       "0",
-       "50"
-      ],
-      [
-       "H Kaur",
-       "not out",
-       "6",
-       "18",
-       "0",
-       "0",
-       "33.33"
-      ],
-      [
-       "DB Sharma",
-       "c",
-       "0",
-       "12",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "S Rana",
-       "not out",
-       "0",
-       "2",
-       "0",
-       "0",
-       "0"
-      ]
-     ],
-     "bowl": [
-      [
-       "M Kapp",
-       "5",
-       "1",
-       "27",
-       "1",
-       "5.4"
-      ],
-      [
-       "C Wyngaard",
-       "6",
-       "0",
-       "28",
-       "1",
-       "4.66"
-      ],
-      [
-       "O Siyo",
-       "5",
-       "0",
-       "24",
-       "1",
-       "4.8"
-      ],
-      [
-       "N Mlaba",
-       "3.4",
-       "0",
-       "8",
-       "3",
-       "2.18"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "1563762",
-   "t": "2026-12-12T13:00:00Z",
-   "state": "in",
-   "status": "Live",
-   "note": "Starts at 13:00 local time",
-   "lg": "Mali in Gambia 2026/27",
+   "id": "1545363",
+   "t": "2026-12-13T04:15:00Z",
+   "state": "post",
+   "status": "Postponed",
+   "note": "",
+   "lg": "India A in Nepal 2026/27",
    "fmt": "T20",
-   "title": "1st T20I",
+   "title": "3rd Match",
    "teams": [
     {
-     "ab": "GMB",
-     "name": "Gambia",
+     "ab": "NEP",
+     "name": "Nepal",
      "score": "",
      "win": false
     },
     {
-     "ab": "Mali",
-     "name": "Mali",
+     "ab": "IND-A",
+     "name": "India A",
      "score": "",
      "win": false
     }
    ],
    "top": null,
    "inns": []
+  },
+  {
+   "id": "1566121",
+   "t": "2026-12-13T09:00:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "Under-19 Women's T20 Asia Cup",
+   "fmt": "T20",
+   "title": "6th Match, Group A",
+   "teams": [
+    {
+     "ab": "INW19",
+     "name": "India Women Under-19s",
+     "score": "",
+     "win": false
+    },
+    {
+     "ab": "PAW19",
+     "name": "Pakistan Women Under-19s",
+     "score": "",
+     "win": false
+    }
+   ],
+   "top": null,
+   "inns": []
+  },
+  {
+   "id": "1529235",
+   "t": "2026-12-13T08:30:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "Sri Lanka in India 2026/27",
+   "fmt": "ODI",
+   "title": "1st ODI (D/N)",
+   "teams": [
+    {
+     "ab": "IND",
+     "name": "India",
+     "score": "",
+     "win": false
+    },
+    {
+     "ab": "SL",
+     "name": "Sri Lanka",
+     "score": "",
+     "win": false
+    }
+   ],
+   "top": null,
+   "inns": []
+  },
+  {
+   "id": "1525668",
+   "t": "2026-12-12T16:00:00Z",
+   "state": "in",
+   "status": "No result",
+   "note": "No result",
+   "lg": "Bangladesh in South Africa 2026/27",
+   "fmt": "T20",
+   "title": "2nd T20I (D/N)",
+   "teams": [
+    {
+     "ab": "SA",
+     "name": "South Africa",
+     "score": "215/4 (20 ov)",
+     "win": false
+    },
+    {
+     "ab": "BAN",
+     "name": "Bangladesh",
+     "score": "",
+     "win": false
+    }
+   ],
+   "top": {
+    "name": "D Ferreira",
+    "runs": 100,
+    "balls": "50",
+    "ab": "SA",
+    "no": true
+   },
+   "inns": [
+    {
+     "ab": "SA",
+     "tot": "215/4 (20 ov)",
+     "bat": [
+      [
+       "J Hermann",
+       "run out",
+       "14",
+       "10",
+       "0",
+       "1",
+       "140"
+      ],
+      [
+       "S Qeshile",
+       "c",
+       "12",
+       "7",
+       "1",
+       "1",
+       "171.42"
+      ],
+      [
+       "C Esterhuizen",
+       "c",
+       "9",
+       "9",
+       "2",
+       "0",
+       "100"
+      ],
+      [
+       "D Brevis",
+       "not out",
+       "66",
+       "42",
+       "4",
+       "5",
+       "157.14"
+      ],
+      [
+       "T Stubbs",
+       "out",
+       "1",
+       "2",
+       "0",
+       "0",
+       "50"
+      ],
+      [
+       "D Ferreira",
+       "not out",
+       "100",
+       "50",
+       "7",
+       "8",
+       "200"
+      ]
+     ],
+     "bowl": [
+      [
+       "Nasum Ahmed",
+       "4",
+       "1",
+       "20",
+       "2",
+       "5"
+      ],
+      [
+       "Taskin Ahmed",
+       "4",
+       "0",
+       "64",
+       "0",
+       "16"
+      ],
+      [
+       "R Mondol",
+       "4",
+       "0",
+       "53",
+       "0",
+       "13.25"
+      ],
+      [
+       "Mustafizur Rahman",
+       "4",
+       "0",
+       "49",
+       "1",
+       "12.25"
+      ],
+      [
+       "Rishad Hossain",
+       "4",
+       "0",
+       "26",
+       "0",
+       "6.5"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "1528711",
@@ -2369,124 +1949,88 @@
    ]
   },
   {
-   "id": "1561112",
-   "t": "2026-12-12T03:15:00Z",
+   "id": "1563762",
+   "t": "2026-12-12T13:00:00Z",
    "state": "post",
-   "status": "Nepal won by 3 wkts (64b rem)",
+   "status": "Gambia won by 64 runs",
    "note": "",
-   "lg": "CWC Qualifier Play-off",
-   "fmt": "ODI",
-   "title": "13th Match",
+   "lg": "Mali in Gambia 2026/27",
+   "fmt": "T20",
+   "title": "1st T20I",
    "teams": [
     {
-     "ab": "JER",
-     "name": "Jersey",
-     "score": "168/9",
-     "win": false
+     "ab": "GMB",
+     "name": "Gambia",
+     "score": "129/8",
+     "win": true
     },
     {
-     "ab": "NEP",
-     "name": "Nepal",
-     "score": "172/7 (39.2/50 ov, target 169)",
-     "win": true
+     "ab": "Mali",
+     "name": "Mali",
+     "score": "65 (14.4/20 ov, target 130)",
+     "win": false
     }
    ],
    "top": {
-    "name": "RK Paudel",
-    "runs": 60,
-    "balls": "83",
-    "ab": "NEP",
+    "name": "David Demba",
+    "runs": 43,
+    "balls": "37",
+    "ab": "GMB",
     "no": false
    },
    "inns": [
     {
-     "ab": "JER",
-     "tot": "168/9 (50 ov)",
+     "ab": "GMB",
+     "tot": "129/8 (20 ov)",
      "bat": [
       [
-       "PB Gouge",
+       "Badi",
        "out",
-       "6",
-       "22",
-       "0",
-       "0",
-       "27.27"
-      ],
-      [
-       "JTS Sumerauer",
-       "lbw",
-       "7",
-       "15",
-       "0",
-       "0",
-       "46.66"
-      ],
-      [
-       "JW Jenner",
-       "c",
-       "27",
-       "41",
-       "3",
-       "1",
-       "65.85"
-      ],
-      [
-       "JAD Lawrenson",
-       "not out",
-       "58",
-       "126",
-       "0",
-       "0",
-       "46.03"
-      ],
-      [
-       "ZM Tribe",
-       "c",
-       "4",
-       "2",
-       "1",
-       "0",
-       "200"
-      ],
-      [
-       "HL Carlyon",
-       "lbw",
-       "20",
-       "45",
-       "1",
-       "1",
-       "44.44"
-      ],
-      [
-       "C Brennan",
-       "c",
-       "28",
-       "32",
-       "0",
-       "1",
-       "87.5"
-      ],
-      [
-       "B Ward",
-       "c",
+       "11",
        "9",
-       "10",
        "1",
        "0",
-       "90"
+       "122.22"
       ],
       [
-       "SA van Breda",
-       "out",
+       "Micheal Demba",
+       "lbw",
        "0",
+       "2",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "F Campbell",
+       "lbw",
+       "0",
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "David Demba",
+       "c",
+       "43",
+       "37",
        "3",
-       "0",
-       "0",
-       "0"
+       "1",
+       "116.21"
       ],
       [
-       "CW Perchard",
-       "out",
+       "Mansa",
+       "c",
+       "5",
+       "14",
+       "0",
+       "0",
+       "35.71"
+      ],
+      [
+       "Ismaila Tamba",
+       "c",
        "0",
        "1",
        "0",
@@ -2494,42 +2038,77 @@
        "0"
       ],
       [
-       "JSE Dunford",
+       "ML Bojang",
+       "c",
+       "38",
+       "34",
+       "5",
+       "0",
+       "111.76"
+      ],
+      [
+       "Pa Assan Faye",
        "not out",
-       "3",
+       "12",
+       "15",
+       "1",
+       "0",
+       "80"
+      ],
+      [
+       "B Jaye",
+       "out",
+       "0",
        "3",
        "0",
        "0",
-       "100"
+       "0"
+      ],
+      [
+       "M Jobarteh",
+       "not out",
+       "9",
+       "8",
+       "1",
+       "0",
+       "112.5"
       ]
      ],
      "bowl": [
       [
-       "Abhishesh Gautam",
-       "10",
+       "SG Diaby",
+       "4",
+       "0",
+       "23",
        "2",
-       "20",
-       "3",
-       "2"
+       "5.75"
       ],
       [
-       "LN Rajbanshi",
-       "10",
-       "1",
-       "41",
-       "1",
-       "4.1"
-      ],
-      [
-       "S Lamichhane",
-       "10",
+       "S Shailesh",
+       "4",
        "0",
        "26",
-       "2",
-       "2.6"
+       "1",
+       "6.5"
       ],
       [
-       "Karan KC",
+       "L Sanogo",
+       "4",
+       "0",
+       "18",
+       "2",
+       "4.5"
+      ],
+      [
+       "Vamshi Reddy",
+       "3",
+       "0",
+       "24",
+       "1",
+       "8"
+      ],
+      [
+       "TM Macalou",
        "2",
        "0",
        "11",
@@ -2537,468 +2116,191 @@
        "5.5"
       ],
       [
-       "Basir Ahamad",
-       "8",
+       "RM Sheillani",
+       "1",
        "0",
-       "24",
-       "3",
-       "3"
+       "11",
+       "0",
+       "11"
       ],
       [
-       "K Bhurtel",
-       "4",
+       "S Kamate",
+       "2",
        "0",
-       "21",
-       "0",
-       "5.25"
-      ],
-      [
-       "RK Paudel",
-       "6",
-       "0",
-       "21",
-       "0",
-       "3.5"
+       "15",
+       "2",
+       "7.5"
       ]
      ]
     },
     {
-     "ab": "NEP",
-     "tot": "172/7 (39.2 ov)",
+     "ab": "Mali",
+     "tot": "65 (14.4 ov)",
      "bat": [
       [
-       "K Bhurtel",
-       "c",
+       "TM Macalou",
+       "lbw",
+       "11",
+       "25",
        "2",
-       "8",
        "0",
-       "0",
-       "25"
+       "44"
       ],
       [
-       "Aasif Sheikh",
-       "lbw",
-       "8",
-       "9",
-       "1",
+       "Vamshi Reddy",
+       "c",
        "0",
-       "88.88"
-      ],
-      [
-       "I Pandey",
-       "lbw",
-       "17",
-       "31",
        "3",
        "0",
-       "54.83"
+       "0",
+       "0"
       ],
       [
-       "RK Paudel",
+       "B Botcha",
        "c",
-       "60",
-       "83",
-       "7",
+       "3",
+       "8",
        "0",
-       "72.28"
+       "0",
+       "37.5"
       ],
       [
-       "D Khanal",
-       "c",
-       "2",
-       "2",
-       "0",
+       "AJ Prajapati",
+       "lbw",
+       "5",
+       "5",
+       "1",
        "0",
        "100"
       ],
       [
-       "Basir Ahamad",
+       "S Kamate",
        "c",
-       "51",
-       "77",
-       "1",
-       "1",
-       "66.23"
+       "4",
+       "5",
+       "0",
+       "0",
+       "80"
       ],
       [
-       "Gulsan Jha",
-       "not out",
-       "16",
-       "21",
-       "2",
+       "S Shailesh",
+       "c",
+       "9",
+       "20",
        "0",
-       "76.19"
+       "0",
+       "45"
       ],
       [
-       "Karan KC",
+       "RM Sheillani",
        "c",
        "0",
-       "2",
+       "1",
        "0",
        "0",
        "0"
       ],
       [
-       "Abhishesh Gautam",
-       "not out",
-       "2",
-       "3",
-       "0",
-       "0",
-       "66.66"
-      ]
-     ],
-     "bowl": [
-      [
-       "HL Carlyon",
-       "10",
-       "2",
-       "24",
-       "1",
-       "2.4"
-      ],
-      [
-       "JTS Sumerauer",
-       "7",
-       "0",
-       "33",
-       "1",
-       "4.71"
-      ],
-      [
-       "SA van Breda",
-       "5",
-       "1",
-       "19",
-       "2",
-       "3.8"
-      ],
-      [
-       "JAD Lawrenson",
-       "5",
-       "1",
-       "16",
-       "2",
-       "3.2"
-      ],
-      [
-       "B Ward",
-       "8.2",
-       "0",
-       "49",
-       "1",
-       "5.88"
-      ],
-      [
-       "CW Perchard",
-       "3",
-       "0",
-       "12",
-       "0",
-       "4"
-      ],
-      [
-       "ZM Tribe",
-       "1",
-       "0",
-       "12",
-       "0",
-       "12"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "1561113",
-   "t": "2026-12-12T03:15:00Z",
-   "state": "post",
-   "status": "Canada won by 6 wkts (61b rem)",
-   "note": "",
-   "lg": "CWC Qualifier Play-off",
-   "fmt": "ODI",
-   "title": "14th Match",
-   "teams": [
-    {
-     "ab": "NAM",
-     "name": "Namibia",
-     "score": "209/6",
-     "win": false
-    },
-    {
-     "ab": "CAN",
-     "name": "Canada",
-     "score": "211/4 (39.5/50 ov, target 210)",
-     "win": true
-    }
-   ],
-   "top": {
-    "name": "Ali Nadeem",
-    "runs": 86,
-    "balls": "105",
-    "ab": "CAN",
-    "no": false
-   },
-   "inns": [
-    {
-     "ab": "NAM",
-     "tot": "209/6 (50 ov)",
-     "bat": [
-      [
-       "M van Lingen",
+       "Z Makadji",
        "c",
-       "26",
-       "43",
-       "3",
-       "1",
-       "60.46"
-      ],
-      [
-       "L Steenkamp",
-       "c",
-       "26",
-       "39",
-       "3",
-       "0",
-       "66.66"
-      ],
-      [
-       "JN Frylinck",
-       "c",
-       "29",
-       "47",
-       "3",
-       "1",
-       "61.7"
-      ],
-      [
-       "MG Erasmus",
-       "c",
-       "12",
-       "23",
-       "1",
-       "0",
-       "52.17"
-      ],
-      [
-       "MB Kruger",
-       "c",
-       "1",
-       "9",
-       "0",
-       "0",
-       "11.11"
-      ],
-      [
-       "ZE Green",
-       "c",
-       "9",
-       "22",
-       "1",
-       "0",
-       "40.9"
-      ],
-      [
-       "JJ Smit",
-       "not out",
-       "56",
-       "68",
-       "2",
-       "3",
-       "82.35"
-      ],
-      [
-       "W Smith",
-       "not out",
-       "35",
-       "49",
-       "6",
-       "0",
-       "71.42"
-      ]
-     ],
-     "bowl": [
-      [
-       "Kaleem Sana",
-       "9",
-       "0",
-       "53",
-       "0",
-       "5.88"
-      ],
-      [
-       "Zahid Shirzad",
-       "10",
-       "1",
-       "57",
-       "1",
-       "5.7"
-      ],
-      [
-       "Shivam Sharma",
-       "10",
-       "0",
-       "35",
-       "2",
-       "3.5"
-      ],
-      [
-       "Sukhjinder Singh",
-       "10",
-       "2",
-       "26",
-       "1",
-       "2.6"
-      ],
-      [
-       "H Thaker",
-       "1",
-       "0",
-       "6",
-       "0",
-       "6"
-      ],
-      [
-       "Sheel Patel",
-       "10",
-       "0",
-       "28",
-       "2",
-       "2.8"
-      ]
-     ]
-    },
-    {
-     "ab": "CAN",
-     "tot": "211/4 (39.5 ov)",
-     "bat": [
-      [
-       "YS Samra",
-       "c",
-       "31",
-       "34",
-       "7",
-       "0",
-       "91.17"
-      ],
-      [
-       "TE Albert",
-       "out",
-       "6",
+       "8",
        "15",
        "1",
        "0",
-       "40"
+       "53.33"
       ],
       [
-       "Ali Nadeem",
+       "MS Diakite",
        "out",
-       "86",
-       "105",
-       "11",
        "0",
-       "81.9"
-      ],
-      [
-       "H Thaker",
-       "c",
-       "12",
-       "31",
-       "0",
-       "0",
-       "38.7"
-      ],
-      [
-       "NR Kirton",
-       "not out",
-       "50",
-       "52",
-       "5",
        "1",
-       "96.15"
+       "0",
+       "0",
+       "0"
       ],
       [
-       "Hamza Tariq",
-       "not out",
-       "10",
+       "SG Diaby",
+       "c",
+       "5",
        "4",
        "1",
-       "1",
-       "250"
+       "0",
+       "125"
+      ],
+      [
+       "L Sanogo",
+       "not out",
+       "3",
+       "2",
+       "0",
+       "0",
+       "150"
       ]
      ],
      "bowl": [
       [
-       "JJ Smit",
-       "10",
-       "2",
-       "45",
-       "1",
-       "4.5"
-      ],
-      [
-       "JT Brassell",
-       "9",
+       "Mansa",
+       "3",
        "0",
-       "67",
-       "2",
-       "7.44"
-      ],
-      [
-       "BM Scholtz",
-       "8",
-       "0",
-       "34",
-       "0",
-       "4.25"
-      ],
-      [
-       "M Heingo",
-       "8",
-       "0",
-       "32",
-       "0",
-       "4"
-      ],
-      [
-       "MG Erasmus",
-       "3.5",
-       "0",
-       "25",
-       "1",
-       "6.52"
-      ],
-      [
-       "W Smith",
-       "1",
-       "0",
-       "2",
-       "0",
+       "6",
+       "4",
        "2"
+      ],
+      [
+       "M Jobarteh",
+       "2",
+       "0",
+       "13",
+       "0",
+       "6.5"
+      ],
+      [
+       "ML Bojang",
+       "3",
+       "0",
+       "14",
+       "1",
+       "4.66"
+      ],
+      [
+       "F Campbell",
+       "3",
+       "0",
+       "14",
+       "2",
+       "4.66"
+      ],
+      [
+       "David Demba",
+       "3.4",
+       "0",
+       "15",
+       "3",
+       "4.09"
       ]
      ]
     }
    ]
   },
   {
-   "id": "1564610",
-   "t": "2026-12-12T22:30:00Z",
+   "id": "1564830",
+   "t": "2026-12-13T10:00:00Z",
    "state": "pre",
    "status": "Scheduled",
    "note": "",
-   "lg": "Pakistan Women in West Indies 2026/27",
+   "lg": "Uzbekistan in Singapore 2026/27",
    "fmt": "T20",
    "title": "3rd T20I (D/N)",
    "teams": [
     {
-     "ab": "WI-W",
-     "name": "West Indies Women",
+     "ab": "SGP",
+     "name": "Singapore",
      "score": "",
      "win": false
     },
     {
-     "ab": "PAK-W",
-     "name": "Pakistan Women",
+     "ab": "UZB",
+     "name": "Uzbekistan",
      "score": "",
      "win": false
     }
@@ -3007,200 +2309,30 @@
    "inns": []
   },
   {
-   "id": "1525668",
-   "t": "2026-12-12T16:00:00Z",
+   "id": "1564327",
+   "t": "2026-12-13T04:30:00Z",
    "state": "pre",
    "status": "Scheduled",
    "note": "",
-   "lg": "Bangladesh in South Africa 2026/27",
-   "fmt": "T20",
-   "title": "2nd T20I (D/N)",
+   "lg": "England Under-19s in Pakistan 2026/27",
+   "fmt": "Test",
+   "title": "Only Youth Test",
    "teams": [
     {
-     "ab": "SA",
-     "name": "South Africa",
+     "ab": "PAK19",
+     "name": "Pakistan Under-19s",
      "score": "",
      "win": false
     },
     {
-     "ab": "BAN",
-     "name": "Bangladesh",
+     "ab": "ENG19",
+     "name": "England Under-19s",
      "score": "",
      "win": false
     }
    ],
    "top": null,
    "inns": []
-  },
-  {
-   "id": "1557469",
-   "t": "2026-12-12T14:30:00Z",
-   "state": "in",
-   "status": "Strategic Timeout",
-   "note": "KnightRiders won toss & fielded",
-   "lg": "ILT20",
-   "fmt": "T20",
-   "title": "27th Match (D/N)",
-   "teams": [
-    {
-     "ab": "DV",
-     "name": "Desert Vipers",
-     "score": "71/8 (15.2/20 ov)",
-     "win": false
-    },
-    {
-     "ab": "ADKR",
-     "name": "Abu Dhabi Knight Riders",
-     "score": "",
-     "win": false
-    }
-   ],
-   "top": {
-    "name": "SO Hetmyer",
-    "runs": 15,
-    "balls": "18",
-    "ab": "DV",
-    "no": false
-   },
-   "inns": [
-    {
-     "ab": "DV",
-     "tot": "71/8 (15.2 ov)",
-     "bat": [
-      [
-       "AGS Gous",
-       "c",
-       "6",
-       "8",
-       "1",
-       "0",
-       "75"
-      ],
-      [
-       "Babar Azam",
-       "c",
-       "4",
-       "7",
-       "0",
-       "0",
-       "57.14"
-      ],
-      [
-       "HT Tector",
-       "c",
-       "10",
-       "9",
-       "1",
-       "0",
-       "111.11"
-      ],
-      [
-       "Hasan Nawaz",
-       "c",
-       "0",
-       "2",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "SO Hetmyer",
-       "c",
-       "15",
-       "18",
-       "1",
-       "0",
-       "83.33"
-      ],
-      [
-       "Shadab Khan",
-       "c",
-       "14",
-       "16",
-       "0",
-       "0",
-       "87.5"
-      ],
-      [
-       "Faheem Ashraf",
-       "not out",
-       "11",
-       "14",
-       "1",
-       "0",
-       "78.57"
-      ],
-      [
-       "TK Curran",
-       "c",
-       "1",
-       "6",
-       "0",
-       "0",
-       "16.66"
-      ],
-      [
-       "S Pahal",
-       "c",
-       "8",
-       "13",
-       "0",
-       "1",
-       "61.53"
-      ]
-     ],
-     "bowl": [
-      [
-       "Ibrar Ahmad",
-       "4",
-       "0",
-       "19",
-       "3",
-       "4.75"
-      ],
-      [
-       "JO Holder",
-       "3",
-       "0",
-       "23",
-       "2",
-       "7.66"
-      ],
-      [
-       "AD Russell",
-       "1",
-       "0",
-       "4",
-       "1",
-       "4"
-      ],
-      [
-       "MM Ali",
-       "1",
-       "0",
-       "2",
-       "1",
-       "2"
-      ],
-      [
-       "SP Narine",
-       "4",
-       "1",
-       "10",
-       "0",
-       "2.5"
-      ],
-      [
-       "Usman Tariq",
-       "2.2",
-       "0",
-       "13",
-       "1",
-       "5.57"
-      ]
-     ]
-    }
-   ]
   }
  ],
  "f1": {
@@ -3473,150 +2605,150 @@
  "headlines": {
   "india": [
    [
-    "Reel filmed from Keralam CM’s moving escort vehicle sparks controversy",
+    "Two arrested after group attacks family with bricks in northwest Delhi’s Punjabi Camp",
     "The Hindu",
-    "https://www.thehindu.com/news/national/kerala/reel-filmed-from-keralam-cms-moving-escort-vehicle-sparks-controversy/article71808008.ece",
-    "2026-12-12T15:37:09+00:00"
+    "https://www.thehindu.com/news/cities/Delhi/stone-hurling-at-house-in-delhis-punjabi-camp-several-injured/article71806822.ece",
+    "2026-12-12T20:17:27+00:00"
    ],
    [
-    "Association seeks govt. control of private varsities in Keralam",
+    "PM Modi four-nation tour LIVE: PM Modi describes Toronto visit as ‘outstanding’",
     "The Hindu",
-    "https://www.thehindu.com/news/national/kerala/association-seeks-govt-control-of-private-varsities-in-keralam/article71808276.ece",
-    "2026-12-12T15:37:06+00:00"
+    "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+    "2026-12-12T20:00:21+00:00"
    ],
    [
-    "Farmers urged to embrace self-reliance and adopt organic farming methods at three-day Krishi Mela organised in Kalaburagi",
+    "Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
     "The Hindu",
-    "https://www.thehindu.com/news/national/karnataka/farmers-urged-to-embrace-self-reliance-and-adopt-organic-farming-methods-at-three-day-krishi-mela-organised-in-kalaburagi/article71807626.ece",
-    "2026-12-12T15:34:21+00:00"
+    "https://www.thehindu.com/news/cities/chennai/birudhus-presented-at-krishna-gana-sabha-margazhi-mela-inaugural/article71808600.ece",
+    "2026-12-12T19:27:24+00:00"
    ],
    [
-    "Central healthcare schemes helped reduce financial burden on poor, says Minister",
+    "Journalism should leverage AI amid massive changes in news consumption patterns: Experts",
     "The Hindu",
-    "https://www.thehindu.com/news/national/andhra-pradesh/central-healthcare-schemes-helped-reduce-financial-burden-on-poor-says-minister/article71808268.ece",
-    "2026-12-12T15:34:05+00:00"
+    "https://www.thehindu.com/news/national/tamil-nadu/journalism-should-leverage-ai-amid-massive-changes-in-news-consumption-patterns-experts/article71808285.ece",
+    "2026-12-12T19:19:49+00:00"
    ],
    [
-    "Karnataka Chief Minister inaugurates 170th anniversary of St. Paul’s High School in Belagavi",
+    "Madras HC orders CB-CID probe into registration of 180 bogus sale deeds for Tamil Nadu Housing Board properties",
     "The Hindu",
-    "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-inaugurates-170th-anniversary-of-st-pauls-high-school-in-belagavi/article71808257.ece",
-    "2026-12-12T15:33:36+00:00"
+    "https://www.thehindu.com/news/national/tamil-nadu/madras-hc-orders-cb-cid-probe-into-registration-of-180-bogus-sale-deeds-for-tamil-nadu-housing-board-properties/article71807875.ece",
+    "2026-12-12T19:17:47+00:00"
    ],
    [
-    "4,881 vehicles, 12,972 personnel to power Bengaluru’s revamped waste collection system",
+    "Withdraw construction ban around Pallikaranai marshland, say residents",
     "The Hindu",
-    "https://www.thehindu.com/news/cities/bangalore/4881-vehicles-12972-personnel-to-power-bengalurus-revamped-waste-collection-system/article71807798.ece",
-    "2026-12-12T15:30:32+00:00"
+    "https://www.thehindu.com/news/cities/chennai/tn-government-must-intervene-say-sholinganallur-residents-demand-removal-of-construction-restrictions-around-pallikaranai-wetland/article71807519.ece",
+    "2026-12-12T19:15:02+00:00"
    ],
    [
-    "Four Bangladeshi women rescued, two held in Hyderabad trafficking racket",
+    "Bengaluru South Police launch free CCTV monitoring service for locked houses",
     "The Hindu",
-    "https://www.thehindu.com/news/national/telangana/four-bangladeshi-women-rescued-two-held-in-hyderabad-trafficking-racket/article71807533.ece",
-    "2026-12-12T15:28:37+00:00"
+    "https://www.thehindu.com/news/national/karnataka/bengaluru-south-police-launch-free-cctv-monitoring-service-for-locked-houses/article71808532.ece",
+    "2026-12-12T19:10:51+00:00"
    ],
    [
-    "Political mobilisation by southern States could have stopped delimitation exercise: Yogendra Yadav",
+    "Life convict in wife’s murder case arrested in Gwalior after jumping parole",
     "The Hindu",
-    "https://www.thehindu.com/news/national/telangana/political-mobilisation-by-southern-states-could-have-stopped-delimitation-exercise-yogendra-yadav/article71808128.ece",
-    "2026-12-12T15:28:33+00:00"
+    "https://www.thehindu.com/news/cities/Delhi/life-convict-in-wifes-murder-case-arrested-in-gwalior-after-jumping-parole/article71808148.ece",
+    "2026-12-12T18:58:49+00:00"
    ],
    [
-    "NCP(SP) mulls over forming a third front, Congress calls it BJP’s ‘B Team’",
+    "History-sheeter held for hurling petrol bomb in Vellore",
     "The Hindu",
-    "https://www.thehindu.com/news/national/maharashtra/sule-speaks-of-need-for-non-bjp-non-congress-front-b-team-of-bjp-says-sapkal/article71807597.ece",
-    "2026-12-12T15:26:09+00:00"
+    "https://www.thehindu.com/news/national/tamil-nadu/history-sheeter-held-for-hurling-petrol-bomb-in-vellore/article71807845.ece",
+    "2026-12-12T18:55:45+00:00"
    ],
    [
-    "External Affairs Minister Jaishankar highlights potential of responsible AI at Canada-India hackathon",
+    "Uttarakhand inaugurates first critical care unit for rescued horses, mules",
     "The Hindu",
-    "https://www.thehindu.com/news/national/external-affairs-minister-jaishankar-highlights-potential-of-responsible-ai-at-canada-india-hackathon/article71808070.ece",
-    "2026-12-12T15:26:09+00:00"
+    "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-inaugurates-first-critical-care-unit-for-rescued-horses-mules/article71808154.ece",
+    "2026-12-12T18:53:53+00:00"
    ],
    [
-    "Geminid meteor shower to light up the night sky today, tomorrow",
+    "Vellore Corporation demolishes encroachments to ensure public safety",
     "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece",
-    "2026-12-12T15:23:43+00:00"
+    "https://www.thehindu.com/news/national/tamil-nadu/vellore-corporation-demolishes-encroachments-to-ensure-public-safety/article71807866.ece",
+    "2026-12-12T18:52:21+00:00"
    ],
    [
-    "Environmental activist Ravi Chopra to receive award in Dharwad",
+    "Villagers block key stretch near Walajah seeking resumption of water supply",
     "The Hindu",
-    "https://www.thehindu.com/news/national/karnataka/environmental-activist-ravi-chopra-to-receive-award-in-dharwad/article71807944.ece",
-    "2026-12-12T15:21:36+00:00"
+    "https://www.thehindu.com/news/national/tamil-nadu/villagers-block-key-stretch-near-walajah-seeking-resumption-of-water-supply/article71807856.ece",
+    "2026-12-12T18:50:15+00:00"
    ]
   ],
   "world": [
    [
-    "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
+    "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
     "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
-    "2026-12-12T15:26:45+00:00"
+    "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+    "2026-12-12T20:15:54+00:00"
    ],
    [
-    "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
+    "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+    "2026-12-12T19:36:43+00:00"
+   ],
+   [
+    "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
+    "The Guardian",
+    "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+    "2026-12-12T19:12:24+00:00"
+   ],
+   [
+    "Belgium's prime minister resigns after failed budget negotiations",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+    "2026-12-12T19:03:04+00:00"
+   ],
+   [
+    "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
+    "The Guardian",
+    "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
+    "2026-12-12T19:00:44+00:00"
+   ],
+   [
+    "Belgian prime minister resigns after failure to agree cost-cutting budget",
+    "The Guardian",
+    "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+    "2026-12-12T18:38:29+00:00"
+   ],
+   [
+    "Senate passes funding bill to avert US government shutdown",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+    "2026-12-12T18:35:31+00:00"
+   ],
+   [
+    "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+    "2026-12-12T18:15:40+00:00"
+   ],
+   [
+    "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
     "The Guardian",
     "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-    "2026-12-12T15:09:10+00:00"
+    "2026-12-12T17:59:59+00:00"
    ],
    [
-    "Death Valley gleams as an ancient lake reappears after record rainfall",
-    "The Guardian",
-    "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
-    "2026-12-12T15:00:37+00:00"
-   ],
-   [
-    "Catalan separatist leader returns to Spain after nine years in exile",
-    "The Guardian",
-    "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
-    "2026-12-12T14:52:36+00:00"
-   ],
-   [
-    "Incoming Los Angeles mayor appoints all-women leadership team",
-    "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/12/nithya-raman-los-angeles-mayor-women-team",
-    "2026-12-12T14:30:37+00:00"
-   ],
-   [
-    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
     "BBC",
-    "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-    "2026-12-12T14:21:38+00:00"
+    "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+    "2026-12-12T17:59:21+00:00"
    ],
    [
-    "Huge blast at Serbian explosives factory kills at least 11 people",
+    "Court denies request of Boston Marathon bomber to retroactively remove two jurors from case",
     "The Guardian",
-    "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-    "2026-12-12T14:17:52+00:00"
+    "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
+    "2026-12-12T17:09:59+00:00"
    ],
    [
-    "Ex-Catalan president renews independence call after returning to Spain from exile",
-    "BBC",
-    "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-    "2026-12-12T13:56:31+00:00"
-   ],
-   [
-    "Man arrested on suspicion of trying to kidnap three-year-old girl in south London",
+    "Par for the course: Burnham swings into Miami to discuss priorities at G20",
     "The Guardian",
-    "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london",
-    "2026-12-12T13:56:21+00:00"
-   ],
-   [
-    "£90bn of water firms’ debts could be reclassified as UK government’s",
-    "The Guardian",
-    "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
-    "2026-12-12T13:30:47+00:00"
-   ],
-   [
-    "US psychiatric group makes radical change to how personality disorders are diagnosed",
-    "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/12/american-psychiatric-association-dsm-5-personality-disorder",
-    "2026-12-12T13:00:37+00:00"
-   ],
-   [
-    "US’s Haitian churches fall quiet for Christmas as families flee Trump crackdown",
-    "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/12/haitian-churches-christmas-trump-crackdown",
-    "2026-12-12T13:00:36+00:00"
+    "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+    "2026-12-12T17:00:40+00:00"
    ]
   ]
  }

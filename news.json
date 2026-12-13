@@ -1,6 +1,6 @@
 {
- "updated": "12 Dec 2026",
- "updated_iso": "2026-12-12T20:57:04.336663+00:00",
+ "updated": "13 Dec 2026",
+ "updated_iso": "2026-12-13T01:24:34.381490+00:00",
  "sports": {
   "nba": [
    [
@@ -679,39 +679,456 @@
     {
      "id": "401910090",
      "t": "2026-12-12T22:00Z",
-     "state": "pre",
-     "status": "12/12 - 5:00 PM EST",
+     "state": "post",
+     "status": "Final",
      "teams": [
       {
        "ab": "MIL",
        "name": "Bucks",
        "color": "#00471b",
-       "score": "0",
+       "score": "103",
        "win": false,
-       "rec": "5-20"
+       "rec": "5-21"
       },
       {
        "ab": "MEM",
        "name": "Grizzlies",
        "color": "#5d76a9",
-       "score": "0",
-       "win": false,
-       "rec": "16-9"
+       "score": "136",
+       "win": true,
+       "rec": "17-9"
       }
      ],
-     "top": null
+     "top": {
+      "name": "C. Coward",
+      "pts": 25,
+      "ab": "MEM"
+     },
+     "box": [
+      {
+       "ab": "MIL",
+       "rows": [
+        [
+         "P. Nance",
+         1,
+         "29",
+         "12",
+         "3",
+         "3",
+         "4-6",
+         "4-5",
+         "0-0",
+         "2",
+         "1",
+         "0",
+         "-9"
+        ],
+        [
+         "J. Jaquez Jr.",
+         1,
+         "31",
+         "22",
+         "0",
+         "3",
+         "9-15",
+         "3-8",
+         "1-2",
+         "0",
+         "1",
+         "1",
+         "-15"
+        ],
+        [
+         "K. Ware",
+         1,
+         "27",
+         "13",
+         "9",
+         "0",
+         "5-11",
+         "1-5",
+         "2-2",
+         "1",
+         "1",
+         "0",
+         "-20"
+        ],
+        [
+         "T. Herro",
+         1,
+         "32",
+         "17",
+         "1",
+         "4",
+         "6-17",
+         "3-10",
+         "2-2",
+         "1",
+         "0",
+         "3",
+         "-20"
+        ],
+        [
+         "R. Rollins",
+         1,
+         "20",
+         "5",
+         "2",
+         "2",
+         "2-7",
+         "1-2",
+         "0-0",
+         "1",
+         "1",
+         "2",
+         "-1"
+        ],
+        [
+         "O. Dieng",
+         0,
+         "17",
+         "2",
+         "1",
+         "5",
+         "1-3",
+         "0-2",
+         "0-0",
+         "0",
+         "0",
+         "1",
+         "-25"
+        ],
+        [
+         "N. Ament",
+         0,
+         "23",
+         "4",
+         "4",
+         "0",
+         "1-4",
+         "0-3",
+         "2-2",
+         "0",
+         "0",
+         "1",
+         "-28"
+        ],
+        [
+         "J. Sims",
+         0,
+         "12",
+         "2",
+         "6",
+         "1",
+         "1-2",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "1",
+         "-4"
+        ],
+        [
+         "C. LeVert",
+         0,
+         "5",
+         "0",
+         "0",
+         "1",
+         "0-1",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "1",
+         "-1"
+        ],
+        [
+         "C. Ryan",
+         0,
+         "5",
+         "6",
+         "2",
+         "1",
+         "2-3",
+         "2-2",
+         "0-0",
+         "0",
+         "0",
+         "1",
+         "-2"
+        ],
+        [
+         "A. Green",
+         0,
+         "15",
+         "6",
+         "1",
+         "2",
+         "2-5",
+         "2-5",
+         "0-0",
+         "0",
+         "0",
+         "1",
+         "-17"
+        ],
+        [
+         "B. Burries",
+         0,
+         "25",
+         "14",
+         "1",
+         "4",
+         "5-13",
+         "2-4",
+         "2-3",
+         "5",
+         "0",
+         "1",
+         "-23"
+        ]
+       ],
+       "tot": [
+        "",
+        "103",
+        "30",
+        "26",
+        "38-87",
+        "18-46",
+        "9-11",
+        "10",
+        "4",
+        "13",
+        ""
+       ]
+      },
+      {
+       "ab": "MEM",
+       "rows": [
+        [
+         "K. Murray",
+         1,
+         "28",
+         "8",
+         "9",
+         "3",
+         "3-3",
+         "1-1",
+         "1-2",
+         "1",
+         "1",
+         "2",
+         "+28"
+        ],
+        [
+         "C. Coward",
+         1,
+         "30",
+         "25",
+         "11",
+         "7",
+         "8-17",
+         "6-11",
+         "3-3",
+         "0",
+         "1",
+         "4",
+         "+30"
+        ],
+        [
+         "J. Wells",
+         1,
+         "20",
+         "8",
+         "4",
+         "3",
+         "3-5",
+         "2-3",
+         "0-0",
+         "0",
+         "0",
+         "2",
+         "+8"
+        ],
+        [
+         "Z. Edey",
+         1,
+         "23",
+         "19",
+         "8",
+         "2",
+         "7-8",
+         "0-0",
+         "5-5",
+         "0",
+         "0",
+         "1",
+         "+19"
+        ],
+        [
+         "C. Spencer",
+         1,
+         "29",
+         "25",
+         "3",
+         "8",
+         "10-16",
+         "5-7",
+         "0-0",
+         "2",
+         "0",
+         "2",
+         "+20"
+        ],
+        [
+         "J. Grant",
+         0,
+         "17",
+         "7",
+         "1",
+         "2",
+         "2-8",
+         "1-4",
+         "2-3",
+         "0",
+         "0",
+         "0",
+         "+19"
+        ],
+        [
+         "O. Prosper",
+         0,
+         "4",
+         "3",
+         "0",
+         "0",
+         "1-2",
+         "0-0",
+         "1-1",
+         "0",
+         "0",
+         "0",
+         "+1"
+        ],
+        [
+         "T. Hendricks",
+         0,
+         "21",
+         "6",
+         "2",
+         "0",
+         "3-8",
+         "0-3",
+         "0-1",
+         "0",
+         "1",
+         "0",
+         "+13"
+        ],
+        [
+         "I. Stewart",
+         0,
+         "19",
+         "10",
+         "4",
+         "0",
+         "4-8",
+         "1-2",
+         "1-2",
+         "1",
+         "1",
+         "1",
+         "+5"
+        ],
+        [
+         "Q. Post",
+         0,
+         "4",
+         "2",
+         "1",
+         "0",
+         "1-1",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "+1"
+        ],
+        [
+         "S. Pippen Jr.",
+         0,
+         "14",
+         "6",
+         "3",
+         "3",
+         "2-4",
+         "0-2",
+         "2-4",
+         "0",
+         "0",
+         "1",
+         "+2"
+        ],
+        [
+         "J. Mashack",
+         0,
+         "11",
+         "0",
+         "2",
+         "1",
+         "0-0",
+         "0-0",
+         "0-0",
+         "1",
+         "0",
+         "1",
+         "+6"
+        ],
+        [
+         "J. Small",
+         0,
+         "19",
+         "17",
+         "5",
+         "9",
+         "6-10",
+         "3-5",
+         "2-2",
+         "1",
+         "0",
+         "2",
+         "+13"
+        ]
+       ],
+       "tot": [
+        "",
+        "136",
+        "53",
+        "38",
+        "50-90",
+        "19-38",
+        "17-23",
+        "6",
+        "4",
+        "16",
+        ""
+       ]
+      }
+     ]
     },
     {
      "id": "401910091",
      "t": "2026-12-13T00:00Z",
-     "state": "pre",
-     "status": "12/12 - 7:00 PM EST",
+     "state": "in",
+     "status": "Halftime",
      "teams": [
       {
        "ab": "CHA",
        "name": "Hornets",
        "color": "#008ca8",
-       "score": "0",
+       "score": "43",
        "win": false,
        "rec": "5-17"
       },
@@ -719,24 +1136,351 @@
        "ab": "WSH",
        "name": "Wizards",
        "color": "#e31837",
-       "score": "0",
+       "score": "58",
        "win": false,
        "rec": "9-15"
       }
      ],
-     "top": null
+     "top": {
+      "name": "T. Young",
+      "pts": 14,
+      "ab": "WSH"
+     },
+     "box": [
+      {
+       "ab": "CHA",
+       "rows": [
+        [
+         "M. Diabate",
+         1,
+         "10",
+         "2",
+         "1",
+         "0",
+         "1-2",
+         "0-0",
+         "0-0",
+         "1",
+         "0",
+         "0",
+         "-19"
+        ],
+        [
+         "B. Miller",
+         1,
+         "15",
+         "10",
+         "5",
+         "1",
+         "3-5",
+         "1-3",
+         "3-3",
+         "1",
+         "0",
+         "1",
+         "-1"
+        ],
+        [
+         "N. Reid",
+         1,
+         "13",
+         "0",
+         "2",
+         "0",
+         "0-3",
+         "0-2",
+         "0-0",
+         "1",
+         "0",
+         "3",
+         "-16"
+        ],
+        [
+         "G. Allen",
+         1,
+         "15",
+         "10",
+         "3",
+         "0",
+         "3-5",
+         "2-3",
+         "2-3",
+         "0",
+         "1",
+         "0",
+         "-4"
+        ],
+        [
+         "C. White",
+         1,
+         "15",
+         "7",
+         "1",
+         "1",
+         "3-9",
+         "1-6",
+         "0-0",
+         "0",
+         "0",
+         "2",
+         "-13"
+        ],
+        [
+         "G. Williams",
+         0,
+         "15",
+         "2",
+         "2",
+         "4",
+         "1-4",
+         "0-2",
+         "0-0",
+         "0",
+         "1",
+         "2",
+         "0"
+        ],
+        [
+         "R. Kalkbrenner",
+         0,
+         "8",
+         "0",
+         "0",
+         "0",
+         "0-2",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "D. Schroder",
+         0,
+         "6",
+         "2",
+         "1",
+         "1",
+         "0-2",
+         "0-0",
+         "2-2",
+         "0",
+         "0",
+         "0",
+         "-6"
+        ],
+        [
+         "S. James",
+         0,
+         "8",
+         "0",
+         "1",
+         "1",
+         "0-3",
+         "0-2",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "-16"
+        ],
+        [
+         "C. Anderson",
+         0,
+         "15",
+         "10",
+         "4",
+         "1",
+         "4-7",
+         "2-2",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "0"
+        ]
+       ],
+       "tot": [
+        "",
+        "43",
+        "19",
+        "9",
+        "15-42",
+        "6-20",
+        "7-8",
+        "3",
+        "2",
+        "8",
+        ""
+       ]
+      },
+      {
+       "ab": "WSH",
+       "rows": [
+        [
+         "A. Davis",
+         1,
+         "18",
+         "10",
+         "6",
+         "2",
+         "4-8",
+         "0-0",
+         "2-3",
+         "2",
+         "1",
+         "0",
+         "+6"
+        ],
+        [
+         "A. Dybantsa",
+         1,
+         "17",
+         "10",
+         "6",
+         "1",
+         "3-7",
+         "0-1",
+         "4-4",
+         "0",
+         "0",
+         "1",
+         "+9"
+        ],
+        [
+         "K. George",
+         1,
+         "16",
+         "6",
+         "2",
+         "3",
+         "1-4",
+         "0-2",
+         "4-4",
+         "1",
+         "2",
+         "2",
+         "+14"
+        ],
+        [
+         "A. Sarr",
+         1,
+         "12",
+         "9",
+         "2",
+         "1",
+         "4-5",
+         "1-1",
+         "0-0",
+         "0",
+         "2",
+         "0",
+         "+14"
+        ],
+        [
+         "T. Young",
+         1,
+         "15",
+         "14",
+         "1",
+         "2",
+         "5-8",
+         "2-3",
+         "2-2",
+         "0",
+         "0",
+         "0",
+         "+10"
+        ],
+        [
+         "K. Middleton",
+         0,
+         "8",
+         "0",
+         "5",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "1",
+         "0",
+         "2",
+         "+8"
+        ],
+        [
+         "B. Coulibaly",
+         0,
+         "11",
+         "2",
+         "1",
+         "0",
+         "1-4",
+         "0-1",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "+2"
+        ],
+        [
+         "W. Riley",
+         0,
+         "12",
+         "0",
+         "1",
+         "0",
+         "0-1",
+         "0-1",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "+9"
+        ],
+        [
+         "T. Johnson",
+         0,
+         "10",
+         "7",
+         "1",
+         "1",
+         "3-4",
+         "1-2",
+         "0-0",
+         "0",
+         "0",
+         "1",
+         "+3"
+        ]
+       ],
+       "tot": [
+        "",
+        "58",
+        "25",
+        "10",
+        "21-41",
+        "4-11",
+        "12-13",
+        "4",
+        "5",
+        "6",
+        ""
+       ]
+      }
+     ]
     },
     {
      "id": "401910092",
      "t": "2026-12-13T00:30Z",
-     "state": "pre",
-     "status": "12/12 - 7:30 PM EST",
+     "state": "in",
+     "status": "6:11 - 2nd",
      "teams": [
       {
        "ab": "ORL",
        "name": "Magic",
        "color": "#0150b5",
-       "score": "0",
+       "score": "49",
        "win": false,
        "rec": "11-11"
       },
@@ -744,24 +1488,336 @@
        "ab": "PHI",
        "name": "76ers",
        "color": "#1d428a",
-       "score": "0",
+       "score": "36",
        "win": false,
        "rec": "18-7"
       }
      ],
-     "top": null
+     "top": {
+      "name": "D. Bane",
+      "pts": 14,
+      "ab": "ORL"
+     },
+     "box": [
+      {
+       "ab": "ORL",
+       "rows": [
+        [
+         "F. Wagner",
+         1,
+         "12",
+         "10",
+         "1",
+         "5",
+         "4-6",
+         "0-0",
+         "2-2",
+         "1",
+         "0",
+         "2",
+         "+15"
+        ],
+        [
+         "W. Carter Jr.",
+         1,
+         "11",
+         "0",
+         "5",
+         "0",
+         "0-2",
+         "0-1",
+         "0-0",
+         "0",
+         "1",
+         "1",
+         "+12"
+        ],
+        [
+         "G. Bitadze",
+         1,
+         "10",
+         "4",
+         "7",
+         "2",
+         "2-3",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "+16"
+        ],
+        [
+         "D. Bane",
+         1,
+         "11",
+         "14",
+         "2",
+         "0",
+         "5-6",
+         "4-4",
+         "0-0",
+         "1",
+         "1",
+         "0",
+         "+12"
+        ],
+        [
+         "J. Suggs",
+         1,
+         "9",
+         "10",
+         "2",
+         "4",
+         "4-7",
+         "2-4",
+         "0-0",
+         "0",
+         "0",
+         "3",
+         "+22"
+        ],
+        [
+         "T. da Silva",
+         0,
+         "8",
+         "3",
+         "1",
+         "0",
+         "1-4",
+         "1-3",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "-2"
+        ],
+        [
+         "N. Vucevic",
+         0,
+         "11",
+         "0",
+         "5",
+         "1",
+         "0-3",
+         "0-3",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "K. Porter Jr.",
+         0,
+         "5",
+         "3",
+         "0",
+         "0",
+         "0-1",
+         "0-0",
+         "3-3",
+         "0",
+         "0",
+         "2",
+         "-2"
+        ],
+        [
+         "A. Black",
+         0,
+         "10",
+         "5",
+         "3",
+         "2",
+         "2-5",
+         "1-3",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "-5"
+        ]
+       ],
+       "tot": [
+        "",
+        "49",
+        "26",
+        "14",
+        "18-37",
+        "8-18",
+        "5-5",
+        "2",
+        "2",
+        "8",
+        ""
+       ]
+      },
+      {
+       "ab": "PHI",
+       "rows": [
+        [
+         "L. James",
+         1,
+         "10",
+         "3",
+         "1",
+         "3",
+         "1-5",
+         "0-1",
+         "1-2",
+         "0",
+         "0",
+         "0",
+         "-6"
+        ],
+        [
+         "D. Barlow",
+         1,
+         "10",
+         "4",
+         "2",
+         "0",
+         "2-5",
+         "0-1",
+         "0-0",
+         "0",
+         "1",
+         "0",
+         "-12"
+        ],
+        [
+         "J. Embiid",
+         1,
+         "13",
+         "8",
+         "4",
+         "1",
+         "3-5",
+         "0-0",
+         "2-2",
+         "0",
+         "0",
+         "0",
+         "-21"
+        ],
+        [
+         "T. Maxey",
+         1,
+         "13",
+         "9",
+         "0",
+         "1",
+         "1-6",
+         "0-4",
+         "7-8",
+         "1",
+         "0",
+         "0",
+         "-21"
+        ],
+        [
+         "V. Edgecombe",
+         1,
+         "16",
+         "2",
+         "3",
+         "3",
+         "1-7",
+         "0-2",
+         "0-0",
+         "2",
+         "1",
+         "1",
+         "-4"
+        ],
+        [
+         "J. Walker",
+         0,
+         "1",
+         "0",
+         "0",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "-9"
+        ],
+        [
+         "A. Bona",
+         0,
+         "5",
+         "2",
+         "5",
+         "0",
+         "0-0",
+         "0-0",
+         "2-2",
+         "0",
+         "0",
+         "0",
+         "+7"
+        ],
+        [
+         "K. Caldwell-Pope",
+         0,
+         "11",
+         "8",
+         "1",
+         "1",
+         "3-5",
+         "2-3",
+         "0-0",
+         "1",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "A. Simons",
+         0,
+         "7",
+         "0",
+         "0",
+         "0",
+         "0-2",
+         "0-1",
+         "0-0",
+         "0",
+         "0",
+         "1",
+         "-2"
+        ]
+       ],
+       "tot": [
+        "",
+        "36",
+        "16",
+        "9",
+        "11-35",
+        "2-12",
+        "12-14",
+        "4",
+        "2",
+        "2",
+        ""
+       ]
+      }
+     ]
     },
     {
      "id": "401910093",
      "t": "2026-12-13T01:00Z",
-     "state": "pre",
-     "status": "12/12 - 8:00 PM EST",
+     "state": "in",
+     "status": "6:24 - 1st",
      "teams": [
       {
        "ab": "GS",
        "name": "Warriors",
        "color": "#fdb927",
-       "score": "0",
+       "score": "9",
        "win": false,
        "rec": "13-10"
       },
@@ -769,12 +1825,264 @@
        "ab": "CLE",
        "name": "Cavaliers",
        "color": "#860038",
-       "score": "0",
+       "score": "15",
        "win": false,
        "rec": "10-14"
       }
      ],
-     "top": null
+     "top": {
+      "name": "J. Harden",
+      "pts": 8,
+      "ab": "CLE"
+     },
+     "box": [
+      {
+       "ab": "GS",
+       "rows": [
+        [
+         "G. Santos",
+         1,
+         "4",
+         "2",
+         "0",
+         "0",
+         "0-1",
+         "0-0",
+         "2-2",
+         "0",
+         "0",
+         "1",
+         "-5"
+        ],
+        [
+         "Y. Lendeborg",
+         1,
+         "6",
+         "7",
+         "0",
+         "0",
+         "3-4",
+         "1-1",
+         "0-0",
+         "1",
+         "0",
+         "0",
+         "-6"
+        ],
+        [
+         "C. Bassey",
+         1,
+         "6",
+         "0",
+         "1",
+         "1",
+         "0-1",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "1",
+         "-6"
+        ],
+        [
+         "S. Curry",
+         1,
+         "5",
+         "0",
+         "0",
+         "0",
+         "0-1",
+         "0-1",
+         "0-0",
+         "0",
+         "0",
+         "1",
+         "-6"
+        ],
+        [
+         "B. Podziemski",
+         1,
+         "6",
+         "0",
+         "0",
+         "1",
+         "0-0",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "-6"
+        ],
+        [
+         "G. Niang",
+         0,
+         "--",
+         "0",
+         "0",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "G. Ike",
+         0,
+         "--",
+         "0",
+         "0",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "0"
+        ],
+        [
+         "G. Payton II",
+         0,
+         "1",
+         "0",
+         "0",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "1",
+         "0",
+         "2",
+         "-1"
+        ],
+        [
+         "D. Melton",
+         0,
+         "--",
+         "0",
+         "0",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "0"
+        ]
+       ],
+       "tot": [
+        "",
+        "9",
+        "1",
+        "2",
+        "3-7",
+        "1-2",
+        "2-2",
+        "2",
+        "0",
+        "5",
+        ""
+       ]
+      },
+      {
+       "ab": "CLE",
+       "rows": [
+        [
+         "J. Allen",
+         1,
+         "5",
+         "0",
+         "1",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "+6"
+        ],
+        [
+         "E. Mobley",
+         1,
+         "5",
+         "5",
+         "2",
+         "0",
+         "2-2",
+         "0-0",
+         "1-2",
+         "1",
+         "0",
+         "1",
+         "+6"
+        ],
+        [
+         "J. Harden",
+         1,
+         "6",
+         "8",
+         "1",
+         "2",
+         "3-4",
+         "2-3",
+         "0-0",
+         "1",
+         "0",
+         "1",
+         "+6"
+        ],
+        [
+         "D. Mitchell",
+         1,
+         "6",
+         "2",
+         "0",
+         "1",
+         "1-2",
+         "0-0",
+         "0-0",
+         "1",
+         "0",
+         "2",
+         "+6"
+        ],
+        [
+         "M. Thomas",
+         1,
+         "5",
+         "0",
+         "0",
+         "1",
+         "0-0",
+         "0-0",
+         "0-0",
+         "1",
+         "0",
+         "0",
+         "+6"
+        ]
+       ],
+       "tot": [
+        "",
+        "15",
+        "4",
+        "4",
+        "6-8",
+        "2-3",
+        "1-2",
+        "4",
+        "0",
+        "4",
+        ""
+       ]
+      }
+     ]
     },
     {
      "id": "401910094",
@@ -1361,135 +2669,280 @@
    "inns": []
   },
   {
-   "id": "1525668",
-   "t": "2026-12-12T16:00:00Z",
+   "id": "1564610",
+   "t": "2026-12-12T22:30:00Z",
    "state": "in",
-   "status": "No result",
-   "note": "No result",
-   "lg": "Bangladesh in South Africa 2026/27",
+   "status": "Live",
+   "note": "WI Women require 79 runs",
+   "lg": "Pakistan Women in West Indies 2026/27",
    "fmt": "T20",
-   "title": "2nd T20I (D/N)",
+   "title": "3rd T20I (D/N)",
    "teams": [
     {
-     "ab": "SA",
-     "name": "South Africa",
-     "score": "215/4 (20 ov)",
+     "ab": "PAK-W",
+     "name": "Pakistan Women",
+     "score": "128/9",
      "win": false
     },
     {
-     "ab": "BAN",
-     "name": "Bangladesh",
-     "score": "",
+     "ab": "WI-W",
+     "name": "West Indies Women",
+     "score": "50/2 (8/20 ov, target 129)",
      "win": false
     }
    ],
    "top": {
-    "name": "D Ferreira",
-    "runs": 100,
-    "balls": "50",
-    "ab": "SA",
-    "no": true
+    "name": "Shawaal Zulfiqar",
+    "runs": 53,
+    "balls": "44",
+    "ab": "PAK-W",
+    "no": false
    },
    "inns": [
     {
-     "ab": "SA",
-     "tot": "215/4 (20 ov)",
+     "ab": "PAK-W",
+     "tot": "128/9 (20 ov)",
      "bat": [
       [
-       "J Hermann",
-       "run out",
-       "14",
-       "10",
+       "Sadaf Shamas",
+       "c",
        "0",
-       "1",
-       "140"
+       "3",
+       "0",
+       "0",
+       "0"
       ],
       [
-       "S Qeshile",
+       "Shawaal Zulfiqar",
        "c",
-       "12",
+       "53",
+       "44",
        "7",
        "1",
-       "1",
-       "171.42"
+       "120.45"
       ],
       [
-       "C Esterhuizen",
+       "Gull Feroza",
        "c",
-       "9",
-       "9",
        "2",
+       "7",
        "0",
-       "100"
+       "0",
+       "28.57"
       ],
       [
-       "D Brevis",
-       "not out",
-       "66",
-       "42",
-       "4",
-       "5",
-       "157.14"
-      ],
-      [
-       "T Stubbs",
-       "out",
-       "1",
+       "Muneeba Ali",
+       "c",
        "2",
+       "7",
+       "0",
+       "0",
+       "28.57"
+      ],
+      [
+       "Ayesha Zafar",
+       "out",
+       "19",
+       "15",
+       "3",
+       "0",
+       "126.66"
+      ],
+      [
+       "Fatima Sana",
+       "c",
+       "14",
+       "20",
+       "1",
+       "0",
+       "70"
+      ],
+      [
+       "Tuba Hassan",
+       "run out",
+       "4",
+       "8",
        "0",
        "0",
        "50"
       ],
       [
-       "D Ferreira",
+       "Syeda Aroob Shah",
+       "c",
+       "2",
+       "3",
+       "0",
+       "0",
+       "66.66"
+      ],
+      [
+       "Umm-e-Hani",
        "not out",
-       "100",
-       "50",
-       "7",
+       "12",
        "8",
-       "200"
+       "1",
+       "0",
+       "150"
+      ],
+      [
+       "Waheeda Akhtar",
+       "c",
+       "6",
+       "5",
+       "1",
+       "0",
+       "120"
+      ],
+      [
+       "Momina Riasat",
+       "not out",
+       "1",
+       "1",
+       "0",
+       "0",
+       "100"
       ]
      ],
      "bowl": [
       [
-       "Nasum Ahmed",
+       "CA Henry",
        "4",
-       "1",
-       "20",
+       "0",
+       "13",
        "2",
-       "5"
+       "3.25"
       ],
       [
-       "Taskin Ahmed",
-       "4",
+       "Zaida James",
+       "2",
        "0",
-       "64",
+       "11",
        "0",
-       "16"
+       "5.5"
       ],
       [
-       "R Mondol",
-       "4",
+       "HK Matthews",
+       "2",
        "0",
-       "53",
-       "0",
-       "13.25"
-      ],
-      [
-       "Mustafizur Rahman",
-       "4",
-       "0",
-       "49",
+       "16",
        "1",
-       "12.25"
+       "8"
       ],
       [
-       "Rishad Hossain",
+       "ASS Fletcher",
+       "1",
+       "0",
+       "9",
+       "0",
+       "9"
+      ],
+      [
+       "AA Alleyne",
+       "3",
+       "0",
+       "31",
+       "1",
+       "10.33"
+      ],
+      [
+       "DJS Dottin",
+       "4",
+       "0",
+       "21",
+       "2",
+       "5.25"
+      ],
+      [
+       "JKC Claxton",
        "4",
        "0",
        "26",
-       "0",
+       "2",
        "6.5"
+      ]
+     ]
+    },
+    {
+     "ab": "WI-W",
+     "tot": "50/2 (8 ov)",
+     "bat": [
+      [
+       "E Brathwaite",
+       "lbw",
+       "0",
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "HK Matthews",
+       "not out",
+       "30",
+       "25",
+       "5",
+       "0",
+       "120"
+      ],
+      [
+       "JKC Claxton",
+       "out",
+       "0",
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "SA Campbelle",
+       "not out",
+       "18",
+       "21",
+       "2",
+       "0",
+       "85.71"
+      ]
+     ],
+     "bowl": [
+      [
+       "Waheeda Akhtar",
+       "3",
+       "0",
+       "19",
+       "2",
+       "6.33"
+      ],
+      [
+       "Fatima Sana",
+       "1",
+       "0",
+       "7",
+       "0",
+       "7"
+      ],
+      [
+       "Momina Riasat",
+       "2",
+       "0",
+       "16",
+       "0",
+       "8"
+      ],
+      [
+       "Tuba Hassan",
+       "1",
+       "0",
+       "4",
+       "0",
+       "4"
+      ],
+      [
+       "Syeda Aroob Shah",
+       "1",
+       "0",
+       "4",
+       "0",
+       "4"
       ]
      ]
     }
@@ -1949,338 +3402,56 @@
    ]
   },
   {
-   "id": "1563762",
-   "t": "2026-12-12T13:00:00Z",
-   "state": "post",
-   "status": "Gambia won by 64 runs",
+   "id": "1525669",
+   "t": "2026-12-13T16:00:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "Bangladesh in South Africa 2026/27",
+   "fmt": "T20",
+   "title": "3rd T20I (D/N)",
+   "teams": [
+    {
+     "ab": "SA",
+     "name": "South Africa",
+     "score": "",
+     "win": false
+    },
+    {
+     "ab": "BAN",
+     "name": "Bangladesh",
+     "score": "",
+     "win": false
+    }
+   ],
+   "top": null,
+   "inns": []
+  },
+  {
+   "id": "1563763",
+   "t": "2026-12-13T13:00:00Z",
+   "state": "pre",
+   "status": "Scheduled",
    "note": "",
    "lg": "Mali in Gambia 2026/27",
    "fmt": "T20",
-   "title": "1st T20I",
+   "title": "2nd T20I",
    "teams": [
     {
      "ab": "GMB",
      "name": "Gambia",
-     "score": "129/8",
-     "win": true
+     "score": "",
+     "win": false
     },
     {
      "ab": "Mali",
      "name": "Mali",
-     "score": "65 (14.4/20 ov, target 130)",
+     "score": "",
      "win": false
     }
    ],
-   "top": {
-    "name": "David Demba",
-    "runs": 43,
-    "balls": "37",
-    "ab": "GMB",
-    "no": false
-   },
-   "inns": [
-    {
-     "ab": "GMB",
-     "tot": "129/8 (20 ov)",
-     "bat": [
-      [
-       "Badi",
-       "out",
-       "11",
-       "9",
-       "1",
-       "0",
-       "122.22"
-      ],
-      [
-       "Micheal Demba",
-       "lbw",
-       "0",
-       "2",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "F Campbell",
-       "lbw",
-       "0",
-       "1",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "David Demba",
-       "c",
-       "43",
-       "37",
-       "3",
-       "1",
-       "116.21"
-      ],
-      [
-       "Mansa",
-       "c",
-       "5",
-       "14",
-       "0",
-       "0",
-       "35.71"
-      ],
-      [
-       "Ismaila Tamba",
-       "c",
-       "0",
-       "1",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "ML Bojang",
-       "c",
-       "38",
-       "34",
-       "5",
-       "0",
-       "111.76"
-      ],
-      [
-       "Pa Assan Faye",
-       "not out",
-       "12",
-       "15",
-       "1",
-       "0",
-       "80"
-      ],
-      [
-       "B Jaye",
-       "out",
-       "0",
-       "3",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "M Jobarteh",
-       "not out",
-       "9",
-       "8",
-       "1",
-       "0",
-       "112.5"
-      ]
-     ],
-     "bowl": [
-      [
-       "SG Diaby",
-       "4",
-       "0",
-       "23",
-       "2",
-       "5.75"
-      ],
-      [
-       "S Shailesh",
-       "4",
-       "0",
-       "26",
-       "1",
-       "6.5"
-      ],
-      [
-       "L Sanogo",
-       "4",
-       "0",
-       "18",
-       "2",
-       "4.5"
-      ],
-      [
-       "Vamshi Reddy",
-       "3",
-       "0",
-       "24",
-       "1",
-       "8"
-      ],
-      [
-       "TM Macalou",
-       "2",
-       "0",
-       "11",
-       "0",
-       "5.5"
-      ],
-      [
-       "RM Sheillani",
-       "1",
-       "0",
-       "11",
-       "0",
-       "11"
-      ],
-      [
-       "S Kamate",
-       "2",
-       "0",
-       "15",
-       "2",
-       "7.5"
-      ]
-     ]
-    },
-    {
-     "ab": "Mali",
-     "tot": "65 (14.4 ov)",
-     "bat": [
-      [
-       "TM Macalou",
-       "lbw",
-       "11",
-       "25",
-       "2",
-       "0",
-       "44"
-      ],
-      [
-       "Vamshi Reddy",
-       "c",
-       "0",
-       "3",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "B Botcha",
-       "c",
-       "3",
-       "8",
-       "0",
-       "0",
-       "37.5"
-      ],
-      [
-       "AJ Prajapati",
-       "lbw",
-       "5",
-       "5",
-       "1",
-       "0",
-       "100"
-      ],
-      [
-       "S Kamate",
-       "c",
-       "4",
-       "5",
-       "0",
-       "0",
-       "80"
-      ],
-      [
-       "S Shailesh",
-       "c",
-       "9",
-       "20",
-       "0",
-       "0",
-       "45"
-      ],
-      [
-       "RM Sheillani",
-       "c",
-       "0",
-       "1",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Z Makadji",
-       "c",
-       "8",
-       "15",
-       "1",
-       "0",
-       "53.33"
-      ],
-      [
-       "MS Diakite",
-       "out",
-       "0",
-       "1",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "SG Diaby",
-       "c",
-       "5",
-       "4",
-       "1",
-       "0",
-       "125"
-      ],
-      [
-       "L Sanogo",
-       "not out",
-       "3",
-       "2",
-       "0",
-       "0",
-       "150"
-      ]
-     ],
-     "bowl": [
-      [
-       "Mansa",
-       "3",
-       "0",
-       "6",
-       "4",
-       "2"
-      ],
-      [
-       "M Jobarteh",
-       "2",
-       "0",
-       "13",
-       "0",
-       "6.5"
-      ],
-      [
-       "ML Bojang",
-       "3",
-       "0",
-       "14",
-       "1",
-       "4.66"
-      ],
-      [
-       "F Campbell",
-       "3",
-       "0",
-       "14",
-       "2",
-       "4.66"
-      ],
-      [
-       "David Demba",
-       "3.4",
-       "0",
-       "15",
-       "3",
-       "4.09"
-      ]
-     ]
-    }
-   ]
+   "top": null,
+   "inns": []
   },
   {
    "id": "1564830",
@@ -2301,32 +3472,6 @@
     {
      "ab": "UZB",
      "name": "Uzbekistan",
-     "score": "",
-     "win": false
-    }
-   ],
-   "top": null,
-   "inns": []
-  },
-  {
-   "id": "1564327",
-   "t": "2026-12-13T04:30:00Z",
-   "state": "pre",
-   "status": "Scheduled",
-   "note": "",
-   "lg": "England Under-19s in Pakistan 2026/27",
-   "fmt": "Test",
-   "title": "Only Youth Test",
-   "teams": [
-    {
-     "ab": "PAK19",
-     "name": "Pakistan Under-19s",
-     "score": "",
-     "win": false
-    },
-    {
-     "ab": "ENG19",
-     "name": "England Under-19s",
      "score": "",
      "win": false
     }
@@ -2605,22 +3750,64 @@
  "headlines": {
   "india": [
    [
+    "Escaped Vandalur tiger ‘safely recaptured alive’: T.N. Forest Minister",
+    "The Hindu",
+    "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-safely-recaptured-alive-tamil-nadu-minister-chennai-updates/article71809871.ece",
+    "2026-12-13T01:08:20+00:00"
+   ],
+   [
+    "It is a done deal: Goyal on conclusion of India-Canada trade pact",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
+    "2026-12-13T00:33:27+00:00"
+   ],
+   [
+    "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+    "2026-12-13T00:33:20+00:00"
+   ],
+   [
+    "PM Modi four-nation tour LIVE: Modi, Carney witness declaration on India-Canada trade pact",
+    "The Hindu",
+    "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+    "2026-12-13T00:03:36+00:00"
+   ],
+   [
+    "Modi says India, Canada to work together against terrorism; backs Ottawa's Indo-Pacific role",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/modi-says-india-canada-to-work-together-against-terrorism-backs-ottawas-indo-pacific-role/article71809019.ece",
+    "2026-12-12T23:36:09+00:00"
+   ],
+   [
+    "Modi says India, Canada to deepen energy partnership; eyes greater nuclear cooperation",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/modi-says-india-canada-to-deepen-energy-partnership-eyes-greater-nuclear-cooperation/article71809016.ece",
+    "2026-12-12T23:34:11+00:00"
+   ],
+   [
+    "India, Canada seal mega trade pact following Modi-Carney talks",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
+    "2026-12-12T23:22:45+00:00"
+   ],
+   [
     "Two arrested after group attacks family with bricks in northwest Delhi’s Punjabi Camp",
     "The Hindu",
     "https://www.thehindu.com/news/cities/Delhi/stone-hurling-at-house-in-delhis-punjabi-camp-several-injured/article71806822.ece",
     "2026-12-12T20:17:27+00:00"
    ],
    [
-    "PM Modi four-nation tour LIVE: PM Modi describes Toronto visit as ‘outstanding’",
-    "The Hindu",
-    "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
-    "2026-12-12T20:00:21+00:00"
-   ],
-   [
     "Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
     "The Hindu",
     "https://www.thehindu.com/news/cities/chennai/birudhus-presented-at-krishna-gana-sabha-margazhi-mela-inaugural/article71808600.ece",
     "2026-12-12T19:27:24+00:00"
+   ],
+   [
+    "West Bengal to Paschim Banga: New name, old politics",
+    "The Hindu",
+    "https://www.thehindu.com/elections/west-bengal-assembly/west-bengal-to-paschim-banga-new-name-old-politics/article71807592.ece",
+    "2026-12-12T19:27:19+00:00"
    ],
    [
     "Journalism should leverage AI amid massive changes in news consumption patterns: Experts",
@@ -2633,122 +3820,80 @@
     "The Hindu",
     "https://www.thehindu.com/news/national/tamil-nadu/madras-hc-orders-cb-cid-probe-into-registration-of-180-bogus-sale-deeds-for-tamil-nadu-housing-board-properties/article71807875.ece",
     "2026-12-12T19:17:47+00:00"
-   ],
-   [
-    "Withdraw construction ban around Pallikaranai marshland, say residents",
-    "The Hindu",
-    "https://www.thehindu.com/news/cities/chennai/tn-government-must-intervene-say-sholinganallur-residents-demand-removal-of-construction-restrictions-around-pallikaranai-wetland/article71807519.ece",
-    "2026-12-12T19:15:02+00:00"
-   ],
-   [
-    "Bengaluru South Police launch free CCTV monitoring service for locked houses",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/karnataka/bengaluru-south-police-launch-free-cctv-monitoring-service-for-locked-houses/article71808532.ece",
-    "2026-12-12T19:10:51+00:00"
-   ],
-   [
-    "Life convict in wife’s murder case arrested in Gwalior after jumping parole",
-    "The Hindu",
-    "https://www.thehindu.com/news/cities/Delhi/life-convict-in-wifes-murder-case-arrested-in-gwalior-after-jumping-parole/article71808148.ece",
-    "2026-12-12T18:58:49+00:00"
-   ],
-   [
-    "History-sheeter held for hurling petrol bomb in Vellore",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/history-sheeter-held-for-hurling-petrol-bomb-in-vellore/article71807845.ece",
-    "2026-12-12T18:55:45+00:00"
-   ],
-   [
-    "Uttarakhand inaugurates first critical care unit for rescued horses, mules",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-inaugurates-first-critical-care-unit-for-rescued-horses-mules/article71808154.ece",
-    "2026-12-12T18:53:53+00:00"
-   ],
-   [
-    "Vellore Corporation demolishes encroachments to ensure public safety",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/vellore-corporation-demolishes-encroachments-to-ensure-public-safety/article71807866.ece",
-    "2026-12-12T18:52:21+00:00"
-   ],
-   [
-    "Villagers block key stretch near Walajah seeking resumption of water supply",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/villagers-block-key-stretch-near-walajah-seeking-resumption-of-water-supply/article71807856.ece",
-    "2026-12-12T18:50:15+00:00"
    ]
   ],
   "world": [
    [
-    "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+    "Huge blast at Serbian explosives factory kills at least 11 people",
     "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
-    "2026-12-12T20:15:54+00:00"
+    "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+    "2026-12-13T01:18:17+00:00"
    ],
    [
-    "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-    "BBC",
-    "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-    "2026-12-12T19:36:43+00:00"
-   ],
-   [
-    "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
+    "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
     "The Guardian",
     "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
-    "2026-12-12T19:12:24+00:00"
+    "2026-12-13T01:07:39+00:00"
    ],
    [
-    "Belgium's prime minister resigns after failed budget negotiations",
+    "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
     "BBC",
-    "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-    "2026-12-12T19:03:04+00:00"
+    "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+    "2026-12-13T00:33:20+00:00"
    ],
    [
-    "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
+    "Brother of security guard killed at Milwaukee mosque: ‘That was my baby’",
     "The Guardian",
-    "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
-    "2026-12-12T19:00:44+00:00"
+    "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
+    "2026-12-13T00:16:43+00:00"
    ],
    [
-    "Belgian prime minister resigns after failure to agree cost-cutting budget",
+    "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
     "The Guardian",
-    "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
-    "2026-12-12T18:38:29+00:00"
+    "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+    "2026-12-13T00:15:46+00:00"
    ],
    [
-    "Senate passes funding bill to avert US government shutdown",
+    "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
     "BBC",
-    "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-    "2026-12-12T18:35:31+00:00"
+    "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+    "2026-12-13T00:13:23+00:00"
+   ],
+   [
+    "Two dead and three others critical after Epik dance music festival in Sydney",
+    "The Guardian",
+    "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+    "2026-12-13T00:04:40+00:00"
+   ],
+   [
+    "500 applications and no luck: A top student's battle to find a job in China",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+    "2026-12-12T22:59:55+00:00"
+   ],
+   [
+    "Burnham pledges youth clubs, libraries and green spaces for deprived English towns",
+    "The Guardian",
+    "https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns",
+    "2026-12-12T22:30:46+00:00"
+   ],
+   [
+    "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+    "The Guardian",
+    "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+    "2026-12-12T21:48:48+00:00"
    ],
    [
     "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
     "BBC",
     "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-    "2026-12-12T18:15:40+00:00"
+    "2026-12-12T21:08:28+00:00"
    ],
    [
-    "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
+    "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
     "The Guardian",
-    "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-    "2026-12-12T17:59:59+00:00"
-   ],
-   [
-    "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-    "BBC",
-    "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
-    "2026-12-12T17:59:21+00:00"
-   ],
-   [
-    "Court denies request of Boston Marathon bomber to retroactively remove two jurors from case",
-    "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
-    "2026-12-12T17:09:59+00:00"
-   ],
-   [
-    "Par for the course: Burnham swings into Miami to discuss priorities at G20",
-    "The Guardian",
-    "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
-    "2026-12-12T17:00:40+00:00"
+    "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+    "2026-12-12T20:15:54+00:00"
    ]
   ]
  }

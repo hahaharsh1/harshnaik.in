@@ -1,6 +1,6 @@
 {
  "updated": "14 Dec 2026",
- "updated_iso": "2026-12-14T15:58:25.570586+00:00",
+ "updated_iso": "2026-12-14T23:09:06.308642+00:00",
  "sports": {
   "nba": [
    [
@@ -71,6 +71,14 @@
   "cricket": [
    [
     "HOWZAT",
+    "England fast bowler Filer signs Durham extension",
+    "England fast bowler Lauren Filer extends her contract with Durham until the end of the 2029 season.",
+    "BBC Sport · 14 Dec",
+    "https://www.bbc.co.uk/sport/cricket/articles/cx4gnqyedemeo?at_medium=RSS&at_campaign=rss",
+    "2026-12-14T17:34:13+00:00"
+   ],
+   [
+    "SIX",
     "Afghan players may be barred from English cricket",
     "Afghanistan players could be blocked from playing in domestic English competitions in response to the England and Wales Cricket Board’s stance on the Afghanistan Premier League.",
     "BBC Sport · 14 Dec",
@@ -78,7 +86,7 @@
     "2026-12-14T14:28:57+00:00"
    ],
    [
-    "SIX",
+    "FOUR",
     "Carse recalled and in contention for first Test",
     "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.",
     "BBC Sport · 14 Dec",
@@ -86,7 +94,7 @@
     "2026-12-14T13:55:25+00:00"
    ],
    [
-    "FOUR",
+    "OUT",
     "Glamorgan appoint Notts' Franks as new head coach",
     "Nottinghamshire assistant Paul Franks is the Welsh county's replacement as head coach after Richard Dawson left to join England.",
     "BBC Sport · 14 Dec",
@@ -110,7 +118,7 @@
     "2026-12-14T07:32:21+00:00"
    ],
    [
-    "SIX",
+    "FOUR",
     "Australia grind out draw against New Zealand",
     "Australia captain Pat Cummins and wicketkeeper Alex Carey dig in against New Zealand, ensuring the home side come out of the first Test in Perth with a draw.",
     "BBC Sport · 13 Dec",
@@ -124,14 +132,6 @@
     "BBC Sport · 13 Dec",
     "https://www.bbc.co.uk/sport/cricket/scorecard/e-237262?at_medium=RSS&at_campaign=rss",
     "2026-12-13T00:00:00+00:00"
-   ],
-   [
-    "OUT",
-    "All-rounder Taylor signs new Worcestershire deal",
-    "Seam-bowling all-rounder Tom Taylor signs a new \"multi-year\" contract with Worcestershire through until 2029.",
-    "BBC Sport · 12 Dec",
-    "https://www.bbc.co.uk/sport/cricket/articles/cw3dg3zr1j8go?at_medium=RSS&at_campaign=rss",
-    "2026-12-12T19:10:35+00:00"
    ]
   ],
   "f1": [
@@ -342,6 +342,22 @@
     "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
    ],
    [
+    "Antares Nuclear",
+    "Fission startup Antares Nuclear just announced a $465 million Series…",
+    935.0,
+    "Series D",
+    "Undisclosed",
+    "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/"
+   ],
+   [
+    "ClickHouse",
+    "With this latest raise, ClickHouse, a database-for-agents startup,…",
+    500.0,
+    "Undisclosed",
+    "Undisclosed",
+    "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+   ],
+   [
     "Exa",
     "After raising $750 million in seven months, Exa, the search engine…",
     500.0,
@@ -404,6 +420,14 @@
     "Undisclosed",
     "Undisclosed",
     "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+   ],
+   [
+    "Kara",
+    "Cooling AI chips has become one of the industry’s most stubborn and…",
+    8.2,
+    "Undisclosed",
+    "Undisclosed",
+    "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
    ],
    [
     "Bites",
@@ -581,6 +605,24 @@
     "t": "2026-12-02T21:42:03+00:00"
    },
    {
+    "name": "Antares Nuclear",
+    "what": "Fission startup Antares Nuclear just announced a $465 million Series…",
+    "amt": 935.0,
+    "round": "Series D",
+    "lead": "Undisclosed",
+    "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+    "t": "2026-12-14T19:13:47+00:00"
+   },
+   {
+    "name": "ClickHouse",
+    "what": "With this latest raise, ClickHouse, a database-for-agents startup,…",
+    "amt": 500.0,
+    "round": "Undisclosed",
+    "lead": "Undisclosed",
+    "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+    "t": "2026-12-14T19:20:57+00:00"
+   },
+   {
     "name": "Exa",
     "what": "After raising $750 million in seven months, Exa, the search engine…",
     "amt": 500.0,
@@ -651,6 +693,15 @@
     "lead": "Undisclosed",
     "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
     "t": "2026-12-01T14:00:00+00:00"
+   },
+   {
+    "name": "Kara",
+    "what": "Cooling AI chips has become one of the industry’s most stubborn and…",
+    "amt": 8.2,
+    "round": "Undisclosed",
+    "lead": "Undisclosed",
+    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "t": "2026-12-14T17:00:00+00:00"
    },
    {
     "name": "Bites",
@@ -3641,6 +3692,32 @@
    ]
   },
   {
+   "id": "1566124",
+   "t": "2026-12-15T04:30:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "Under-19 Women's T20 Asia Cup",
+   "fmt": "T20",
+   "title": "9th Match, Group A",
+   "teams": [
+    {
+     "ab": "INW19",
+     "name": "India Women Under-19s",
+     "score": "",
+     "win": false
+    },
+    {
+     "ab": "THW19",
+     "name": "Thailand Women Under-19s",
+     "score": "",
+     "win": false
+    }
+   ],
+   "top": null,
+   "inns": []
+  },
+  {
    "id": "1564327",
    "t": "2026-12-13T04:30:00Z",
    "state": "in",
@@ -4060,872 +4137,24 @@
    ]
   },
   {
-   "id": "1561116",
-   "t": "2026-12-14T03:15:00Z",
-   "state": "post",
-   "status": "Nepal won by 5 wkts (60b rem)",
-   "note": "",
-   "lg": "CWC Qualifier Play-off",
-   "fmt": "ODI",
-   "title": "17th Match",
-   "teams": [
-    {
-     "ab": "CAN",
-     "name": "Canada",
-     "score": "199",
-     "win": false
-    },
-    {
-     "ab": "NEP",
-     "name": "Nepal",
-     "score": "200/5 (40/50 ov, target 200)",
-     "win": true
-    }
-   ],
-   "top": {
-    "name": "K Bhurtel",
-    "runs": 91,
-    "balls": "102",
-    "ab": "NEP",
-    "no": false
-   },
-   "inns": [
-    {
-     "ab": "CAN",
-     "tot": "199 (44.4 ov)",
-     "bat": [
-      [
-       "YS Samra",
-       "run out",
-       "40",
-       "38",
-       "6",
-       "1",
-       "105.26"
-      ],
-      [
-       "SB Gohel",
-       "c",
-       "2",
-       "8",
-       "0",
-       "0",
-       "25"
-      ],
-      [
-       "Ali Nadeem",
-       "c",
-       "1",
-       "3",
-       "0",
-       "0",
-       "33.33"
-      ],
-      [
-       "H Thaker",
-       "run out",
-       "0",
-       "1",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Saad Bin Zafar",
-       "c",
-       "18",
-       "61",
-       "1",
-       "1",
-       "29.5"
-      ],
-      [
-       "Hamza Tariq",
-       "c",
-       "48",
-       "64",
-       "2",
-       "1",
-       "75"
-      ],
-      [
-       "NR Kirton",
-       "out",
-       "61",
-       "57",
-       "6",
-       "2",
-       "107.01"
-      ],
-      [
-       "Sheel Patel",
-       "out",
-       "9",
-       "18",
-       "0",
-       "0",
-       "50"
-      ],
-      [
-       "Shivam Sharma",
-       "lbw",
-       "0",
-       "7",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Sukhjinder Singh",
-       "not out",
-       "6",
-       "10",
-       "1",
-       "0",
-       "60"
-      ],
-      [
-       "Kaleem Sana",
-       "lbw",
-       "0",
-       "1",
-       "0",
-       "0",
-       "0"
-      ]
-     ],
-     "bowl": [
-      [
-       "Karan KC",
-       "2",
-       "0",
-       "19",
-       "1",
-       "9.5"
-      ],
-      [
-       "LN Rajbanshi",
-       "4",
-       "0",
-       "17",
-       "1",
-       "4.25"
-      ],
-      [
-       "RK Paudel",
-       "8",
-       "1",
-       "29",
-       "1",
-       "3.62"
-      ],
-      [
-       "DS Airee",
-       "10",
-       "1",
-       "29",
-       "0",
-       "2.9"
-      ],
-      [
-       "S Lamichhane",
-       "9.4",
-       "0",
-       "49",
-       "3",
-       "5.06"
-      ],
-      [
-       "Abhishesh Gautam",
-       "5",
-       "0",
-       "28",
-       "0",
-       "5.6"
-      ],
-      [
-       "Gulsan Jha",
-       "6",
-       "0",
-       "22",
-       "2",
-       "3.66"
-      ]
-     ]
-    },
-    {
-     "ab": "NEP",
-     "tot": "200/5 (40 ov)",
-     "bat": [
-      [
-       "K Bhurtel",
-       "c",
-       "91",
-       "102",
-       "5",
-       "4",
-       "89.21"
-      ],
-      [
-       "Aasif Sheikh",
-       "lbw",
-       "12",
-       "27",
-       "2",
-       "0",
-       "44.44"
-      ],
-      [
-       "I Pandey",
-       "c",
-       "3",
-       "6",
-       "0",
-       "0",
-       "50"
-      ],
-      [
-       "RK Paudel",
-       "c",
-       "43",
-       "53",
-       "3",
-       "1",
-       "81.13"
-      ],
-      [
-       "DS Airee",
-       "not out",
-       "11",
-       "29",
-       "0",
-       "0",
-       "37.93"
-      ],
-      [
-       "Basir Ahamad",
-       "c",
-       "1",
-       "8",
-       "0",
-       "0",
-       "12.5"
-      ],
-      [
-       "Gulsan Jha",
-       "not out",
-       "22",
-       "16",
-       "1",
-       "2",
-       "137.5"
-      ]
-     ],
-     "bowl": [
-      [
-       "Sukhjinder Singh",
-       "10",
-       "2",
-       "24",
-       "1",
-       "2.4"
-      ],
-      [
-       "Sheel Patel",
-       "10",
-       "0",
-       "48",
-       "2",
-       "4.8"
-      ],
-      [
-       "Kaleem Sana",
-       "5",
-       "0",
-       "42",
-       "1",
-       "8.4"
-      ],
-      [
-       "Saad Bin Zafar",
-       "7",
-       "0",
-       "49",
-       "0",
-       "7"
-      ],
-      [
-       "Shivam Sharma",
-       "8",
-       "0",
-       "35",
-       "1",
-       "4.37"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "1561117",
-   "t": "2026-12-14T03:15:00Z",
-   "state": "post",
-   "status": "Namibia won by 6 wkts (137b rem)",
-   "note": "",
-   "lg": "CWC Qualifier Play-off",
-   "fmt": "ODI",
-   "title": "18th Match",
-   "teams": [
-    {
-     "ab": "JER",
-     "name": "Jersey",
-     "score": "163",
-     "win": false
-    },
-    {
-     "ab": "NAM",
-     "name": "Namibia",
-     "score": "165/4 (27.1/50 ov, target 164)",
-     "win": true
-    }
-   ],
-   "top": {
-    "name": "L Steenkamp",
-    "runs": 94,
-    "balls": "69",
-    "ab": "NAM",
-    "no": false
-   },
-   "inns": [
-    {
-     "ab": "JER",
-     "tot": "163 (41.5 ov)",
-     "bat": [
-      [
-       "PB Gouge",
-       "lbw",
-       "10",
-       "23",
-       "1",
-       "0",
-       "43.47"
-      ],
-      [
-       "JTS Sumerauer",
-       "c",
-       "27",
-       "16",
-       "3",
-       "2",
-       "168.75"
-      ],
-      [
-       "JAD Lawrenson",
-       "c",
-       "0",
-       "1",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "HL Carlyon",
-       "c",
-       "6",
-       "15",
-       "1",
-       "0",
-       "40"
-      ],
-      [
-       "ZM Tribe",
-       "c",
-       "2",
-       "20",
-       "0",
-       "0",
-       "10"
-      ],
-      [
-       "C Brennan",
-       "out",
-       "55",
-       "70",
-       "3",
-       "3",
-       "78.57"
-      ],
-      [
-       "JW Jenner",
-       "c",
-       "47",
-       "53",
-       "6",
-       "1",
-       "88.67"
-      ],
-      [
-       "B Ward",
-       "lbw",
-       "4",
-       "14",
-       "0",
-       "0",
-       "28.57"
-      ],
-      [
-       "SA van Breda",
-       "c",
-       "2",
-       "13",
-       "0",
-       "0",
-       "15.38"
-      ],
-      [
-       "JSE Dunford",
-       "not out",
-       "2",
-       "14",
-       "0",
-       "0",
-       "14.28"
-      ],
-      [
-       "G Richardson",
-       "c",
-       "3",
-       "12",
-       "0",
-       "0",
-       "25"
-      ]
-     ],
-     "bowl": [
-      [
-       "JJ Smit",
-       "8",
-       "0",
-       "26",
-       "1",
-       "3.25"
-      ],
-      [
-       "BM Scholtz",
-       "9",
-       "2",
-       "31",
-       "3",
-       "3.44"
-      ],
-      [
-       "MG Erasmus",
-       "5",
-       "0",
-       "25",
-       "1",
-       "5"
-      ],
-      [
-       "JT Brassell",
-       "10",
-       "1",
-       "24",
-       "2",
-       "2.4"
-      ],
-      [
-       "WP Myburgh",
-       "3.5",
-       "0",
-       "27",
-       "2",
-       "7.04"
-      ],
-      [
-       "M Heingo",
-       "6",
-       "1",
-       "29",
-       "1",
-       "4.83"
-      ]
-     ]
-    },
-    {
-     "ab": "NAM",
-     "tot": "165/4 (27.1 ov)",
-     "bat": [
-      [
-       "M van Lingen",
-       "c",
-       "23",
-       "25",
-       "3",
-       "1",
-       "92"
-      ],
-      [
-       "L Steenkamp",
-       "c",
-       "94",
-       "69",
-       "8",
-       "5",
-       "136.23"
-      ],
-      [
-       "JN Frylinck",
-       "c",
-       "10",
-       "10",
-       "2",
-       "0",
-       "100"
-      ],
-      [
-       "MG Erasmus",
-       "not out",
-       "19",
-       "30",
-       "2",
-       "0",
-       "63.33"
-      ],
-      [
-       "ZE Green",
-       "out",
-       "4",
-       "16",
-       "0",
-       "0",
-       "25"
-      ],
-      [
-       "MB Kruger",
-       "not out",
-       "8",
-       "15",
-       "1",
-       "0",
-       "53.33"
-      ]
-     ],
-     "bowl": [
-      [
-       "HL Carlyon",
-       "3.1",
-       "0",
-       "26",
-       "0",
-       "8.21"
-      ],
-      [
-       "JTS Sumerauer",
-       "7",
-       "0",
-       "30",
-       "2",
-       "4.28"
-      ],
-      [
-       "G Richardson",
-       "2",
-       "0",
-       "25",
-       "0",
-       "12.5"
-      ],
-      [
-       "SA van Breda",
-       "5",
-       "0",
-       "35",
-       "0",
-       "7"
-      ],
-      [
-       "JAD Lawrenson",
-       "6",
-       "0",
-       "28",
-       "2",
-       "4.66"
-      ],
-      [
-       "B Ward",
-       "4",
-       "1",
-       "18",
-       "0",
-       "4.5"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "1565673",
-   "t": "2026-12-14T01:30:00Z",
-   "state": "post",
-   "status": "Indonesia won by 9 wkts (33b rem)",
-   "note": "",
-   "lg": "Cambodia in Indonesia 2026/27",
-   "fmt": "T20",
-   "title": "5th T20I",
-   "teams": [
-    {
-     "ab": "CAM",
-     "name": "Cambodia",
-     "score": "167/5",
-     "win": false
-    },
-    {
-     "ab": "INA",
-     "name": "Indonesia",
-     "score": "171/1 (14.3/20 ov, target 168)",
-     "win": true
-    }
-   ],
-   "top": {
-    "name": "S Kharvi",
-    "runs": 77,
-    "balls": "39",
-    "ab": "INA",
-    "no": true
-   },
-   "inns": [
-    {
-     "ab": "CAM",
-     "tot": "167/5 (20 ov)",
-     "bat": [
-      [
-       "Shah Abrar Hussain",
-       "run out",
-       "21",
-       "18",
-       "3",
-       "0",
-       "116.66"
-      ],
-      [
-       "Marcelle Hanekom",
-       "out",
-       "35",
-       "34",
-       "1",
-       "1",
-       "102.94"
-      ],
-      [
-       "Luqman Butt",
-       "c",
-       "0",
-       "1",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "Osama",
-       "run out",
-       "36",
-       "42",
-       "2",
-       "1",
-       "85.71"
-      ],
-      [
-       "E Beukes",
-       "c",
-       "50",
-       "18",
-       "1",
-       "7",
-       "277.77"
-      ],
-      [
-       "NT Gireesh",
-       "not out",
-       "13",
-       "6",
-       "3",
-       "0",
-       "216.66"
-      ],
-      [
-       "A Praveen Kumar",
-       "not out",
-       "1",
-       "1",
-       "0",
-       "0",
-       "100"
-      ]
-     ],
-     "bowl": [
-      [
-       "DJ Hawoe",
-       "4",
-       "0",
-       "34",
-       "0",
-       "8.5"
-      ],
-      [
-       "IGTP Wiguna",
-       "4",
-       "0",
-       "27",
-       "2",
-       "6.75"
-      ],
-      [
-       "GD Arta",
-       "2",
-       "0",
-       "15",
-       "0",
-       "7.5"
-      ],
-      [
-       "IK Gamantika",
-       "4",
-       "0",
-       "19",
-       "0",
-       "4.75"
-      ],
-      [
-       "IBPT Nara",
-       "4",
-       "0",
-       "44",
-       "1",
-       "11"
-      ],
-      [
-       "S Kharvi",
-       "2",
-       "0",
-       "22",
-       "0",
-       "11"
-      ]
-     ]
-    },
-    {
-     "ab": "INA",
-     "tot": "171/1 (14.3 ov)",
-     "bat": [
-      [
-       "GA Priandana",
-       "c",
-       "18",
-       "21",
-       "2",
-       "0",
-       "85.71"
-      ],
-      [
-       "S Kharvi",
-       "not out",
-       "77",
-       "39",
-       "4",
-       "7",
-       "197.43"
-      ],
-      [
-       "IK Gamantika",
-       "not out",
-       "55",
-       "27",
-       "7",
-       "2",
-       "203.7"
-      ]
-     ],
-     "bowl": [
-      [
-       "Shah Abrar Hussain",
-       "4",
-       "0",
-       "27",
-       "1",
-       "6.75"
-      ],
-      [
-       "Marcelle Hanekom",
-       "2",
-       "0",
-       "27",
-       "0",
-       "13.5"
-      ],
-      [
-       "Luqman Butt",
-       "2",
-       "0",
-       "15",
-       "0",
-       "7.5"
-      ],
-      [
-       "A Praveen Kumar",
-       "1",
-       "0",
-       "24",
-       "0",
-       "24"
-      ],
-      [
-       "Osama",
-       "1",
-       "0",
-       "13",
-       "0",
-       "13"
-      ],
-      [
-       "NT Gireesh",
-       "2.3",
-       "0",
-       "32",
-       "0",
-       "12.8"
-      ],
-      [
-       "E Beukes",
-       "2",
-       "0",
-       "24",
-       "0",
-       "12"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "1539523",
-   "t": "2026-12-15T03:00:00Z",
+   "id": "1565662",
+   "t": "2026-12-15T07:30:00Z",
    "state": "pre",
    "status": "Scheduled",
    "note": "",
-   "lg": "Bangladesh Women tour of New Zealand 2026/27",
+   "lg": "Bhutan Tri-Nation T20I Series 2026/27",
    "fmt": "T20",
-   "title": "3rd T20I (D/N)",
+   "title": "2nd Match",
    "teams": [
     {
-     "ab": "NZ-W",
-     "name": "New Zealand Women",
+     "ab": "BHU",
+     "name": "Bhutan",
      "score": "",
      "win": false
     },
     {
-     "ab": "BAN-W",
-     "name": "Bangladesh Women",
+     "ab": "BHR",
+     "name": "Bahrain",
      "score": "",
      "win": false
     }
@@ -4934,147 +4163,108 @@
    "inns": []
   },
   {
-   "id": "1557472",
-   "t": "2026-12-14T14:30:00Z",
-   "state": "in",
-   "status": "Live",
-   "note": "KnightRiders won toss & fielded",
-   "lg": "ILT20",
-   "fmt": "T20",
-   "title": "30th Match (D/N)",
+   "id": "1563431",
+   "t": "2026-12-15T04:30:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "Australia Women in Sri Lanka 2026/27",
+   "fmt": "ODI",
+   "title": "1st ODI",
    "teams": [
     {
-     "ab": "DBC",
-     "name": "Dubai Capitals",
-     "score": "158/4 (17.4/20 ov)",
+     "ab": "SL-W",
+     "name": "Sri Lanka Women",
+     "score": "",
      "win": false
     },
     {
-     "ab": "ADKR",
-     "name": "Abu Dhabi Knight Riders",
+     "ab": "AUS-W",
+     "name": "Australia Women",
      "score": "",
      "win": false
     }
    ],
-   "top": {
-    "name": "F du Plessis",
-    "runs": 100,
-    "balls": "53",
-    "ab": "DBC",
-    "no": false
-   },
-   "inns": [
+   "top": null,
+   "inns": []
+  },
+  {
+   "id": "1565661",
+   "t": "2026-12-15T03:30:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "Bhutan Tri-Nation T20I Series 2026/27",
+   "fmt": "T20",
+   "title": "1st Match",
+   "teams": [
     {
-     "ab": "DBC",
-     "tot": "158/4 (17.5 ov)",
-     "bat": [
-      [
-       "PD Salt",
-       "c",
-       "4",
-       "3",
-       "1",
-       "0",
-       "133.33"
-      ],
-      [
-       "F du Plessis",
-       "c",
-       "100",
-       "53",
-       "12",
-       "3",
-       "188.67"
-      ],
-      [
-       "Rehan Ahmed",
-       "c",
-       "11",
-       "8",
-       "0",
-       "1",
-       "137.5"
-      ],
-      [
-       "R Powell",
-       "out",
-       "29",
-       "29",
-       "2",
-       "1",
-       "100"
-      ],
-      [
-       "TJ Moores",
-       "not out",
-       "8",
-       "12",
-       "0",
-       "0",
-       "66.66"
-      ],
-      [
-       "Hassan Khan",
-       "not out",
-       "1",
-       "1",
-       "0",
-       "0",
-       "100"
-      ]
-     ],
-     "bowl": [
-      [
-       "JO Holder",
-       "3.5",
-       "0",
-       "34",
-       "2",
-       "8.86"
-      ],
-      [
-       "Tahir Zaman",
-       "4",
-       "0",
-       "36",
-       "2",
-       "9"
-      ],
-      [
-       "SP Narine",
-       "4",
-       "0",
-       "24",
-       "0",
-       "6"
-      ],
-      [
-       "AD Russell",
-       "3",
-       "0",
-       "30",
-       "0",
-       "10"
-      ],
-      [
-       "Qais Ahmad",
-       "2",
-       "0",
-       "18",
-       "0",
-       "9"
-      ],
-      [
-       "Ibrar Ahmad",
-       "1",
-       "0",
-       "15",
-       "0",
-       "15"
-      ]
-     ]
+     "ab": "BHU",
+     "name": "Bhutan",
+     "score": "",
+     "win": false
+    },
+    {
+     "ab": "MDV",
+     "name": "Maldives",
+     "score": "",
+     "win": false
     }
-   ]
+   ],
+   "top": null,
+   "inns": []
+  },
+  {
+   "id": "1561118",
+   "t": "2026-12-15T03:15:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "CWC Qualifier Play-off",
+   "fmt": "ODI",
+   "title": "19th Match",
+   "teams": [
+    {
+     "ab": "ITA",
+     "name": "Italy",
+     "score": "",
+     "win": false
+    },
+    {
+     "ab": "UGA",
+     "name": "Uganda",
+     "score": "",
+     "win": false
+    }
+   ],
+   "top": null,
+   "inns": []
+  },
+  {
+   "id": "1561119",
+   "t": "2026-12-15T03:15:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "CWC Qualifier Play-off",
+   "fmt": "ODI",
+   "title": "20th Match",
+   "teams": [
+    {
+     "ab": "KUW",
+     "name": "Kuwait",
+     "score": "",
+     "win": false
+    },
+    {
+     "ab": "UAE",
+     "name": "United Arab Emirates",
+     "score": "",
+     "win": false
+    }
+   ],
+   "top": null,
+   "inns": []
   }
  ],
  "f1": {
@@ -5347,150 +4537,150 @@
  "headlines": {
   "india": [
    [
-    "Bengal mine explosion LIVE | Another 10-14 hours needed for rescue teams to reach affected area, says CM Adhikari",
+    "India, U.S. sign document, Trump says trade deal, India says statement on negotiations on ‘interim’ trade deal",
     "The Hindu",
-    "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-live-updates-asansol-chinakuri-coal-workers-trapped-death-toll-rescue-efforts-december-14-2026/article71813436.ece",
-    "2026-12-14T15:53:07+00:00"
+    "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+    "2026-12-14T22:19:21+00:00"
    ],
    [
-    "Telangana seeks special financial package from the Centre to overcome problems due to severe drought",
+    "Modi proposes three initiatives to propel development of Global South",
     "The Hindu",
-    "https://www.thehindu.com/news/national/telangana/telangana-seeks-special-financial-package-from-the-centre-to-overcome-problems-due-to-severe-drought/article71814981.ece",
-    "2026-12-14T15:52:50+00:00"
+    "https://www.thehindu.com/news/national/modi-proposes-three-initiatives-to-propel-development-of-global-south/article71815526.ece",
+    "2026-12-14T20:44:18+00:00"
    ],
    [
-    "Student’s death triggers protest at National Sanskrit University in Tirupati",
+    "Centre to revise CRPF recruitment rules, limit direct intake of Assistant Commandants to 25%",
     "The Hindu",
-    "https://www.thehindu.com/news/national/andhra-pradesh/students-death-triggers-protest-at-national-sanskrit-university-in-tirupati/article71814881.ece",
-    "2026-12-14T15:52:09+00:00"
+    "https://www.thehindu.com/news/national/centre-to-revise-crpf-recruitment-rules-limit-direct-intake-of-assistant-commandants-to-25/article71815394.ece",
+    "2026-12-14T20:18:13+00:00"
    ],
    [
-    "Drogo Aerospace showcases tech for drones, advanced UAVs",
+    "Nirmala Sitharaman holds pre-Budget consultation with states and UTs",
     "The Hindu",
-    "https://www.thehindu.com/news/national/telangana/drogo-aerospace-showcases-tech-for-drones-advanced-uavs/article71814628.ece",
-    "2026-12-14T15:51:36+00:00"
+    "https://www.thehindu.com/news/national/nirmala-sitharaman-holds-pre-budget-consultation-with-states-and-uts/article71815551.ece",
+    "2026-12-14T20:07:55+00:00"
    ],
    [
-    "What lies behind the slow disappearance of sugarcane from Haryana’s fields",
+    "Bengal assembly repeals 2 colonial-era acts, amends 2 others due to ‘redundancy’",
     "The Hindu",
-    "https://www.thehindu.com/news/national/haryana/what-lies-behind-the-slow-disappearance-of-sugarcane-from-haryanas-fields/article71813352.ece",
-    "2026-12-14T15:50:05+00:00"
+    "https://www.thehindu.com/news/national/west-bengal/bengal-assembly-repeals-2-colonial-era-acts-amends-2-others-due-to-redundancy/article71815543.ece",
+    "2026-12-14T19:47:01+00:00"
    ],
    [
-    "Indian Railways rolls out special trains for passengers stranded amid Indigo flight cancellations",
+    "Hold legislature session at Bidar’s Anubhava Mantapa in 2027: Eshwar Khandre",
     "The Hindu",
-    "https://www.thehindu.com/news/national/indian-railways-rolls-out-special-trains-for-passengers-stranded-amid-indigo-flight-cancellations/article71815150.ece",
-    "2026-12-14T15:49:43+00:00"
+    "https://www.thehindu.com/news/national/karnataka/hold-legislature-session-at-anubhava-mantapa-in-2027-eshwar-khandre/article71814860.ece",
+    "2026-12-14T19:31:47+00:00"
    ],
    [
-    "Nandi awards will be presented every year, says Andhra Pradesh HRD Minister Nara Lokesh",
+    "No shortage of funds for drinking water supply in Bidar district: Minister Eshwar Khandre",
     "The Hindu",
-    "https://www.thehindu.com/news/national/andhra-pradesh/nandi-awards-will-be-presented-every-year-says-andhra-pradesh-hrd-minister-nara-lokesh/article71814166.ece",
-    "2026-12-14T15:49:11+00:00"
+    "https://www.thehindu.com/news/national/karnataka/no-shortage-of-funds-for-drinking-water-supply-in-bidar-district-minister-eshwar-khandre/article71814804.ece",
+    "2026-12-14T19:28:28+00:00"
    ],
    [
-    "Tiruchanur ‘Karthika Brahmotsavams’ concludes with ‘Chakra Snanam’",
+    "Chamala alleges KTR’s links to illegal human egg procurement racket",
     "The Hindu",
-    "https://www.thehindu.com/news/national/andhra-pradesh/tiruchanur-karthika-brahmotsavams-concludes-with-chakra-snanam/article71814657.ece",
-    "2026-12-14T15:48:28+00:00"
+    "https://www.thehindu.com/news/national/telangana/chamala-alleges-ktrs-links-to-illegal-human-egg-procurement-racket/article71814950.ece",
+    "2026-12-14T19:26:49+00:00"
    ],
    [
-    "Olectra Greentech rolls out 5000th electric bus",
+    "Bengaluru records 999 road deaths in 2025, over-speeding linked to 904 fatalities: Report",
     "The Hindu",
-    "https://www.thehindu.com/news/cities/Hyderabad/olectra-greentech-rolls-out-5000th-electric-bus/article71814749.ece",
-    "2026-12-14T15:48:25+00:00"
+    "https://www.thehindu.com/news/national/karnataka/bengaluru-records-999-road-deaths-in-2025-over-speeding-linked-to-904-fatalities-report/article71814263.ece",
+    "2026-12-14T19:26:29+00:00"
    ],
    [
-    "‘Where will he stay?' Kerala HC asks CUK to allow SFI student leader back to hostel",
+    "Reservation will empower women from ordinary families to assume leadership role: Nitin Nabin",
     "The Hindu",
-    "https://www.thehindu.com/news/national/kerala/where-will-he-stay-kerala-hc-asks-cuk-to-allow-sfi-student-leader-back-to-hostel/article71813210.ece",
-    "2026-12-14T15:46:57+00:00"
+    "https://www.thehindu.com/news/national/reservation-will-empower-women-from-ordinary-families-to-assume-leadership-role-nitin-nabin/article71814904.ece",
+    "2026-12-14T19:25:03+00:00"
    ],
    [
-    "Trial to begin in POCSO case against Veeramani on December 18, SIT tells Madras High Court",
+    "Essay competition for college students to be organised",
     "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/trial-to-begin-in-pocso-case-against-veeramani-on-december-18-sit-tells-madras-high-court/article71814114.ece",
-    "2026-12-14T15:43:07+00:00"
+    "https://www.thehindu.com/news/cities/chennai/essay-competition-for-college-students-to-be-organised/article71814785.ece",
+    "2026-12-14T19:18:47+00:00"
    ],
    [
-    "BSP’s decline in Uttar Pradesh brings bipolar polity worries for BJP",
+    "Did you inquire Finance Minister Marie Wilson in connection with private schools fraud case? Madras High Court asks CCB",
     "The Hindu",
-    "https://www.thehindu.com/elections/uttar-pradesh-assembly/bsps-decline-in-uttar-pradesh-brings-bipolar-polity-worries-for-bjp/article71814110.ece",
-    "2026-12-14T15:40:17+00:00"
+    "https://www.thehindu.com/news/national/tamil-nadu/did-you-inquire-finance-minister-marie-wilson-in-connection-with-private-schools-fraud-case-madras-high-court-asks-ccb/article71814796.ece",
+    "2026-12-14T19:18:27+00:00"
    ]
   ],
   "world": [
    [
-    "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
+    "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
     "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
-    "2026-12-14T15:47:29+00:00"
+    "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+    "2026-12-14T22:54:36+00:00"
    ],
    [
-    "House expected to vote on legislation to ‘fix problems’ in farm bill, says Mike Johnson – US politics live",
+    "Morocco appoints first ambassador to Israel to deepen ties",
+    "The Guardian",
+    "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+    "2026-12-14T22:54:23+00:00"
+   ],
+   [
+    "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered",
+    "The Guardian",
+    "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+    "2026-12-14T22:52:44+00:00"
+   ],
+   [
+    "Two people dead after hostage standoff and police shooting in San Francisco",
+    "The Guardian",
+    "https://www.theguardian.com/us-news/2026/dec/14/san-francisco-hostage-shooting",
+    "2026-12-14T22:40:10+00:00"
+   ],
+   [
+    "Teenager pleads not guilty to murder of chef in New York subway attack",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+    "2026-12-14T22:25:15+00:00"
+   ],
+   [
+    "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+    "2026-12-14T22:17:46+00:00"
+   ],
+   [
+    "Eight states sue Trump administration over $1.1bn deal to cancel offshore wind lease",
+    "The Guardian",
+    "https://www.theguardian.com/us-news/2026/dec/14/states-trump-administration-offshore-wind-lease-lawsuit",
+    "2026-12-14T21:58:24+00:00"
+   ],
+   [
+    "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
     "The Guardian",
     "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
-    "2026-12-14T15:41:46+00:00"
+    "2026-12-14T21:56:32+00:00"
    ],
    [
-    "Badenoch claims Burnham not being transparent about dealings with Man City – UK politics live",
+    "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
     "The Guardian",
-    "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
-    "2026-12-14T15:39:50+00:00"
+    "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+    "2026-12-14T21:23:43+00:00"
    ],
    [
-    "Did Russia really try to hack the UK’s energy network, and how do we know?",
+    "Trump faces criticism over ‘absurd’ decision to host G20 summit at his own resorts",
     "The Guardian",
-    "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
-    "2026-12-14T15:35:35+00:00"
+    "https://www.theguardian.com/world/2026/dec/14/trump-host-g20-at-his-own-resort",
+    "2026-12-14T20:56:03+00:00"
    ],
    [
-    "EU split over Russian tourism ban – as it happened",
+    "BP announces $3.6bn deal to exit North Sea after more than 60 years",
     "The Guardian",
-    "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-    "2026-12-14T15:33:29+00:00"
+    "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+    "2026-12-14T20:52:48+00:00"
    ],
    [
-    "Ivanka Trump says she is not interested in UN ambassador role after president floats idea",
+    "Revered Indigenous leader Raoni Metuktire dies in Brazil",
     "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/14/ivanka-trump-united-nations",
-    "2026-12-14T15:32:36+00:00"
-   ],
-   [
-    "Lupin actor Omar Sy fined over dog muzzle row with French rail worker",
-    "The Guardian",
-    "https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker",
-    "2026-12-14T15:22:48+00:00"
-   ],
-   [
-    "Entire Oklahoma police force resigns after outrage over 70-year-old woman’s arrest",
-    "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/14/oklahoma-police-force-resigns-howe",
-    "2026-12-14T15:18:11+00:00"
-   ],
-   [
-    "Experts warn against pausing weight-loss jabs over Christmas",
-    "The Guardian",
-    "https://www.theguardian.com/science/2026/dec/14/experts-warn-against-pausing-weight-loss-jabs-over-christmas",
-    "2026-12-14T15:02:51+00:00"
-   ],
-   [
-    "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-    "The Guardian",
-    "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
-    "2026-12-14T14:34:54+00:00"
-   ],
-   [
-    "Abuse of children by grooming gangs ‘still happening’, says inquiry chair",
-    "The Guardian",
-    "https://www.theguardian.com/uk-news/2026/dec/14/abuse-children-grooming-gangs-still-happening-says-inquiry-chair-anne-longfield-england-wales",
-    "2026-12-14T14:32:07+00:00"
-   ],
-   [
-    "The rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions",
-    "The Guardian",
-    "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
-    "2026-12-14T14:17:04+00:00"
+    "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+    "2026-12-14T20:12:46+00:00"
    ]
   ]
  }

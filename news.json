@@ -1,6 +1,6 @@
 {
- "updated": "15 Dec 2026",
- "updated_iso": "2026-12-15T20:35:27.818646+00:00",
+ "updated": "16 Dec 2026",
+ "updated_iso": "2026-12-16T01:27:03.985137+00:00",
  "sports": {
   "nba": [
    [
@@ -71,6 +71,14 @@
   "cricket": [
    [
     "HOWZAT",
+    "Cummins to miss second NZ Test through injury",
+    "Australia captain Pat Cummins is ruled out of the second Test against New Zealand with a shoulder injury.",
+    "BBC Sport · 15 Dec",
+    "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss",
+    "2026-12-15T23:54:33+00:00"
+   ],
+   [
+    "SIX",
     "Root 'grateful' for grandfather's influence",
     "England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.",
     "BBC Sport · 15 Dec",
@@ -78,7 +86,7 @@
     "2026-12-15T17:43:09+00:00"
    ],
    [
-    "SIX",
+    "FOUR",
     "Who has played the most career Test matches?",
     "Joe Root will move up the list of all-time Test appearances when England face Pakistan at Edgbaston",
     "BBC Sport · 15 Dec",
@@ -86,7 +94,7 @@
     "2026-12-15T14:46:33+00:00"
    ],
    [
-    "FOUR",
+    "OUT",
     "PSL's big-money offers have 'rocked foundations' - Fleming",
     "England Test coach Stephen Fleming says \"the foundations have been rocked\" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.",
     "BBC Sport · 15 Dec",
@@ -94,7 +102,7 @@
     "2026-12-15T12:06:46+00:00"
    ],
    [
-    "OUT",
+    "HOWZAT",
     "Lancs appoint Balderson & Livingstone as captains",
     "Lancashire appoint all-rounder George Balderson as their captain for the County Championship after James Anderson was released.",
     "BBC Sport · 15 Dec",
@@ -102,20 +110,12 @@
     "2026-12-15T11:21:37+00:00"
    ],
    [
-    "HOWZAT",
+    "SIX",
     "Ex-England batter Trott appointed Bangladesh coach",
     "Bangladesh name former England batter Jonathan Trott, who left his role with England Lions after three months, as their head coach.",
     "BBC Sport · 15 Dec",
     "https://www.bbc.co.uk/sport/cricket/articles/cwx2e8lkk5v2o?at_medium=RSS&at_campaign=rss",
     "2026-12-15T08:15:45+00:00"
-   ],
-   [
-    "SIX",
-    "Sydney Sixers overpower Brisbane Heat - Big Bash scorecard",
-    "Latest scorecard as Brisbane Heat face Sydney Sixers in the Big Bash League.",
-    "BBC Sport · 15 Dec",
-    "https://www.bbc.co.uk/sport/cricket/scorecard/e-243249?at_medium=RSS&at_campaign=rss",
-    "2026-12-15T00:00:00+00:00"
    ],
    [
     "FOUR",
@@ -713,14 +713,14 @@
     {
      "id": "401910115",
      "t": "2026-12-16T01:00Z",
-     "state": "pre",
-     "status": "12/15 - 8:00 PM EST",
+     "state": "in",
+     "status": "5:42 - 1st",
      "teams": [
       {
        "ab": "SA",
        "name": "Spurs",
        "color": "#000000",
-       "score": "0",
+       "score": "20",
        "win": false,
        "rec": "21-5"
       },
@@ -728,12 +728,264 @@
        "ab": "CLE",
        "name": "Cavaliers",
        "color": "#860038",
-       "score": "0",
+       "score": "18",
        "win": false,
        "rec": "10-15"
       }
      ],
-     "top": null
+     "top": {
+      "name": "S. Merrill",
+      "pts": 9,
+      "ab": "CLE"
+     },
+     "box": [
+      {
+       "ab": "SA",
+       "rows": [
+        [
+         "J. Champagnie",
+         1,
+         "5",
+         "6",
+         "0",
+         "0",
+         "1-2",
+         "1-2",
+         "3-3",
+         "0",
+         "0",
+         "0",
+         "-1"
+        ],
+        [
+         "C. Bryant",
+         1,
+         "4",
+         "0",
+         "0",
+         "1",
+         "0-1",
+         "0-1",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "-2"
+        ],
+        [
+         "V. Wembanyama",
+         1,
+         "5",
+         "2",
+         "2",
+         "1",
+         "1-2",
+         "0-1",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "-1"
+        ],
+        [
+         "D. Vassell",
+         1,
+         "6",
+         "4",
+         "0",
+         "0",
+         "2-2",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "-1"
+        ],
+        [
+         "S. Castle",
+         1,
+         "6",
+         "5",
+         "0",
+         "3",
+         "2-3",
+         "0-0",
+         "1-2",
+         "0",
+         "0",
+         "0",
+         "-1"
+        ],
+        [
+         "T. Harris",
+         0,
+         "2",
+         "0",
+         "2",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "+1"
+        ],
+        [
+         "T. Reed Jr.",
+         0,
+         "1",
+         "0",
+         "0",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "0"
+        ]
+       ],
+       "tot": [
+        "",
+        "17",
+        "4",
+        "5",
+        "6-10",
+        "1-4",
+        "4-5",
+        "0",
+        "0",
+        "0",
+        ""
+       ]
+      },
+      {
+       "ab": "CLE",
+       "rows": [
+        [
+         "J. Allen",
+         1,
+         "6",
+         "2",
+         "0",
+         "0",
+         "1-1",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "+1"
+        ],
+        [
+         "E. Mobley",
+         1,
+         "5",
+         "0",
+         "2",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "+1"
+        ],
+        [
+         "J. Harden",
+         1,
+         "6",
+         "7",
+         "1",
+         "1",
+         "2-3",
+         "2-2",
+         "1-1",
+         "0",
+         "0",
+         "0",
+         "+1"
+        ],
+        [
+         "D. Mitchell",
+         1,
+         "5",
+         "0",
+         "0",
+         "3",
+         "0-1",
+         "0-1",
+         "0-0",
+         "0",
+         "0",
+         "1",
+         "+1"
+        ],
+        [
+         "S. Merrill",
+         1,
+         "6",
+         "9",
+         "0",
+         "0",
+         "3-4",
+         "3-4",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "+1"
+        ],
+        [
+         "P. Watson",
+         0,
+         "1",
+         "0",
+         "1",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "1",
+         "0"
+        ],
+        [
+         "M. Thomas",
+         0,
+         "1",
+         "0",
+         "0",
+         "1",
+         "0-1",
+         "0-0",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "0"
+        ]
+       ],
+       "tot": [
+        "",
+        "18",
+        "4",
+        "5",
+        "6-10",
+        "5-7",
+        "1-1",
+        "0",
+        "0",
+        "2",
+        ""
+       ]
+      }
+     ]
     },
     {
      "id": "401910116",
@@ -5167,319 +5419,6 @@
  ],
  "cricket_games": [
   {
-   "id": "1566124",
-   "t": "2026-12-15T05:00:00Z",
-   "state": "post",
-   "status": "IND-WMN U19 won by 104 runs",
-   "note": "",
-   "lg": "Under-19 Women's T20 Asia Cup",
-   "fmt": "T20",
-   "title": "9th Match, Group A",
-   "teams": [
-    {
-     "ab": "INW19",
-     "name": "India Women Under-19s",
-     "score": "182/4",
-     "win": true
-    },
-    {
-     "ab": "THW19",
-     "name": "Thailand Women Under-19s",
-     "score": "78/8 (20 ov, target 183)",
-     "win": false
-    }
-   ],
-   "top": {
-    "name": "K Palak",
-    "runs": 57,
-    "balls": "34",
-    "ab": "INW19",
-    "no": true
-   },
-   "inns": [
-    {
-     "ab": "INW19",
-     "tot": "182/4 (20 ov)",
-     "bat": [
-      [
-       "IS Jadhav",
-       "c",
-       "15",
-       "17",
-       "3",
-       "0",
-       "88.23"
-      ],
-      [
-       "Deeya Yadav",
-       "c",
-       "32",
-       "24",
-       "3",
-       "2",
-       "133.33"
-      ],
-      [
-       "N Mahto",
-       "c",
-       "56",
-       "39",
-       "7",
-       "1",
-       "143.58"
-      ],
-      [
-       "K Palak",
-       "not out",
-       "57",
-       "34",
-       "8",
-       "0",
-       "167.64"
-      ],
-      [
-       "P Siwach",
-       "c",
-       "0",
-       "2",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "U Kashvi",
-       "not out",
-       "9",
-       "7",
-       "0",
-       "0",
-       "128.57"
-      ]
-     ],
-     "bowl": [
-      [
-       "P Saowarod",
-       "4",
-       "0",
-       "25",
-       "2",
-       "6.25"
-      ],
-      [
-       "K Suwanchonrathi",
-       "4",
-       "0",
-       "28",
-       "1",
-       "7"
-      ],
-      [
-       "P Suriya",
-       "3",
-       "0",
-       "42",
-       "0",
-       "14"
-      ],
-      [
-       "R Khongdee",
-       "3",
-       "0",
-       "26",
-       "0",
-       "8.66"
-      ],
-      [
-       "K Saechao",
-       "4",
-       "0",
-       "30",
-       "1",
-       "7.5"
-      ],
-      [
-       "K Kaewjumphol",
-       "2",
-       "0",
-       "28",
-       "0",
-       "14"
-      ]
-     ]
-    },
-    {
-     "ab": "THW19",
-     "tot": "78/8 (20 ov)",
-     "bat": [
-      [
-       "K Inwin",
-       "c",
-       "9",
-       "14",
-       "2",
-       "0",
-       "64.28"
-      ],
-      [
-       "T Seesawan",
-       "out",
-       "12",
-       "25",
-       "2",
-       "0",
-       "48"
-      ],
-      [
-       "NK Hamilton",
-       "c",
-       "8",
-       "24",
-       "1",
-       "0",
-       "33.33"
-      ],
-      [
-       "K Suwanchonrathi",
-       "not out",
-       "21",
-       "34",
-       "1",
-       "0",
-       "61.76"
-      ],
-      [
-       "K Khongpanapraison",
-       "out",
-       "4",
-       "2",
-       "1",
-       "0",
-       "200"
-      ],
-      [
-       "C Phanao",
-       "c",
-       "0",
-       "9",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "K Kaewjumphol",
-       "c",
-       "14",
-       "10",
-       "2",
-       "0",
-       "140"
-      ],
-      [
-       "P Suriya",
-       "out",
-       "0",
-       "1",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "R Khongdee",
-       "run out",
-       "0",
-       "1",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "K Saechao",
-       "not out",
-       "0",
-       "0",
-       "0",
-       "0",
-       "-"
-      ]
-     ],
-     "bowl": [
-      [
-       "AA Tagde",
-       "3",
-       "0",
-       "14",
-       "1",
-       "4.66"
-      ],
-      [
-       "Palak Singh",
-       "3",
-       "0",
-       "17",
-       "2",
-       "5.66"
-      ],
-      [
-       "P Siwach",
-       "1",
-       "0",
-       "3",
-       "0",
-       "3"
-      ],
-      [
-       "U Kashvi",
-       "4",
-       "0",
-       "9",
-       "3",
-       "2.25"
-      ],
-      [
-       "M Maniar",
-       "3",
-       "0",
-       "9",
-       "0",
-       "3"
-      ],
-      [
-       "N Mahto",
-       "3",
-       "1",
-       "15",
-       "0",
-       "5"
-      ],
-      [
-       "Achsah Parmar",
-       "1",
-       "0",
-       "7",
-       "0",
-       "7"
-      ],
-      [
-       "K Palak",
-       "1",
-       "1",
-       "0",
-       "0",
-       "0"
-      ],
-      [
-       "IS Jadhav",
-       "1",
-       "0",
-       "2",
-       "1",
-       "2"
-      ]
-     ]
-    }
-   ]
-  },
-  {
    "id": "1529236",
    "t": "2026-12-16T08:30:00Z",
    "state": "pre",
@@ -5506,11 +5445,37 @@
    "inns": []
   },
   {
+   "id": "1543893",
+   "t": "2026-12-16T08:00:00Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "note": "",
+   "lg": "India Women in South Africa 2026/27",
+   "fmt": "ODI",
+   "title": "1st ODI",
+   "teams": [
+    {
+     "ab": "SA-W",
+     "name": "South Africa Women",
+     "score": "",
+     "win": false
+    },
+    {
+     "ab": "IND-W",
+     "name": "India Women",
+     "score": "",
+     "win": false
+    }
+   ],
+   "top": null,
+   "inns": []
+  },
+  {
    "id": "1564611",
    "t": "2026-12-15T18:00:00Z",
-   "state": "in",
-   "status": "Live",
-   "note": "PAK Women won toss & fielded",
+   "state": "post",
+   "status": "PAK Women won by 5 wkts (29b rem)",
+   "note": "",
    "lg": "Pakistan Women in West Indies 2026/27",
    "fmt": "ODI",
    "title": "1st ODI (D/N)",
@@ -5518,27 +5483,27 @@
     {
      "ab": "WI-W",
      "name": "West Indies Women",
-     "score": "174/4 (37.4/50 ov)",
+     "score": "241/9",
      "win": false
     },
     {
      "ab": "PAK-W",
      "name": "Pakistan Women",
-     "score": "",
-     "win": false
+     "score": "244/5 (45.1/50 ov, target 242)",
+     "win": true
     }
    ],
    "top": {
-    "name": "SA Campbelle",
-    "runs": 45,
-    "balls": "71",
-    "ab": "WI-W",
+    "name": "Fatima Sana",
+    "runs": 77,
+    "balls": "74",
+    "ab": "PAK-W",
     "no": true
    },
    "inns": [
     {
      "ab": "WI-W",
-     "tot": "173/4 (37.4 ov)",
+     "tot": "241/9 (50 ov)",
      "bat": [
       [
        "HK Matthews",
@@ -5578,47 +5543,92 @@
       ],
       [
        "SA Campbelle",
-       "not out",
-       "45",
+       "out",
        "71",
-       "2",
-       "0",
-       "63.38"
+       "90",
+       "4",
+       "1",
+       "78.88"
       ],
       [
        "CA Henry",
-       "not out",
-       "41",
-       "29",
+       "lbw",
+       "43",
+       "33",
        "3",
        "2",
-       "141.37"
+       "130.3"
+      ],
+      [
+       "J Glasgow",
+       "out",
+       "7",
+       "15",
+       "1",
+       "0",
+       "46.66"
+      ],
+      [
+       "DJS Dottin",
+       "not out",
+       "27",
+       "30",
+       "1",
+       "0",
+       "90"
+      ],
+      [
+       "AA Alleyne",
+       "out",
+       "1",
+       "3",
+       "0",
+       "0",
+       "33.33"
+      ],
+      [
+       "ASS Fletcher",
+       "lbw",
+       "0",
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "A Munisar",
+       "not out",
+       "5",
+       "2",
+       "1",
+       "0",
+       "250"
       ]
      ],
      "bowl": [
       [
        "Fatima Sana",
-       "6",
+       "10",
        "1",
-       "23",
-       "0",
-       "3.83"
+       "47",
+       "3",
+       "4.7"
       ],
       [
        "Umm-e-Hani",
-       "7",
+       "10",
        "0",
-       "31",
+       "46",
        "1",
-       "4.42"
+       "4.6"
       ],
       [
        "Nashra Sandhu",
-       "8",
+       "10",
        "2",
-       "25",
-       "1",
-       "3.12"
+       "34",
+       "2",
+       "3.4"
       ],
       [
        "Syeda Aroob Shah",
@@ -5630,19 +5640,154 @@
       ],
       [
        "Tuba Hassan",
-       "7.4",
+       "10",
        "0",
-       "34",
-       "0",
-       "4.43"
+       "51",
+       "1",
+       "5.1"
       ],
       [
        "Ayesha Zafar",
+       "2",
+       "0",
+       "11",
+       "0",
+       "5.5"
+      ]
+     ]
+    },
+    {
+     "ab": "PAK-W",
+     "tot": "244/5 (45.1 ov)",
+     "bat": [
+      [
+       "Sadaf Shamas",
+       "out",
+       "34",
+       "60",
+       "4",
+       "0",
+       "56.66"
+      ],
+      [
+       "Gull Feroza",
+       "lbw",
+       "0",
+       "3",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "Sidra Amin",
+       "c",
+       "10",
+       "15",
+       "2",
+       "0",
+       "66.66"
+      ],
+      [
+       "Ayesha Zafar",
+       "lbw",
+       "1",
+       "5",
+       "0",
+       "0",
+       "20"
+      ],
+      [
+       "Muneeba Ali",
+       "c",
+       "37",
+       "46",
+       "4",
+       "0",
+       "80.43"
+      ],
+      [
+       "Najiha Alvi",
+       "not out",
+       "62",
+       "68",
+       "4",
+       "0",
+       "91.17"
+      ],
+      [
+       "Fatima Sana",
+       "not out",
+       "77",
+       "74",
+       "6",
+       "4",
+       "104.05"
+      ]
+     ],
+     "bowl": [
+      [
+       "J Glasgow",
+       "4",
+       "0",
+       "25",
+       "1",
+       "6.25"
+      ],
+      [
+       "AA Alleyne",
+       "2.1",
+       "0",
+       "21",
+       "0",
+       "9.69"
+      ],
+      [
+       "A Munisar",
+       "10",
+       "1",
+       "39",
+       "2",
+       "3.9"
+      ],
+      [
+       "HK Matthews",
+       "10",
+       "0",
+       "43",
+       "0",
+       "4.3"
+      ],
+      [
+       "ASS Fletcher",
+       "10",
+       "1",
+       "32",
+       "0",
+       "3.2"
+      ],
+      [
+       "SR Taylor",
+       "6",
+       "0",
+       "48",
+       "2",
+       "8"
+      ],
+      [
+       "DJS Dottin",
+       "2",
+       "0",
+       "19",
+       "0",
+       "9.5"
+      ],
+      [
+       "JKC Claxton",
        "1",
        "0",
-       "8",
+       "14",
        "0",
-       "8"
+       "14"
       ]
      ]
     }
@@ -5651,9 +5796,9 @@
   {
    "id": "1563764",
    "t": "2026-12-15T13:00:00Z",
-   "state": "in",
-   "status": "Live",
-   "note": "Starts at 13:00 local time",
+   "state": "post",
+   "status": "Final",
+   "note": "",
    "lg": "Mali in Gambia 2026/27",
    "fmt": "T20",
    "title": "3rd T20I",
@@ -5997,150 +6142,150 @@
  "headlines": {
   "india": [
    [
+    "PM Modi four-nation tour LIVE: PM on the way to Brussels after concluding U.S. visit",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+    "2026-12-16T01:22:53+00:00"
+   ],
+   [
+    "Dhami’s T.N.-inspired ritual sparks concerns over Uttarakhand’s ecology",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-cm-inaugurates-tn-inspired-karthik-mahadeepam-ritual-on-kraunch-parvat/article71819082.ece",
+    "2026-12-16T01:20:49+00:00"
+   ],
+   [
+    "Trade unions demand strict action against guilty in Asansol mine blast issue",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/west-bengal/trade-unions-demand-strict-action-against-guilty-in-asansol-mine-blast-issue/article71819467.ece",
+    "2026-12-16T00:57:27+00:00"
+   ],
+   [
+    "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
+    "The Hindu",
+    "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+    "2026-12-15T23:32:23+00:00"
+   ],
+   [
+    "Delhi High Court directs preservation of CDRs of Sunjay Kapur, wife Priya",
+    "The Hindu",
+    "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-directs-preservation-of-cdrs-of-sunjay-kapur-wife-priya/article71818757.ece",
+    "2026-12-15T23:06:31+00:00"
+   ],
+   [
+    "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+    "2026-12-15T22:04:31+00:00"
+   ],
+   [
+    "Will not allow driverless cars in India as long as I am the Minister: Nitin Gadkari",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/will-not-allow-driverless-cars-in-india-as-long-as-i-am-the-minister-nitin-gadkari/article71819903.ece",
+    "2026-12-15T21:15:29+00:00"
+   ],
+   [
+    "West Bengal Speaker’s conduct in appointment of Leader of the Opposition ‘very unfortunate’, says Calcutta HC",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/west-bengal/west-bengal-speakers-conduct-in-appointment-of-leader-of-the-opposition-very-unfortunate-says-calcutta-hc/article71819897.ece",
+    "2026-12-15T21:00:13+00:00"
+   ],
+   [
+    "Shadows over Shahu’s Land: The cost of loving and living across caste",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/maharashtra/shadows-over-shahus-landthe-cost-of-loving-and-living-across-caste/article71719459.ece",
+    "2026-12-15T20:34:51+00:00"
+   ],
+   [
+    "Our focus is on prevention rather than cure, says CM while launching heath schemes",
+    "The Hindu",
+    "https://www.thehindu.com/news/cities/Delhi/our-focus-is-on-prevention-rather-than-cure-says-cm-while-launching-heath-schemes/article71818245.ece",
+    "2026-12-15T20:32:38+00:00"
+   ],
+   [
+    "Opposition corners the government over the Asansol colliery mishap",
+    "The Hindu",
+    "https://www.thehindu.com/news/national/west-bengal/opposition-corners-the-government-over-the-asansol-colliery-mishap/article71818475.ece",
+    "2026-12-15T20:26:06+00:00"
+   ],
+   [
     "Workers, mining unions highlight lack of safety at the Chinakuri mine",
     "The Hindu",
     "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-workers-union-claims-it-warned-of-grave-danger-days-before-accident/article71817854.ece",
     "2026-12-15T20:25:00+00:00"
-   ],
-   [
-    "Let children follow their interests, Minister tells parents",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/kerala/let-children-follow-their-interests-minister-tells-parents/article71818865.ece",
-    "2026-12-15T20:19:21+00:00"
-   ],
-   [
-    "Chhattisgarh government blames Congress over vandalism inside Assembly",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-government-blames-congress-over-vandalism-inside-assembly/article71819739.ece",
-    "2026-12-15T19:51:19+00:00"
-   ],
-   [
-    "6-month ban on Vinesh Phogat to remain suspended till Jan 20: Delhi High Court",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/six-month-wfi-ban-on-vinesh-phogat-suspended-says-delhi-high-court/article71816994.ece",
-    "2026-12-15T19:45:57+00:00"
-   ],
-   [
-    "Pesticide residue found in cumin seeds of Karnataka-based company; FSSAI sanctions prosecution",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/karnataka/pesticide-residue-found-in-cumin-seeds-of-karnataka-based-company-fssai-sanctions-prosecution/article71819199.ece",
-    "2026-12-15T19:36:01+00:00"
-   ],
-   [
-    "Bengal mine explosion LIVE: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
-    "2026-12-15T19:26:29+00:00"
-   ],
-   [
-    "Irrigation Minister wants Devadula works to be speeded up",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/telangana/irrigation-minister-wants-devadula-works-to-be-speeded-up/article71818619.ece",
-    "2026-12-15T19:11:35+00:00"
-   ],
-   [
-    "121 senior Registration Department officers face disciplinary proceedings; 76 still in service",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/121-senior-registration-department-officers-face-disciplinary-proceedings-76-still-in-service/article71817707.ece",
-    "2026-12-15T19:07:25+00:00"
-   ],
-   [
-    "Veeramani of ‘Gem Granites’ had purchased 11.788 kg of gold for investment purposes, Prakash Kanniah tells Madras High Court",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/veeramani-of-gem-granites-had-purchased-11788-kg-of-gold-for-investment-purposes-prakash-kanniah-tells-madras-high-court/article71818297.ece",
-    "2026-12-15T19:06:46+00:00"
-   ],
-   [
-    "Did you inquire T.N. Finance Minister Marie Wilson in private schools fraud case? Madras High Court asks CCB",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/tamil-nadu/did-you-inquire-finance-minister-marie-wilson-in-connection-with-private-schools-fraud-case-madras-high-court-asks-ccb/article71814796.ece",
-    "2026-12-15T19:03:47+00:00"
-   ],
-   [
-    "India, U.S. announce ‘substantial conclusion’ of interim trade deal",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
-    "2026-12-15T19:00:50+00:00"
-   ],
-   [
-    "Activists demand immediate scrapping of Sijimali bauxite in Odisha",
-    "The Hindu",
-    "https://www.thehindu.com/news/national/odisha/activists-demand-immediate-scrapping-of-sijimali-bauxite-in-odisha/article71819111.ece",
-    "2026-12-15T18:56:10+00:00"
    ]
   ],
   "world": [
    [
-    "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
+    "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
     "The Guardian",
     "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-    "2026-12-15T20:23:54+00:00"
+    "2026-12-16T00:46:47+00:00"
    ],
    [
-    "Andy Burnham prepares to cut licence fee cost under proposals to secure BBC’s future",
+    "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+    "2026-12-16T00:25:42+00:00"
+   ],
+   [
+    "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+    "BBC",
+    "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+    "2026-12-16T00:23:55+00:00"
+   ],
+   [
+    "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
+    "The Guardian",
+    "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning",
+    "2026-12-16T00:15:35+00:00"
+   ],
+   [
+    "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
+    "The Guardian",
+    "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
+    "2026-12-15T23:23:42+00:00"
+   ],
+   [
+    "Andy Burnham prepares to cut licence fee in plan to secure BBC’s future",
     "The Guardian",
     "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
-    "2026-12-15T20:00:11+00:00"
+    "2026-12-15T23:09:12+00:00"
+   ],
+   [
+    "Food and Drug Administration approves first blood-draw cancer-screening test",
+    "The Guardian",
+    "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+    "2026-12-15T23:03:14+00:00"
+   ],
+   [
+    "London tube drivers’ strike called off after last-minute talks",
+    "The Guardian",
+    "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
+    "2026-12-15T22:26:25+00:00"
    ],
    [
     "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
     "The Guardian",
     "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
-    "2026-12-15T19:50:49+00:00"
+    "2026-12-15T22:18:24+00:00"
    ],
    [
-    "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+    "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+    "The Guardian",
+    "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+    "2026-12-15T22:06:06+00:00"
+   ],
+   [
+    "Australia’s most complained about commercials revealed",
+    "The Guardian",
+    "https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed",
+    "2026-12-15T21:44:15+00:00"
+   ],
+   [
+    "Russia and Ukraine begin largest prisoner exchange of the war",
     "BBC",
-    "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-    "2026-12-15T19:32:53+00:00"
-   ],
-   [
-    "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
-    "The Guardian",
-    "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn",
-    "2026-12-15T19:24:45+00:00"
-   ],
-   [
-    "Trump scrambles to get G20 summit back on track after Lavrov controversy",
-    "The Guardian",
-    "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-    "2026-12-15T19:16:15+00:00"
-   ],
-   [
-    "Tiny metal boxes, maggots in food: inside ‘torture’ at Alligator Alcatraz immigration jail",
-    "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/15/alligator-alcatraz-jail-ossoff-investigation",
-    "2026-12-15T19:15:53+00:00"
-   ],
-   [
-    "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
-    "The Guardian",
-    "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
-    "2026-12-15T18:40:27+00:00"
-   ],
-   [
-    "Democrats refuse to back Republicans’ $1.14tn defense bill without Iran war limits",
-    "The Guardian",
-    "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
-    "2026-12-15T18:34:51+00:00"
-   ],
-   [
-    "Europe takes €260m step towards becoming independent space power",
-    "The Guardian",
-    "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
-    "2026-12-15T18:24:28+00:00"
-   ],
-   [
-    "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-    "BBC",
-    "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-    "2026-12-15T18:22:58+00:00"
-   ],
-   [
-    "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – as it happened",
-    "The Guardian",
-    "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-    "2026-12-15T18:10:40+00:00"
+    "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "2026-12-15T21:32:38+00:00"
    ]
   ]
  }

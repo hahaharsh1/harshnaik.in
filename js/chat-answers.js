@@ -9,7 +9,7 @@
  * e.g. "https://harsh-chat.your-name.workers.dev".
  * Leave it empty and the chat uses only the prewritten answers below.
  */
-const CHAT_API = "";
+const CHAT_API = "https://harsh-chat.harsh-chat.workers.dev";
 
 /** First message Harsh sends when the page loads. */
 const CHAT_GREETING = "Hey, I’m Harsh. Ask me anything about my work, or tap a question below.";

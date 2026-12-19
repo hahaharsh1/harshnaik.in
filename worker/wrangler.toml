@@ -11,6 +11,6 @@ PER_VISITOR_LIMIT = "25"
 
 # Daily caps. Create it with: npx wrangler kv namespace create CHAT_KV
 # then paste the id it prints below and uncomment these three lines.
-# [[kv_namespaces]]
-# binding = "CHAT_KV"
-# id = "PASTE_ID_HERE"
+[[kv_namespaces]]
+binding = "CHAT_KV"
+id = "005f9caea92641ae98f84fa7321f5bb9"

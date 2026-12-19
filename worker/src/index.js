@@ -70,6 +70,7 @@ export default {
       if (!reply) return json({ error: "empty" }, 502, cors);
       return json({ reply }, 200, cors);
     } catch (error) {
+      console.error("Anthropic call failed:", error?.status, error?.message); // visible in `npx wrangler tail`
       if (error instanceof Anthropic.RateLimitError) return json({ error: "busy" }, 429, cors);
       if (error instanceof Anthropic.APIError) return json({ error: "upstream" }, 502, cors);
       return json({ error: "failed" }, 500, cors);
